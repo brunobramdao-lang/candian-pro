@@ -1,0 +1,7573 @@
+{
+ "versao": "2026-10-24",
+ "custo_hora": 25.5,
+ "servicos": [
+  {
+   "cod": 1,
+   "nome": "Medição - Levantamento Topográfico",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Medição",
+   "descricao": "Trata-se do Levantamento Topográfico de campo usando drone e equipamentos de topografia de precisão de um imóvel com área de {area}. Este levantamento será feito para a representação gráfica do imóvel e poderá servir para fases posteriores. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Agendamento da visita",
+     "d": "Combinamos o dia da equipe em campo, com acesso ao imóvel e um responsável para indicar as divisas."
+    },
+    {
+     "t": "Levantamento em campo",
+     "d": "Medição com equipamentos de topografia de precisão e drone, registrando divisas, construções e confrontantes."
+    },
+    {
+     "t": "Processamento dos dados",
+     "d": "Os pontos medidos viram a planta do imóvel, com área, perímetro e coordenadas."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe a planta e os arquivos, prontos para a próxima etapa da regularização."
+    }
+   ]
+  },
+  {
+   "cod": 2,
+   "nome": "Medição - Locação",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Medição",
+   "descricao": "Trata-se da Locação de campo usando equipamentos de topografia de precisão em um imóvel com área de {area}. Serão utilizados piquetes de madeira para materializar em campo o projeto elaborado em escritório. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Analisamos o projeto aprovado para saber exatamente o que será marcado no terreno."
+    },
+    {
+     "t": "Locação em campo",
+     "d": "Marcamos no terreno os pontos da obra, dos lotes ou das divisas com equipamento de precisão."
+    },
+    {
+     "t": "Conferência final",
+     "d": "Revisamos as marcações com você ou com o responsável pela obra."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o registro da locação para seguir com a obra ou o processo."
+    }
+   ]
+  },
+  {
+   "cod": 3,
+   "nome": "Medição - Levantamento Arquitetônico",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Medição",
+   "descricao": "Trata-se da medição arquitetônica de campo usando equipamentos de precisão em um imóvel com área de {area}. Este levantamento será realizado para obtenção das medidas reais do imóveis e posterior representação gráfica. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Agendamento da visita",
+     "d": "Combinamos o dia para medir a construção por dentro e por fora."
+    },
+    {
+     "t": "Medição da edificação",
+     "d": "Medimos cômodos, paredes, aberturas e alturas com equipamentos de precisão."
+    },
+    {
+     "t": "Desenho técnico",
+     "d": "A medição vira a planta da construção como ela existe hoje."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe a planta, base para aprovação, habite-se ou averbação."
+    }
+   ]
+  },
+  {
+   "cod": 4,
+   "nome": "Projeto - Planimétrico/Planialtimétrico",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto planimétrico/planialtimétrico de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 5,
+   "nome": "Projeto - Planialtimétrico Ambiental",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto planimétrico ambiental de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 6,
+   "nome": "Projeto - Usucapião",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de usucapião de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento topográfico",
+     "d": "Medimos o imóvel e as divisas com os vizinhos, base de todo o processo."
+    },
+    {
+     "t": "Planta e memorial descritivo",
+     "d": "Elaboramos a planta e o memorial com as medidas e a área exatas, com responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Assinaturas dos confrontantes",
+     "d": "Orientamos a coleta da anuência dos vizinhos, que confirma as divisas."
+    },
+    {
+     "t": "Entrega para o processo",
+     "d": "O projeto segue para a prefeitura, o cartório ou o processo judicial de usucapião."
+    }
+   ]
+  },
+  {
+   "cod": 7,
+   "nome": "Projeto - Retificação de Área",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto retificação de área de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 8,
+   "nome": "Projeto - Inserção de Medidas",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto inserção de medidas de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 9,
+   "nome": "Projeto - Estremação",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de estremação de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 10,
+   "nome": "Projeto - Terraplenagem",
+   "unidade": "m3",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de terraplanagem de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 11,
+   "nome": "Petição - Usucapião",
+   "unidade": "manual",
+   "area": "Jurídico",
+   "segmento": "Projeto",
+   "descricao": "Se refere à elaboração da petição de usucapião do imóvel. O material elaborado poderá ser entregue ao cliente ou anexado para continuidade dos serviços subsequentes. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Análise da posse",
+     "d": "Conferimos o tempo de posse, as provas e a modalidade de usucapião que se aplica ao caso."
+    },
+    {
+     "t": "Elaboração da petição",
+     "d": "Redigimos a peça com os fatos, os documentos e o pedido de reconhecimento da propriedade."
+    },
+    {
+     "t": "Entrega e protocolo",
+     "d": "A petição é protocolada no cartório ou no fórum, conforme o caminho escolhido."
+    }
+   ]
+  },
+  {
+   "cod": 12,
+   "nome": "Projeto - Descaracterização",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de descaracterização de um imóvel rural, com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 13,
+   "nome": "Projeto - Georreferenciamento",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de georeferenciamento de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento com GNSS",
+     "d": "Medimos os vértices do imóvel rural com receptores de satélite de alta precisão."
+    },
+    {
+     "t": "Peças técnicas",
+     "d": "Elaboramos planta, memorial e planilhas no padrão exigido pelo INCRA, com ART."
+    },
+    {
+     "t": "Certificação no SIGEF",
+     "d": "Enviamos o georreferenciamento para a certificação do INCRA."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o georreferenciamento certificado, pronto para averbar na matrícula."
+    }
+   ]
+  },
+  {
+   "cod": 14,
+   "nome": "Projeto - Divisão Herdeiros",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de divisão de herdeiros, de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento do imóvel",
+     "d": "Medimos a área total e a situação atual de cada parte."
+    },
+    {
+     "t": "Proposta de divisão",
+     "d": "Desenhamos a divisão com os herdeiros, respeitando o que foi combinado entre a família."
+    },
+    {
+     "t": "Planta e memoriais",
+     "d": "Cada parte ganha planta e memorial descritivo próprios, com ART."
+    },
+    {
+     "t": "Aprovação e entrega",
+     "d": "O projeto segue para aprovação e depois para a escritura ou o processo de divisão."
+    }
+   ]
+  },
+  {
+   "cod": 15,
+   "nome": "Projeto - Desmembramento",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de desmembramento de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento do terreno",
+     "d": "Medimos o terreno e verificamos as regras de tamanho mínimo de lote da sua cidade."
+    },
+    {
+     "t": "Projeto de desmembramento",
+     "d": "Desenhamos os novos lotes com planta e memorial de cada um, com ART."
+    },
+    {
+     "t": "Aprovação na prefeitura",
+     "d": "Protocolamos e acompanhamos o processo até a aprovação."
+    },
+    {
+     "t": "Registro",
+     "d": "Com a aprovação, seguimos para o cartório abrir as matrículas novas."
+    }
+   ]
+  },
+  {
+   "cod": 16,
+   "nome": "Projeto - Remembramento",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de remembramento de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento dos lotes",
+     "d": "Medimos os terrenos que serão unidos."
+    },
+    {
+     "t": "Projeto de remembramento",
+     "d": "Elaboramos a planta e o memorial do novo terreno único, com ART."
+    },
+    {
+     "t": "Aprovação na prefeitura",
+     "d": "Protocolamos e acompanhamos até a aprovação."
+    },
+    {
+     "t": "Registro",
+     "d": "Com a aprovação, o cartório unifica as matrículas."
+    }
+   ]
+  },
+  {
+   "cod": 17,
+   "nome": "Projeto - REURB",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de REURB de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento do núcleo",
+     "d": "Medimos o bairro ou o núcleo: lotes, ruas, construções e áreas públicas."
+    },
+    {
+     "t": "Cadastro dos moradores",
+     "d": "Organizamos as informações de cada ocupante e de cada lote."
+    },
+    {
+     "t": "Projeto de regularização",
+     "d": "Elaboramos o projeto urbanístico e os memoriais exigidos pela Lei da REURB, com ART."
+    },
+    {
+     "t": "Aprovação no município",
+     "d": "Acompanhamos o processo na prefeitura até a emissão da CRF."
+    },
+    {
+     "t": "Registro",
+     "d": "A CRF vai ao cartório e cada família recebe a matrícula do seu lote."
+    }
+   ]
+  },
+  {
+   "cod": 18,
+   "nome": "Projeto - Acessos/Estradas",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de acesso de estradas de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 19,
+   "nome": "Projeto - Diretrizes Loteamento",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto para obtenção das diretrizes de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 20,
+   "nome": "Projeto - Geométrico Loteamento",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto geométrico de um loteamento, com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 21,
+   "nome": "Projeto - Abastecimento de Água",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de um sistema de abastecimento de água de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 22,
+   "nome": "Projeto - Esgotamento Sanitário",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de um sistema de esgotamento sanitário de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 23,
+   "nome": "Projeto - Escoamento de Águas Pluviais",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de drenagema e escoamento de águas pluviais de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 24,
+   "nome": "Projeto - Arquitetônico Existente",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto arquitetonico de uma obra existente, com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Medição da obra existente",
+     "d": "Medimos a construção como ela está hoje."
+    },
+    {
+     "t": "Projeto arquitetônico",
+     "d": "Desenhamos plantas, cortes e fachadas no padrão da prefeitura, com ART/RRT."
+    },
+    {
+     "t": "Ajustes da legislação",
+     "d": "Conferimos recuos, taxa de ocupação e demais regras e apontamos o que precisa de atenção."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação e habite-se."
+    }
+   ]
+  },
+  {
+   "cod": 25,
+   "nome": "Projeto - Arquitetônico Novo",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto arquitetônico de uma obra nova, com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Programa de necessidades",
+     "d": "Definimos com você os ambientes, o estilo e o orçamento da obra."
+    },
+    {
+     "t": "Estudo preliminar",
+     "d": "Apresentamos a primeira proposta de planta e volume para seus ajustes."
+    },
+    {
+     "t": "Projeto legal",
+     "d": "Detalhamos o projeto no padrão da prefeitura, com ART/RRT."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovar e começar a obra."
+    }
+   ]
+  },
+  {
+   "cod": 26,
+   "nome": "Projeto - Estrutural",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto estrutural de uma obra com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 27,
+   "nome": "Projeto - AVCB",
+   "unidade": "m2",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do projeto de prevenção e combate a incêndio e pânico de um imóvel com área de {area}. Este projeto será elaborado conforme as normas do CBMG . O material elaborado será entregue ao cliente e/ou utilizado em outras etapas dos serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Levantamento das informações",
+     "d": "Reunimos a medição, os documentos e as regras que valem para este projeto."
+    },
+    {
+     "t": "Elaboração do projeto",
+     "d": "Desenvolvemos o projeto com planta, memorial e responsabilidade técnica (ART/RRT)."
+    },
+    {
+     "t": "Revisão com você",
+     "d": "Apresentamos o projeto e fazemos os ajustes antes do protocolo."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o projeto pronto para aprovação nos órgãos ou para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 28,
+   "nome": "Laudo - Fração Ideal",
+   "unidade": "unidade",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do laudo de fração ideal de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Vistoria",
+     "d": "Visitamos o imóvel e registramos as informações e as fotos necessárias."
+    },
+    {
+     "t": "Análise técnica",
+     "d": "Estudamos os documentos, a legislação e os dados coletados."
+    },
+    {
+     "t": "Elaboração do laudo",
+     "d": "Redigimos o laudo com conclusão clara e responsabilidade técnica (ART)."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o laudo assinado, pronto para usar no processo."
+    }
+   ]
+  },
+  {
+   "cod": 29,
+   "nome": "Laudo - PRAD",
+   "unidade": "manual",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere à elaboração do PRAD (Plano de Recuperação de Áreas Degradadas) do imóvel, conforme exigência do órgão ambiental competente. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Vistoria",
+     "d": "Visitamos o imóvel e registramos as informações e as fotos necessárias."
+    },
+    {
+     "t": "Análise técnica",
+     "d": "Estudamos os documentos, a legislação e os dados coletados."
+    },
+    {
+     "t": "Elaboração do laudo",
+     "d": "Redigimos o laudo com conclusão clara e responsabilidade técnica (ART)."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o laudo assinado, pronto para usar no processo."
+    }
+   ]
+  },
+  {
+   "cod": 30,
+   "nome": "Laudo - Avaliação de Imóveis",
+   "unidade": "valor_venal",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do laudo de avaliação de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Vistoria",
+     "d": "Visitamos o imóvel e registramos as informações e as fotos necessárias."
+    },
+    {
+     "t": "Análise técnica",
+     "d": "Estudamos os documentos, a legislação e os dados coletados."
+    },
+    {
+     "t": "Elaboração do laudo",
+     "d": "Redigimos o laudo com conclusão clara e responsabilidade técnica (ART)."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o laudo assinado, pronto para usar no processo."
+    }
+   ]
+  },
+  {
+   "cod": 31,
+   "nome": "Laudo - Técnico",
+   "unidade": "valor_venal",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração de um laudo técnico de um imóvel com área de {area}. Este laudo deverá ser entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Vistoria",
+     "d": "Visitamos o imóvel e registramos as informações e as fotos necessárias."
+    },
+    {
+     "t": "Análise técnica",
+     "d": "Estudamos os documentos, a legislação e os dados coletados."
+    },
+    {
+     "t": "Elaboração do laudo",
+     "d": "Redigimos o laudo com conclusão clara e responsabilidade técnica (ART)."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o laudo assinado, pronto para usar no processo."
+    }
+   ]
+  },
+  {
+   "cod": 32,
+   "nome": "Prefeitura - Emissão Habite-se",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem do processo e acompanhamento para obtenção do habite-se de uma edificação com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Vistoria da obra",
+     "d": "Conferimos se a construção corresponde ao projeto aprovado e apontamos ajustes, se houver."
+    },
+    {
+     "t": "Protocolo do pedido",
+     "d": "Montamos e protocolamos o processo de habite-se na prefeitura."
+    },
+    {
+     "t": "Vistoria da prefeitura",
+     "d": "Acompanhamos a fiscalização e respondemos às exigências."
+    },
+    {
+     "t": "Emissão do habite-se",
+     "d": "Você recebe o habite-se, pronto para averbar a construção na matrícula."
+    }
+   ]
+  },
+  {
+   "cod": 33,
+   "nome": "Prefeitura - Emissão Alvará de Demolição",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do processo para emissão do alvará de demolição de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Montagem do processo",
+     "d": "Preparamos os requerimentos e os documentos do processo."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o processo no órgão responsável."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Emissão",
+     "d": "Você recebe o documento emitido."
+    }
+   ]
+  },
+  {
+   "cod": 34,
+   "nome": "Prefeitura - Emissão DAIA",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do processo para emissão da DAIA por parte dos orgãos ambientais, de um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Montagem do processo",
+     "d": "Preparamos os requerimentos e os documentos do processo."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o processo no órgão responsável."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Emissão",
+     "d": "Você recebe o documento emitido."
+    }
+   ]
+  },
+  {
+   "cod": 35,
+   "nome": "Prefeitura - Emissão Licença Corte de Árvore",
+   "unidade": "unidade",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do processo para emissão da licença para corte de arvores, por parte da prefeitura, para um imóvel com área de {area}. Este projeto deverá conter planta e memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Montagem do processo",
+     "d": "Preparamos os requerimentos e os documentos do processo."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o processo no órgão responsável."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Emissão",
+     "d": "Você recebe o documento emitido."
+    }
+   ]
+  },
+  {
+   "cod": 36,
+   "nome": "INCRA - Emissão CAR",
+   "unidade": "m2",
+   "area": "INCRA",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação de CAR de um imóvel no INCRA. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação de CAR no INCRA não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Mapeamento da área",
+     "d": "Delimitamos o imóvel, as áreas de preservação e a reserva legal."
+    },
+    {
+     "t": "Inscrição no CAR",
+     "d": "Fazemos o cadastro ambiental no sistema oficial."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o recibo do CAR, exigido para financiamento e para vender o imóvel rural."
+    }
+   ]
+  },
+  {
+   "cod": 37,
+   "nome": "CRI - Averbação Retificação",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Averbação da Retificação de área no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para a averbação."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de averbação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 38,
+   "nome": "CRI - Averbação Descaracterização",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Averbação da Descaracterização da área rural no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para a averbação."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de averbação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 39,
+   "nome": "CRI - Averbação Georreferenciamento",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Averbação do Georeferenciamento de área no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para a averbação."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de averbação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 40,
+   "nome": "CRI - Averbação Remembramento",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Averbação da Remembramento de área no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para a averbação."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de averbação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 41,
+   "nome": "CRI - Averbação Desmembramento",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Averbação do Desmembramento no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para a averbação."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de averbação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 42,
+   "nome": "CRI - Averbação Loteamento",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Averbação Loteamento no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para a averbação."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de averbação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 43,
+   "nome": "CRI - Averbação Condomínio",
+   "unidade": "unidade",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Averbação do Condomínio no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para a averbação."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de averbação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 44,
+   "nome": "CRI - Averbação Habite-se",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Averbação do Habite-se no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do habite-se",
+     "d": "Conferimos se o habite-se e a área construída batem com a matrícula."
+    },
+    {
+     "t": "Certidões",
+     "d": "Providenciamos a CND da obra (INSS) e as demais certidões exigidas."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de averbação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "A construção passa a constar na matrícula do imóvel."
+    }
+   ]
+  },
+  {
+   "cod": 45,
+   "nome": "CRI - Averbação Inserção de Medidas",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Averbação da Inserção de Medidas no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para a averbação."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de averbação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 46,
+   "nome": "CRI - Abertura de Matrícula",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo de Abertura de Matrícula no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para o registro."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de registro no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 47,
+   "nome": "CRI - Registro Divisão",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para Registro da Divisão no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para o registro."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de registro no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 48,
+   "nome": "CRI - Registro Estremação",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para Registro da Estremação no Cartório de Registro de Imóveis, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para o registro."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de registro no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 49,
+   "nome": "CRI - Registro Compra/Venda",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para Registro da Compra/Venda no Cartório de Registro de Imóveis. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Conferência da escritura",
+     "d": "Conferimos a escritura, o ITBI pago e as certidões."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o registro da compra no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Imóvel no seu nome",
+     "d": "Você recebe a matrícula atualizada com o imóvel no nome do comprador."
+    }
+   ]
+  },
+  {
+   "cod": 50,
+   "nome": "CRI - Registro Doação",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para Registro da Doação no Cartório de Registro de Imóveis. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Conferência da escritura",
+     "d": "Conferimos a escritura de doação, o ITCD pago e as certidões."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o registro da doação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "O imóvel passa para o nome de quem recebeu a doação."
+    }
+   ]
+  },
+  {
+   "cod": 51,
+   "nome": "CRI - Registro Usucapião",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para Registro da Usucapião no Cartório de Registro de Imóveis. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Conferência do processo",
+     "d": "Conferimos a sentença ou o reconhecimento extrajudicial, a planta e o memorial."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o registro da usucapião no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula no seu nome",
+     "d": "O cartório abre ou atualiza a matrícula em nome do novo proprietário."
+    }
+   ]
+  },
+  {
+   "cod": 52,
+   "nome": "CRI - Registro Inventário",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para Registro do Inventário no Cartório de Registro de Imóveis. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Conferência do inventário",
+     "d": "Conferimos a escritura ou o formal de partilha, o ITCD e as certidões."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o registro da partilha no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "O imóvel passa para o nome dos herdeiros."
+    }
+   ]
+  },
+  {
+   "cod": 53,
+   "nome": "CN - Escritura Estremação",
+   "unidade": "valor_venal",
+   "area": "CN",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Escritura de Estremação no Cartório de Notas, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no cartório de notas não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Certidões e impostos",
+     "d": "Reunimos as certidões das partes e do imóvel e orientamos os impostos devidos."
+    },
+    {
+     "t": "Minuta da escritura",
+     "d": "Preparamos a minuta com o Cartório de Notas e revisamos com você."
+    },
+    {
+     "t": "Assinatura",
+     "d": "As partes assinam no cartório, em um só dia."
+    },
+    {
+     "t": "Próximo passo",
+     "d": "A escritura segue para o registro na matrícula do imóvel."
+    }
+   ]
+  },
+  {
+   "cod": 54,
+   "nome": "CN - Escritura Divisão",
+   "unidade": "valor_venal",
+   "area": "CN",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Escritura de Divisão no Cartório de Notas, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no cartório de notas não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Certidões e impostos",
+     "d": "Reunimos as certidões das partes e do imóvel e orientamos os impostos devidos."
+    },
+    {
+     "t": "Minuta da escritura",
+     "d": "Preparamos a minuta com o Cartório de Notas e revisamos com você."
+    },
+    {
+     "t": "Assinatura",
+     "d": "As partes assinam no cartório, em um só dia."
+    },
+    {
+     "t": "Próximo passo",
+     "d": "A escritura segue para o registro na matrícula do imóvel."
+    }
+   ]
+  },
+  {
+   "cod": 55,
+   "nome": "CN - Escritura Condomínio",
+   "unidade": "unidade",
+   "area": "CN",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Escritura de Estremação no Cartório de Notas, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no cartório de notas não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Certidões e impostos",
+     "d": "Reunimos as certidões das partes e do imóvel e orientamos os impostos devidos."
+    },
+    {
+     "t": "Minuta da escritura",
+     "d": "Preparamos a minuta com o Cartório de Notas e revisamos com você."
+    },
+    {
+     "t": "Assinatura",
+     "d": "As partes assinam no cartório, em um só dia."
+    },
+    {
+     "t": "Próximo passo",
+     "d": "A escritura segue para o registro na matrícula do imóvel."
+    }
+   ]
+  },
+  {
+   "cod": 56,
+   "nome": "CN - Escritura Compra/Venda",
+   "unidade": "valor_venal",
+   "area": "CN",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Escritura de Compra/Venda no Cartório de Notas. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no cartório de notas não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Certidões e ITBI",
+     "d": "Reunimos as certidões das partes e do imóvel e orientamos o pagamento do ITBI."
+    },
+    {
+     "t": "Minuta da escritura",
+     "d": "Preparamos a escritura com o Cartório de Notas e revisamos com você."
+    },
+    {
+     "t": "Assinatura",
+     "d": "Comprador e vendedor assinam no cartório, em um só dia."
+    },
+    {
+     "t": "Próximo passo",
+     "d": "A escritura segue para o registro, que coloca o imóvel no nome do comprador."
+    }
+   ]
+  },
+  {
+   "cod": 57,
+   "nome": "CN - Escritura Doação",
+   "unidade": "valor_venal",
+   "area": "CN",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Escritura de Doação no Cartório de Notas. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no cartório de notas não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Certidões e ITCD",
+     "d": "Reunimos as certidões e orientamos o imposto estadual da doação."
+    },
+    {
+     "t": "Minuta da escritura",
+     "d": "Preparamos a escritura de doação com o Cartório de Notas."
+    },
+    {
+     "t": "Assinatura",
+     "d": "As partes assinam no cartório."
+    },
+    {
+     "t": "Próximo passo",
+     "d": "A escritura segue para o registro na matrícula."
+    }
+   ]
+  },
+  {
+   "cod": 58,
+   "nome": "CN - Escritura Usucapião",
+   "unidade": "valor_venal",
+   "area": "CN",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Escritura de Usucapião no Cartório de Notas. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no cartório de notas não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Planta e memorial",
+     "d": "Conferimos o levantamento, a planta e o memorial com ART."
+    },
+    {
+     "t": "Ata notarial",
+     "d": "O tabelião registra em ata o tempo e a forma da posse, com as provas."
+    },
+    {
+     "t": "Protocolo no Registro de Imóveis",
+     "d": "Ata, planta e documentos seguem para o pedido de usucapião extrajudicial."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Imóvel no seu nome",
+     "d": "Reconhecida a usucapião, o imóvel é registrado em seu nome."
+    }
+   ]
+  },
+  {
+   "cod": 59,
+   "nome": "CN - Escritura Inventário",
+   "unidade": "valor_venal",
+   "area": "CN",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Escritura de Inventário no Cartório de Notas. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no cartório de notas não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Levantamento dos bens",
+     "d": "Relacionamos os bens, as dívidas e os herdeiros."
+    },
+    {
+     "t": "ITCD",
+     "d": "Orientamos a declaração e o pagamento do imposto estadual."
+    },
+    {
+     "t": "Escritura de inventário",
+     "d": "Preparamos a escritura com o Cartório de Notas e o advogado."
+    },
+    {
+     "t": "Assinatura",
+     "d": "Herdeiros assinam no cartório; depois a partilha segue para o registro."
+    }
+   ]
+  },
+  {
+   "cod": 60,
+   "nome": "Prefeitura - Emissão de CPU",
+   "unidade": "manual",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere à montagem, protocolo e acompanhamento do processo para emissão da CPU (Certidão de Parâmetros Urbanísticos) junto à Prefeitura. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Montagem do processo",
+     "d": "Preparamos os requerimentos e os documentos do processo."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o processo no órgão responsável."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Emissão",
+     "d": "Você recebe o documento emitido."
+    }
+   ]
+  },
+  {
+   "cod": 61,
+   "nome": "RF - Emissão CND",
+   "unidade": "m2",
+   "area": "Receita Federal",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da CND (Certidão Negativa de Débitos) na Receita Federal. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço não está incluso neste orçamento e será de responsabilidade do CONTRATANTE.. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Cadastro da obra",
+     "d": "Regularizamos o cadastro da obra no sistema da Receita Federal."
+    },
+    {
+     "t": "Cálculo e guias",
+     "d": "Apuramos o valor devido e emitimos as guias, quando houver."
+    },
+    {
+     "t": "Emissão da CND",
+     "d": "Você recebe a certidão negativa, exigida para averbar a construção."
+    }
+   ]
+  },
+  {
+   "cod": 62,
+   "nome": "RE - Emissão de ITCD",
+   "unidade": "unidade",
+   "area": "Receita Estadual",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão do ITCD (Imposto sobre Transmissão Causa Mortis e Doação ) na Receita Estadual. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Declaração do ITCD",
+     "d": "Preenchemos a declaração do imposto de herança ou doação na Secretaria da Fazenda."
+    },
+    {
+     "t": "Guia de pagamento",
+     "d": "Você recebe a guia com o valor calculado pelo Estado."
+    },
+    {
+     "t": "Certidão de quitação",
+     "d": "Após o pagamento, emitimos a certidão para a escritura ou o registro."
+    }
+   ]
+  },
+  {
+   "cod": 63,
+   "nome": "Prefeitura - Emissão de ITBI",
+   "unidade": "unidade",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão do ITBI (Imposto sobre Transmissão de Bens Imóveis ) na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Declaração do ITBI",
+     "d": "Preenchemos a declaração da compra na prefeitura."
+    },
+    {
+     "t": "Guia de pagamento",
+     "d": "Você recebe a guia com o valor calculado pelo município."
+    },
+    {
+     "t": "Comprovante",
+     "d": "Com o pagamento, o comprovante segue para a escritura."
+    }
+   ]
+  },
+  {
+   "cod": 64,
+   "nome": "INCRA - Emissão de CCIR",
+   "unidade": "m2",
+   "area": "INCRA",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão do CCIR (Certificado de Cadastro de Imóvel Rural ) no INCRA. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Atualização no SNCR",
+     "d": "Atualizamos os dados do imóvel rural no cadastro do INCRA."
+    },
+    {
+     "t": "Emissão do CCIR",
+     "d": "Emitimos o certificado e a taxa, quando houver."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o CCIR, exigido para vender, financiar ou desmembrar o imóvel rural."
+    }
+   ]
+  },
+  {
+   "cod": 65,
+   "nome": "RF - Emissão de ITR",
+   "unidade": "unidade",
+   "area": "Receita Federal",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão do ITR (Imposto sobre a Propriedade Territorial Rural) no INCRA. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço não está incluso neste orçamento e será de responsabilidade do CONTRATANTE.. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Declaração do ITR",
+     "d": "Preenchemos a declaração anual do imóvel rural."
+    },
+    {
+     "t": "Envio à Receita",
+     "d": "Transmitimos a declaração no prazo."
+    },
+    {
+     "t": "Comprovante",
+     "d": "Você recebe o recibo e a guia do imposto, quando houver."
+    }
+   ]
+  },
+  {
+   "cod": 66,
+   "nome": "COPASA - Emissão de DTB",
+   "unidade": "unidade",
+   "area": "Copasa",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da DTB (Diretrizes Técnicas Básicas) na Copasa. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Pedido de diretrizes",
+     "d": "Protocolamos o pedido de diretrizes técnicas na concessionária."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe a DTB, exigida para aprovar loteamentos e empreendimentos."
+    }
+   ]
+  },
+  {
+   "cod": 67,
+   "nome": "Laudo - Compra e Venda",
+   "unidade": "valor_venal",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do laudo de Compra e Venda de um imóvel com área de {area}. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Vistoria",
+     "d": "Visitamos o imóvel e registramos as informações e as fotos necessárias."
+    },
+    {
+     "t": "Análise técnica",
+     "d": "Estudamos os documentos, a legislação e os dados coletados."
+    },
+    {
+     "t": "Elaboração do laudo",
+     "d": "Redigimos o laudo com conclusão clara e responsabilidade técnica (ART)."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o laudo assinado, pronto para usar no processo."
+    }
+   ]
+  },
+  {
+   "cod": 68,
+   "nome": "Laudo - Infraestrutura de Loteamento",
+   "unidade": "unidade",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do laudo de Infraestrutura de Loteamento de um imóvel com área de {area}. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Vistoria",
+     "d": "Visitamos o imóvel e registramos as informações e as fotos necessárias."
+    },
+    {
+     "t": "Análise técnica",
+     "d": "Estudamos os documentos, a legislação e os dados coletados."
+    },
+    {
+     "t": "Elaboração do laudo",
+     "d": "Redigimos o laudo com conclusão clara e responsabilidade técnica (ART)."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o laudo assinado, pronto para usar no processo."
+    }
+   ]
+  },
+  {
+   "cod": 69,
+   "nome": "Laudo - Ambiental de Loteamento",
+   "unidade": "unidade",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do laudo Ambiental de Loteamento de um imóvel com área de {area}. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Vistoria",
+     "d": "Visitamos o imóvel e registramos as informações e as fotos necessárias."
+    },
+    {
+     "t": "Análise técnica",
+     "d": "Estudamos os documentos, a legislação e os dados coletados."
+    },
+    {
+     "t": "Elaboração do laudo",
+     "d": "Redigimos o laudo com conclusão clara e responsabilidade técnica (ART)."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o laudo assinado, pronto para usar no processo."
+    }
+   ]
+  },
+  {
+   "cod": 70,
+   "nome": "Petição - Inventário",
+   "unidade": "manual",
+   "area": "Jurídico",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere à elaboração da petição de inventário do imóvel. O material elaborado poderá ser entregue ao cliente ou anexado para continuidade dos serviços subsequentes. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Análise jurídica",
+     "d": "Estudamos os documentos e definimos a melhor estratégia para o caso."
+    },
+    {
+     "t": "Elaboração da petição",
+     "d": "Redigimos a petição com os fatos, as provas e os pedidos."
+    },
+    {
+     "t": "Protocolo",
+     "d": "A petição é protocolada no órgão competente."
+    }
+   ]
+  },
+  {
+   "cod": 71,
+   "nome": "Petição - Divisão",
+   "unidade": "manual",
+   "area": "Jurídico",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Trata-se da elaboração da petição de divisão do imóvel. O serviço se refere ao processo legal de levantamento e partilha de bens, direitos e dividas num processo de inventário, com o objetivo de identificar o patrimonio do espólio. O material deverá ser utilizado para as etapas subsequentes do serviço contratado. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Análise jurídica",
+     "d": "Estudamos os documentos e definimos a melhor estratégia para o caso."
+    },
+    {
+     "t": "Elaboração da petição",
+     "d": "Redigimos a petição com os fatos, as provas e os pedidos."
+    },
+    {
+     "t": "Protocolo",
+     "d": "A petição é protocolada no órgão competente."
+    }
+   ]
+  },
+  {
+   "cod": 72,
+   "nome": "Petição - Adjudicação Compulsória",
+   "unidade": "manual",
+   "area": "Jurídico",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Trata-se da elaboração da petição de ajudcação compulsória, utilizado no processo de transferencia de propriedade de imóveis. O material deverá ser utilizado para as etapas subsequentes dos serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Análise jurídica",
+     "d": "Estudamos os documentos e definimos a melhor estratégia para o caso."
+    },
+    {
+     "t": "Elaboração da petição",
+     "d": "Redigimos a petição com os fatos, as provas e os pedidos."
+    },
+    {
+     "t": "Protocolo",
+     "d": "A petição é protocolada no órgão competente."
+    }
+   ]
+  },
+  {
+   "cod": 73,
+   "nome": "Fórum - Processo Adjudicação Compulsória",
+   "unidade": "manual",
+   "area": "Jurídico",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Trata-se da elaboração do processo de ajudcação compulsória, utilizado no processo de transferencia de propriedade de imóveis. O material deverá ser utilizado para as etapas subsequentes dos serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Preparação do processo",
+     "d": "Reunimos provas, plantas e documentos do caso."
+    },
+    {
+     "t": "Ajuizamento",
+     "d": "Protocolamos o processo no fórum."
+    },
+    {
+     "t": "Andamento",
+     "d": "Acompanhamos prazos, audiências e manifestações, com notícias a cada fase."
+    },
+    {
+     "t": "Sentença e registro",
+     "d": "Com a decisão, seguimos para o registro no cartório."
+    }
+   ]
+  },
+  {
+   "cod": 74,
+   "nome": "Fórum - Processo Divisão",
+   "unidade": "manual",
+   "area": "Jurídico",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Trata-se da elaboração da processo de divisão judicial. O material deverá ser utilizado para as etapas subsequentes dos serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Preparação do processo",
+     "d": "Reunimos provas, plantas e documentos do caso."
+    },
+    {
+     "t": "Ajuizamento",
+     "d": "Protocolamos o processo no fórum."
+    },
+    {
+     "t": "Andamento",
+     "d": "Acompanhamos prazos, audiências e manifestações, com notícias a cada fase."
+    },
+    {
+     "t": "Sentença e registro",
+     "d": "Com a decisão, seguimos para o registro no cartório."
+    }
+   ]
+  },
+  {
+   "cod": 75,
+   "nome": "Fórum - Processo Inventário",
+   "unidade": "manual",
+   "area": "Jurídico",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Trata-se da elaboração do processo de inventário no Fórum. O material deverá ser utilizado para as etapas subsequentes dos serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Preparação do processo",
+     "d": "Reunimos provas, plantas e documentos do caso."
+    },
+    {
+     "t": "Ajuizamento",
+     "d": "Protocolamos o processo no fórum."
+    },
+    {
+     "t": "Andamento",
+     "d": "Acompanhamos prazos, audiências e manifestações, com notícias a cada fase."
+    },
+    {
+     "t": "Sentença e registro",
+     "d": "Com a decisão, seguimos para o registro no cartório."
+    }
+   ]
+  },
+  {
+   "cod": 76,
+   "nome": "Fórum - Processo Usucapião",
+   "unidade": "manual",
+   "area": "Jurídico",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Trata-se da elaboração do processo de Usucapião no Fórum. O material deverá ser utilizado para as etapas subsequentes dos serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Planta e memorial",
+     "d": "Providenciamos o levantamento e a planta do imóvel com ART."
+    },
+    {
+     "t": "Petição inicial",
+     "d": "O processo é preparado com as provas da posse e protocolado no fórum."
+    },
+    {
+     "t": "Citações e manifestações",
+     "d": "Acompanhamos as intimações dos vizinhos, do município, do Estado e da União."
+    },
+    {
+     "t": "Sentença",
+     "d": "Com a sentença favorável, segue o registro do imóvel em seu nome."
+    }
+   ]
+  },
+  {
+   "cod": 77,
+   "nome": "CRI - Averbação Baixa de Usufruto",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para Averbação da Baixa de Usufruto no Cartório de Registro de Imóveis. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para a averbação."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de averbação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 78,
+   "nome": "CN - Escritura Divorcio Consensual",
+   "unidade": "valor_venal",
+   "area": "CN",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para emissão da Escritura de Divórcio no Cartório de Notas, de um imóvel com área de {area}. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no cartório de notas não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Partilha dos bens",
+     "d": "Organizamos o acordo de divisão dos bens do casal."
+    },
+    {
+     "t": "Minuta da escritura",
+     "d": "Preparamos a escritura com o Cartório de Notas e o advogado."
+    },
+    {
+     "t": "Assinatura",
+     "d": "O casal assina no cartório; depois a partilha segue para o registro."
+    }
+   ]
+  },
+  {
+   "cod": 79,
+   "nome": "CRI - Registro Divórcio Consensual",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para Registro do Divórcio no Cartório de Registro de Imóveis. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Conferência da escritura",
+     "d": "Conferimos a escritura de divórcio e a partilha."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o registro no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Os imóveis passam para o nome de quem ficou com cada um."
+    }
+   ]
+  },
+  {
+   "cod": 80,
+   "nome": "CRI - Averbação Baixa de Usufruto (Antes 2007)",
+   "unidade": "valor_venal",
+   "area": "CRI",
+   "segmento": "Processo.Acompanhamento",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para Averbação da baixa de usufruto no Cartório de Registro de Imóveis. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a este serviço no Cartório de Registro de Imóveis não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência e certidões",
+     "d": "Conferimos a matrícula e reunimos as certidões exigidas para a averbação."
+    },
+    {
+     "t": "Protocolo no cartório",
+     "d": "Protocolamos o pedido de averbação no Registro de Imóveis."
+    },
+    {
+     "t": "Acompanhamento",
+     "d": "Cuidamos das exigências e você recebe notícia de cada andamento, sem precisar correr atrás."
+    },
+    {
+     "t": "Matrícula atualizada",
+     "d": "Você recebe a certidão da matrícula já atualizada."
+    }
+   ]
+  },
+  {
+   "cod": 81,
+   "nome": "Laudo - Condomínio",
+   "unidade": "unidade",
+   "area": "Engenharia",
+   "segmento": "Projeto",
+   "descricao": "Se refere a elaboração do laudo de condomínio de um imóvel com {qtd} unidades. Este laudo deverá conter planta e/ou memorial descritivo à necessidade do serviço. O material elaborado será entregue ao cliente e/ou utilizado em outros serviços contratados. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Vistoria",
+     "d": "Visitamos o imóvel e registramos as informações e as fotos necessárias."
+    },
+    {
+     "t": "Análise técnica",
+     "d": "Estudamos os documentos, a legislação e os dados coletados."
+    },
+    {
+     "t": "Elaboração do laudo",
+     "d": "Redigimos o laudo com conclusão clara e responsabilidade técnica (ART)."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe o laudo assinado, pronto para usar no processo."
+    }
+   ]
+  },
+  {
+   "cod": 82,
+   "nome": "Medição - Diária de Topografia",
+   "unidade": "diaria",
+   "area": "Engenharia",
+   "segmento": "Medição",
+   "descricao": "Diária de topografia com medição e/ou locação de campo usando equipamentos de topografia de precisão para um total de diárias. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Agendamento",
+     "d": "Combinamos o dia, o local e o que precisa ser medido ou marcado."
+    },
+    {
+     "t": "Equipe em campo",
+     "d": "Um dia de trabalho com topógrafo e equipamentos de precisão."
+    },
+    {
+     "t": "Registro do trabalho",
+     "d": "Os dados do dia são organizados e conferidos."
+    },
+    {
+     "t": "Entrega",
+     "d": "Você recebe os dados ou as marcações combinadas."
+    }
+   ]
+  },
+  {
+   "cod": 83,
+   "nome": "Prefeitura - Aprovação Levantamento Planimétrico",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Levantamento Planimétrico na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Conferimos o projeto com as regras da prefeitura antes de protocolar, para evitar devolução."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o pedido de aprovação na prefeitura."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e respondemos a cada exigência."
+    },
+    {
+     "t": "Aprovação",
+     "d": "Você recebe o projeto aprovado, pronto para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 84,
+   "nome": "Prefeitura - Aprovação Usucapião",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Projeto de Usucapião na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Conferimos o projeto com as regras da prefeitura antes de protocolar, para evitar devolução."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o pedido de aprovação na prefeitura."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e respondemos a cada exigência."
+    },
+    {
+     "t": "Aprovação",
+     "d": "Você recebe o projeto aprovado, pronto para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 85,
+   "nome": "Prefeitura - Aprovação Retificação",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Projeto de Retificação na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Conferimos o projeto com as regras da prefeitura antes de protocolar, para evitar devolução."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o pedido de aprovação na prefeitura."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e respondemos a cada exigência."
+    },
+    {
+     "t": "Aprovação",
+     "d": "Você recebe o projeto aprovado, pronto para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 86,
+   "nome": "Prefeitura - Aprovação Desmembramento",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Projeto de Desmembramento na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Conferimos o projeto com as regras da prefeitura antes de protocolar, para evitar devolução."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o pedido de aprovação na prefeitura."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e respondemos a cada exigência."
+    },
+    {
+     "t": "Aprovação",
+     "d": "Você recebe o projeto aprovado, pronto para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 87,
+   "nome": "Prefeitura - Aprovação Remembramento",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Projeto de Remembramento na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Conferimos o projeto com as regras da prefeitura antes de protocolar, para evitar devolução."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o pedido de aprovação na prefeitura."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e respondemos a cada exigência."
+    },
+    {
+     "t": "Aprovação",
+     "d": "Você recebe o projeto aprovado, pronto para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 88,
+   "nome": "Prefeitura - Aprovação Divisão",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Projeto de Divisão na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Conferimos o projeto com as regras da prefeitura antes de protocolar, para evitar devolução."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o pedido de aprovação na prefeitura."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e respondemos a cada exigência."
+    },
+    {
+     "t": "Aprovação",
+     "d": "Você recebe o projeto aprovado, pronto para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 89,
+   "nome": "Prefeitura - Aprovação Terraplenagem",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Projeto de Terraplanagem na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Conferimos o projeto com as regras da prefeitura antes de protocolar, para evitar devolução."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o pedido de aprovação na prefeitura."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e respondemos a cada exigência."
+    },
+    {
+     "t": "Aprovação",
+     "d": "Você recebe o projeto aprovado, pronto para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 90,
+   "nome": "Prefeitura - Aprovação REURB",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Projeto de REURB na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Protocolo da REURB",
+     "d": "Protocolamos o requerimento e o projeto de regularização no município."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise técnica e respondemos às exigências."
+    },
+    {
+     "t": "Emissão da CRF",
+     "d": "O município emite a Certidão de Regularização Fundiária."
+    },
+    {
+     "t": "Próximo passo",
+     "d": "A CRF segue para o cartório registrar os lotes."
+    }
+   ]
+  },
+  {
+   "cod": 91,
+   "nome": "Prefeitura - Aprovação Diretrizes Loteamento",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação das Diretrizes do Loteamento na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Conferimos o projeto com as regras da prefeitura antes de protocolar, para evitar devolução."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o pedido de aprovação na prefeitura."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e respondemos a cada exigência."
+    },
+    {
+     "t": "Aprovação",
+     "d": "Você recebe o projeto aprovado, pronto para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 92,
+   "nome": "Prefeitura - Aprovação Loteamento",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Levantamento Planimétrico na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Conferimos o projeto com as regras da prefeitura antes de protocolar, para evitar devolução."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o pedido de aprovação na prefeitura."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e respondemos a cada exigência."
+    },
+    {
+     "t": "Aprovação",
+     "d": "Você recebe o projeto aprovado, pronto para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 93,
+   "nome": "Prefeitura - Aprovação Obra Existente",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Projeto Arquitetônico de Obra Existente na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Conferimos o projeto com as regras da prefeitura antes de protocolar, para evitar devolução."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o pedido de aprovação na prefeitura."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e respondemos a cada exigência."
+    },
+    {
+     "t": "Aprovação",
+     "d": "Você recebe o projeto aprovado, pronto para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 94,
+   "nome": "Prefeitura - Aprovação Arquitetônico Novo",
+   "unidade": "m2",
+   "area": "Prefeitura",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Projeto Arquitetônico de obra nova na Prefeitura. A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Conferência do projeto",
+     "d": "Conferimos o projeto com as regras da prefeitura antes de protocolar, para evitar devolução."
+    },
+    {
+     "t": "Protocolo",
+     "d": "Protocolamos o pedido de aprovação na prefeitura."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e respondemos a cada exigência."
+    },
+    {
+     "t": "Aprovação",
+     "d": "Você recebe o projeto aprovado, pronto para a próxima etapa."
+    }
+   ]
+  },
+  {
+   "cod": 95,
+   "nome": "Bombeiro - Aprovação de AVCB",
+   "unidade": "m2",
+   "area": "Bombeiros",
+   "segmento": "Projeto",
+   "descricao": "Se refere a montagem, protocolo e acompanhamento do processo para aprovação do Projeto de AVCB no CBMG (Corpo de Bombeiros de Minhas Gerais). A Contratada deverá fazer a averiguação periódica do processo. O pagamento das taxas inerentes a aprovação do projeto na Prefeitura não está incluso neste orçamento e será de responsabilidade do CONTRATANTE. Tempo de entrega estimado de {prazo} dias após a conclusão da etapa anterior.",
+   "etapas": [
+    {
+     "t": "Conversa e análise do caso",
+     "d": "Entendemos o que você precisa, olhamos os documentos que você já tem e confirmamos o caminho mais curto."
+    },
+    {
+     "t": "Lista de documentos",
+     "d": "Você recebe a lista do que é necessário para o seu caso e nos envia por WhatsApp ou e-mail."
+    },
+    {
+     "t": "Protocolo no Corpo de Bombeiros",
+     "d": "Protocolamos o projeto de prevenção e combate a incêndio."
+    },
+    {
+     "t": "Análise e exigências",
+     "d": "Acompanhamos a análise e fazemos os ajustes pedidos."
+    },
+    {
+     "t": "Vistoria",
+     "d": "Acompanhamos a vistoria no imóvel."
+    },
+    {
+     "t": "AVCB",
+     "d": "Você recebe o Auto de Vistoria do Corpo de Bombeiros."
+    }
+   ]
+  }
+ ],
+ "faixas": {
+  "1": [
+   {
+    "inf": 1.0,
+    "sup": 250.0,
+    "preco": 1000.0,
+    "hto": 5.0,
+    "prazo": 15
+   },
+   {
+    "inf": 251.0,
+    "sup": 500.0,
+    "preco": 1200.0,
+    "hto": 5.5,
+    "prazo": 15
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 1400.0,
+    "hto": 6.0,
+    "prazo": 15
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 1600.0,
+    "hto": 6.5,
+    "prazo": 15
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 1800.0,
+    "hto": 7.0,
+    "prazo": 15
+   },
+   {
+    "inf": 10001.0,
+    "sup": 100000.0,
+    "preco": 2000.0,
+    "hto": 8.0,
+    "prazo": 15
+   },
+   {
+    "inf": 20001.0,
+    "sup": 1000000.0,
+    "preco": 2200.0,
+    "hto": 9.0,
+    "prazo": 15
+   },
+   {
+    "inf": 50001.0,
+    "sup": 2000000.0,
+    "preco": 3000.0,
+    "hto": 11.0,
+    "prazo": 15
+   },
+   {
+    "inf": 100001.0,
+    "sup": 5000000.0,
+    "preco": 4000.0,
+    "hto": 13.0,
+    "prazo": 15
+   },
+   {
+    "inf": 200001.0,
+    "sup": 9999999999.0,
+    "preco": 6000.0,
+    "hto": 15.0,
+    "prazo": 15
+   }
+  ],
+  "2": [
+   {
+    "inf": 1.0,
+    "sup": 250.0,
+    "preco": 1000.0,
+    "hto": 5.0,
+    "prazo": 15
+   },
+   {
+    "inf": 251.0,
+    "sup": 500.0,
+    "preco": 1200.0,
+    "hto": 5.5,
+    "prazo": 15
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 1500.0,
+    "hto": 6.0,
+    "prazo": 15
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 2000.0,
+    "hto": 6.5,
+    "prazo": 15
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 3000.0,
+    "hto": 7.0,
+    "prazo": 15
+   },
+   {
+    "inf": 10001.0,
+    "sup": 100000.0,
+    "preco": 4000.0,
+    "hto": 8.0,
+    "prazo": 15
+   },
+   {
+    "inf": 100001.0,
+    "sup": 1000000.0,
+    "preco": 6000.0,
+    "hto": 9.0,
+    "prazo": 15
+   },
+   {
+    "inf": 1000001.0,
+    "sup": 2000000.0,
+    "preco": 9000.0,
+    "hto": 11.0,
+    "prazo": 15
+   },
+   {
+    "inf": 2000001.0,
+    "sup": 5000000.0,
+    "preco": 15000.0,
+    "hto": 13.0,
+    "prazo": 15
+   },
+   {
+    "inf": 5000001.0,
+    "sup": 9999999999.0,
+    "preco": 30000.0,
+    "hto": 15.0,
+    "prazo": 15
+   }
+  ],
+  "3": [
+   {
+    "inf": 1.0,
+    "sup": 100.0,
+    "preco": 1000.0,
+    "hto": 3.0,
+    "prazo": 15
+   },
+   {
+    "inf": 101.0,
+    "sup": 200.0,
+    "preco": 1200.0,
+    "hto": 3.5,
+    "prazo": 15
+   },
+   {
+    "inf": 201.0,
+    "sup": 300.0,
+    "preco": 1300.0,
+    "hto": 4.0,
+    "prazo": 15
+   },
+   {
+    "inf": 301.0,
+    "sup": 500.0,
+    "preco": 1500.0,
+    "hto": 4.5,
+    "prazo": 15
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 2000.0,
+    "hto": 5.0,
+    "prazo": 15
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 3000.0,
+    "hto": 5.5,
+    "prazo": 15
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 15
+   },
+   {
+    "inf": 10001.0,
+    "sup": 9999999.0,
+    "preco": 8000.0,
+    "hto": 6.5,
+    "prazo": 15
+   }
+  ],
+  "82": [
+   {
+    "inf": 1.0,
+    "sup": 10.0,
+    "preco": 1900.0,
+    "hto": 8.0,
+    "prazo": 15
+   },
+   {
+    "inf": 11.0,
+    "sup": 50.0,
+    "preco": 1800.0,
+    "hto": 8.0,
+    "prazo": 15
+   },
+   {
+    "inf": 51.0,
+    "sup": 99999999.0,
+    "preco": 1750.0,
+    "hto": 8.0,
+    "prazo": 15
+   }
+  ],
+  "37": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "38": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "39": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "40": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "41": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "43": [
+   {
+    "inf": 1.0,
+    "sup": 3.0,
+    "preco": 1800.0,
+    "hto": 5.0,
+    "prazo": 75
+   },
+   {
+    "inf": 4.0,
+    "sup": 6.0,
+    "preco": 3600.0,
+    "hto": 5.5,
+    "prazo": 75
+   },
+   {
+    "inf": 7.0,
+    "sup": 12.0,
+    "preco": 4800.0,
+    "hto": 6.0,
+    "prazo": 75
+   },
+   {
+    "inf": 13.0,
+    "sup": 20.0,
+    "preco": 6000.0,
+    "hto": 6.5,
+    "prazo": 75
+   },
+   {
+    "inf": 21.0,
+    "sup": 30.0,
+    "preco": 7500.0,
+    "hto": 7.0,
+    "prazo": 75
+   },
+   {
+    "inf": 31.0,
+    "sup": 50.0,
+    "preco": 9000.0,
+    "hto": 7.5,
+    "prazo": 75
+   },
+   {
+    "inf": 51.0,
+    "sup": 9999999.0,
+    "preco": 12000.0,
+    "hto": 8.0,
+    "prazo": 75
+   }
+  ],
+  "44": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "45": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "46": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 1300.0,
+    "hto": 4.0,
+    "prazo": 120
+   }
+  ],
+  "47": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "48": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "49": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "50": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "51": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "52": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "53": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 2000.0,
+    "hto": 8.0,
+    "prazo": 75
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2500.0,
+    "hto": 9.0,
+    "prazo": 75
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 3500.0,
+    "hto": 10.0,
+    "prazo": 75
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 4500.0,
+    "hto": 11.0,
+    "prazo": 75
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 6000.0,
+    "hto": 12.0,
+    "prazo": 75
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 7500.0,
+    "hto": 13.0,
+    "prazo": 75
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 10000.0,
+    "hto": 14.0,
+    "prazo": 75
+   }
+  ],
+  "54": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 2000.0,
+    "hto": 8.0,
+    "prazo": 75
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2500.0,
+    "hto": 9.0,
+    "prazo": 75
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 3500.0,
+    "hto": 10.0,
+    "prazo": 75
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 4500.0,
+    "hto": 11.0,
+    "prazo": 75
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 6000.0,
+    "hto": 12.0,
+    "prazo": 75
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 7500.0,
+    "hto": 13.0,
+    "prazo": 75
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 10000.0,
+    "hto": 14.0,
+    "prazo": 75
+   }
+  ],
+  "56": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 2000.0,
+    "hto": 5.0,
+    "prazo": 75
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2500.0,
+    "hto": 5.5,
+    "prazo": 75
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 3500.0,
+    "hto": 6.0,
+    "prazo": 75
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 4500.0,
+    "hto": 6.5,
+    "prazo": 75
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 6000.0,
+    "hto": 7.0,
+    "prazo": 75
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 7500.0,
+    "hto": 7.5,
+    "prazo": 75
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 10000.0,
+    "hto": 8.0,
+    "prazo": 75
+   }
+  ],
+  "57": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 75
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 75
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 75
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 75
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 75
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 75
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 75
+   }
+  ],
+  "58": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 2000.0,
+    "hto": 8.0,
+    "prazo": 75
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2500.0,
+    "hto": 9.0,
+    "prazo": 75
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 3500.0,
+    "hto": 10.0,
+    "prazo": 75
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 4500.0,
+    "hto": 11.0,
+    "prazo": 75
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 6000.0,
+    "hto": 12.0,
+    "prazo": 75
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 7500.0,
+    "hto": 13.0,
+    "prazo": 75
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 10000.0,
+    "hto": 14.0,
+    "prazo": 75
+   }
+  ],
+  "59": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 3000.0,
+    "hto": 5.0,
+    "prazo": 75
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 75
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 75
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 7000.0,
+    "hto": 6.5,
+    "prazo": 75
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 9000.0,
+    "hto": 7.0,
+    "prazo": 75
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 12000.0,
+    "hto": 7.5,
+    "prazo": 75
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 15000.0,
+    "hto": 8.0,
+    "prazo": 75
+   }
+  ],
+  "77": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "78": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 3000.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 7000.0,
+    "hto": 6.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 9000.0,
+    "hto": 7.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 12000.0,
+    "hto": 7.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 15000.0,
+    "hto": 8.0,
+    "prazo": 120
+   }
+  ],
+  "79": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "80": [
+   {
+    "inf": 1.0,
+    "sup": 105000.0,
+    "preco": 1500.0,
+    "hto": 3.0,
+    "prazo": 120
+   },
+   {
+    "inf": 105001.0,
+    "sup": 280000.0,
+    "preco": 2000.0,
+    "hto": 3.5,
+    "prazo": 120
+   },
+   {
+    "inf": 280001.0,
+    "sup": 560000.0,
+    "preco": 2500.0,
+    "hto": 4.0,
+    "prazo": 120
+   },
+   {
+    "inf": 560001.0,
+    "sup": 840000.0,
+    "preco": 3000.0,
+    "hto": 4.5,
+    "prazo": 120
+   },
+   {
+    "inf": 840001.0,
+    "sup": 1120000.0,
+    "preco": 3500.0,
+    "hto": 5.0,
+    "prazo": 120
+   },
+   {
+    "inf": 1120001.0,
+    "sup": 3200000.0,
+    "preco": 4000.0,
+    "hto": 5.5,
+    "prazo": 120
+   },
+   {
+    "inf": 3200001.0,
+    "sup": 99999999.0,
+    "preco": 5000.0,
+    "hto": 6.0,
+    "prazo": 120
+   }
+  ],
+  "4": [
+   {
+    "inf": 1.0,
+    "sup": 250.0,
+    "preco": 2000.0,
+    "hto": 5.0,
+    "prazo": 35
+   },
+   {
+    "inf": 251.0,
+    "sup": 500.0,
+    "preco": 2200.0,
+    "hto": 5.5,
+    "prazo": 35
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 2500.0,
+    "hto": 6.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 3000.0,
+    "hto": 6.5,
+    "prazo": 35
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 5000.0,
+    "hto": 7.0,
+    "prazo": 35
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 8000.0,
+    "hto": 7.5,
+    "prazo": 35
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 10000.0,
+    "hto": 8.0,
+    "prazo": 35
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 15000.0,
+    "hto": 9.0,
+    "prazo": 35
+   },
+   {
+    "inf": 100001.0,
+    "sup": 200000.0,
+    "preco": 18000.0,
+    "hto": 10.0,
+    "prazo": 35
+   },
+   {
+    "inf": 200001.0,
+    "sup": 9999999.0,
+    "preco": 20000.0,
+    "hto": 11.0,
+    "prazo": 35
+   }
+  ],
+  "5": [
+   {
+    "inf": 1.0,
+    "sup": 250.0,
+    "preco": 2000.0,
+    "hto": 5.0,
+    "prazo": 35
+   },
+   {
+    "inf": 251.0,
+    "sup": 500.0,
+    "preco": 2200.0,
+    "hto": 5.5,
+    "prazo": 35
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 2500.0,
+    "hto": 6.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 3000.0,
+    "hto": 6.5,
+    "prazo": 35
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 5000.0,
+    "hto": 7.0,
+    "prazo": 35
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 8000.0,
+    "hto": 7.5,
+    "prazo": 35
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 10000.0,
+    "hto": 8.0,
+    "prazo": 35
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 15000.0,
+    "hto": 9.0,
+    "prazo": 35
+   },
+   {
+    "inf": 100001.0,
+    "sup": 200000.0,
+    "preco": 18000.0,
+    "hto": 10.0,
+    "prazo": 35
+   },
+   {
+    "inf": 200001.0,
+    "sup": 9999999.0,
+    "preco": 20000.0,
+    "hto": 11.0,
+    "prazo": 35
+   }
+  ],
+  "6": [
+   {
+    "inf": 1.0,
+    "sup": 250.0,
+    "preco": 2000.0,
+    "hto": 5.0,
+    "prazo": 30
+   },
+   {
+    "inf": 251.0,
+    "sup": 500.0,
+    "preco": 2200.0,
+    "hto": 5.5,
+    "prazo": 30
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 2500.0,
+    "hto": 6.0,
+    "prazo": 30
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 3000.0,
+    "hto": 6.5,
+    "prazo": 30
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 5000.0,
+    "hto": 7.0,
+    "prazo": 30
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 8000.0,
+    "hto": 7.5,
+    "prazo": 30
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 10000.0,
+    "hto": 8.0,
+    "prazo": 30
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 15000.0,
+    "hto": 9.0,
+    "prazo": 30
+   },
+   {
+    "inf": 100001.0,
+    "sup": 200000.0,
+    "preco": 18000.0,
+    "hto": 10.0,
+    "prazo": 30
+   },
+   {
+    "inf": 200001.0,
+    "sup": 9999999.0,
+    "preco": 20000.0,
+    "hto": 11.0,
+    "prazo": 30
+   }
+  ],
+  "7": [
+   {
+    "inf": 1.0,
+    "sup": 250.0,
+    "preco": 3000.0,
+    "hto": 5.0,
+    "prazo": 35
+   },
+   {
+    "inf": 251.0,
+    "sup": 500.0,
+    "preco": 3200.0,
+    "hto": 5.5,
+    "prazo": 35
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 3500.0,
+    "hto": 6.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 4000.0,
+    "hto": 6.5,
+    "prazo": 35
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 5000.0,
+    "hto": 7.0,
+    "prazo": 35
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 8000.0,
+    "hto": 7.5,
+    "prazo": 35
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 10000.0,
+    "hto": 8.0,
+    "prazo": 35
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 15000.0,
+    "hto": 9.0,
+    "prazo": 35
+   },
+   {
+    "inf": 100001.0,
+    "sup": 200000.0,
+    "preco": 18000.0,
+    "hto": 10.0,
+    "prazo": 35
+   },
+   {
+    "inf": 200001.0,
+    "sup": 9999999.0,
+    "preco": 20000.0,
+    "hto": 11.0,
+    "prazo": 35
+   }
+  ],
+  "8": [
+   {
+    "inf": 1.0,
+    "sup": 250.0,
+    "preco": 3000.0,
+    "hto": 5.0,
+    "prazo": 35
+   },
+   {
+    "inf": 251.0,
+    "sup": 500.0,
+    "preco": 3200.0,
+    "hto": 5.5,
+    "prazo": 35
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 3500.0,
+    "hto": 6.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 4000.0,
+    "hto": 6.5,
+    "prazo": 35
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 5000.0,
+    "hto": 7.0,
+    "prazo": 35
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 8000.0,
+    "hto": 7.5,
+    "prazo": 35
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 10000.0,
+    "hto": 8.0,
+    "prazo": 35
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 15000.0,
+    "hto": 9.0,
+    "prazo": 35
+   },
+   {
+    "inf": 100001.0,
+    "sup": 200000.0,
+    "preco": 18000.0,
+    "hto": 10.0,
+    "prazo": 35
+   },
+   {
+    "inf": 200001.0,
+    "sup": 9999999.0,
+    "preco": 20000.0,
+    "hto": 11.0,
+    "prazo": 35
+   }
+  ],
+  "9": [
+   {
+    "inf": 1.0,
+    "sup": 250.0,
+    "preco": 1400.0,
+    "hto": 5.0,
+    "prazo": 35
+   },
+   {
+    "inf": 251.0,
+    "sup": 500.0,
+    "preco": 1600.0,
+    "hto": 5.5,
+    "prazo": 35
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 1800.0,
+    "hto": 6.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 2000.0,
+    "hto": 6.5,
+    "prazo": 35
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 2200.0,
+    "hto": 7.0,
+    "prazo": 35
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 2500.0,
+    "hto": 7.5,
+    "prazo": 35
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 3000.0,
+    "hto": 8.0,
+    "prazo": 35
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 4000.0,
+    "hto": 9.0,
+    "prazo": 35
+   },
+   {
+    "inf": 100001.0,
+    "sup": 200000.0,
+    "preco": 6000.0,
+    "hto": 10.0,
+    "prazo": 35
+   },
+   {
+    "inf": 200001.0,
+    "sup": 9999999.0,
+    "preco": 8000.0,
+    "hto": 11.0,
+    "prazo": 35
+   }
+  ],
+  "10": [
+   {
+    "inf": 1.0,
+    "sup": 250.0,
+    "preco": 2500.0,
+    "hto": 5.0,
+    "prazo": 55
+   },
+   {
+    "inf": 251.0,
+    "sup": 500.0,
+    "preco": 2500.0,
+    "hto": 5.5,
+    "prazo": 55
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 3000.0,
+    "hto": 6.0,
+    "prazo": 55
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 3500.0,
+    "hto": 6.5,
+    "prazo": 55
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 5000.0,
+    "hto": 7.0,
+    "prazo": 55
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 6500.0,
+    "hto": 7.5,
+    "prazo": 55
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 8000.0,
+    "hto": 8.0,
+    "prazo": 55
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 10000.0,
+    "hto": 9.0,
+    "prazo": 55
+   },
+   {
+    "inf": 100001.0,
+    "sup": 200000.0,
+    "preco": 15000.0,
+    "hto": 10.0,
+    "prazo": 55
+   },
+   {
+    "inf": 200001.0,
+    "sup": 9999999.0,
+    "preco": 20000.0,
+    "hto": 11.0,
+    "prazo": 55
+   }
+  ],
+  "12": [
+   {
+    "inf": 1.0,
+    "sup": 250.0,
+    "preco": 2000.0,
+    "hto": 5.0,
+    "prazo": 35
+   },
+   {
+    "inf": 251.0,
+    "sup": 500.0,
+    "preco": 2200.0,
+    "hto": 5.5,
+    "prazo": 35
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 2500.0,
+    "hto": 6.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 3000.0,
+    "hto": 6.5,
+    "prazo": 35
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 5000.0,
+    "hto": 7.0,
+    "prazo": 35
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 8000.0,
+    "hto": 7.5,
+    "prazo": 35
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 10000.0,
+    "hto": 8.0,
+    "prazo": 35
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 15000.0,
+    "hto": 9.0,
+    "prazo": 35
+   },
+   {
+    "inf": 100001.0,
+    "sup": 200000.0,
+    "preco": 18000.0,
+    "hto": 10.0,
+    "prazo": 35
+   },
+   {
+    "inf": 200001.0,
+    "sup": 9999999.0,
+    "preco": 20000.0,
+    "hto": 11.0,
+    "prazo": 35
+   }
+  ],
+  "13": [
+   {
+    "inf": 1.0,
+    "sup": 50000.0,
+    "preco": 3200.0,
+    "hto": 7.5,
+    "prazo": 35
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 3800.0,
+    "hto": 8.0,
+    "prazo": 35
+   },
+   {
+    "inf": 100001.0,
+    "sup": 150000.0,
+    "preco": 4400.0,
+    "hto": 8.5,
+    "prazo": 35
+   },
+   {
+    "inf": 150001.0,
+    "sup": 200000.0,
+    "preco": 5000.0,
+    "hto": 9.0,
+    "prazo": 35
+   },
+   {
+    "inf": 200001.0,
+    "sup": 250000.0,
+    "preco": 5600.0,
+    "hto": 9.5,
+    "prazo": 35
+   },
+   {
+    "inf": 250001.0,
+    "sup": 300000.0,
+    "preco": 6000.0,
+    "hto": 10.0,
+    "prazo": 35
+   },
+   {
+    "inf": 300001.0,
+    "sup": 500000.0,
+    "preco": 6400.0,
+    "hto": 10.5,
+    "prazo": 35
+   },
+   {
+    "inf": 500001.0,
+    "sup": 1000000.0,
+    "preco": 7400.0,
+    "hto": 11.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1000001.0,
+    "sup": 1500000.0,
+    "preco": 8400.0,
+    "hto": 11.5,
+    "prazo": 35
+   },
+   {
+    "inf": 1500001.0,
+    "sup": 9999999.0,
+    "preco": 10500.0,
+    "hto": 12.0,
+    "prazo": 35
+   }
+  ],
+  "14": [
+   {
+    "inf": 1.0,
+    "sup": 1000.0,
+    "preco": 4000.0,
+    "hto": 8.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 4500.0,
+    "hto": 8.5,
+    "prazo": 35
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 5000.0,
+    "hto": 9.0,
+    "prazo": 35
+   },
+   {
+    "inf": 10001.0,
+    "sup": 50000.0,
+    "preco": 6000.0,
+    "hto": 9.5,
+    "prazo": 35
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 8000.0,
+    "hto": 10.0,
+    "prazo": 35
+   },
+   {
+    "inf": 100001.0,
+    "sup": 200000.0,
+    "preco": 12000.0,
+    "hto": 10.5,
+    "prazo": 35
+   },
+   {
+    "inf": 200001.0,
+    "sup": 500000.0,
+    "preco": 15000.0,
+    "hto": 11.0,
+    "prazo": 35
+   },
+   {
+    "inf": 500001.0,
+    "sup": 1000000.0,
+    "preco": 18000.0,
+    "hto": 13.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1000001.0,
+    "sup": 2000000.0,
+    "preco": 20000.0,
+    "hto": 15.0,
+    "prazo": 35
+   },
+   {
+    "inf": 2000001.0,
+    "sup": 9999999.0,
+    "preco": 30000.0,
+    "hto": 20.0,
+    "prazo": 35
+   }
+  ],
+  "15": [
+   {
+    "inf": 1.0,
+    "sup": 1000.0,
+    "preco": 3000.0,
+    "hto": 8.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 3200.0,
+    "hto": 8.5,
+    "prazo": 35
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 3500.0,
+    "hto": 9.0,
+    "prazo": 35
+   },
+   {
+    "inf": 10001.0,
+    "sup": 50000.0,
+    "preco": 4000.0,
+    "hto": 9.5,
+    "prazo": 35
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 5000.0,
+    "hto": 10.0,
+    "prazo": 35
+   },
+   {
+    "inf": 100001.0,
+    "sup": 200000.0,
+    "preco": 8000.0,
+    "hto": 10.5,
+    "prazo": 35
+   },
+   {
+    "inf": 200001.0,
+    "sup": 500000.0,
+    "preco": 10000.0,
+    "hto": 11.0,
+    "prazo": 35
+   },
+   {
+    "inf": 500001.0,
+    "sup": 1000000.0,
+    "preco": 15000.0,
+    "hto": 13.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1000001.0,
+    "sup": 2000000.0,
+    "preco": 18000.0,
+    "hto": 15.0,
+    "prazo": 35
+   },
+   {
+    "inf": 2000001.0,
+    "sup": 9999999.0,
+    "preco": 20000.0,
+    "hto": 20.0,
+    "prazo": 35
+   }
+  ],
+  "16": [
+   {
+    "inf": 1.0,
+    "sup": 1000.0,
+    "preco": 3000.0,
+    "hto": 8.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 3200.0,
+    "hto": 8.5,
+    "prazo": 35
+   },
+   {
+    "inf": 5001.0,
+    "sup": 10000.0,
+    "preco": 3500.0,
+    "hto": 9.0,
+    "prazo": 35
+   },
+   {
+    "inf": 10001.0,
+    "sup": 50000.0,
+    "preco": 4000.0,
+    "hto": 9.5,
+    "prazo": 35
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 5000.0,
+    "hto": 10.0,
+    "prazo": 35
+   },
+   {
+    "inf": 100001.0,
+    "sup": 200000.0,
+    "preco": 8000.0,
+    "hto": 10.5,
+    "prazo": 35
+   },
+   {
+    "inf": 200001.0,
+    "sup": 500000.0,
+    "preco": 10000.0,
+    "hto": 11.0,
+    "prazo": 35
+   },
+   {
+    "inf": 500001.0,
+    "sup": 1000000.0,
+    "preco": 15000.0,
+    "hto": 13.0,
+    "prazo": 35
+   },
+   {
+    "inf": 1000001.0,
+    "sup": 2000000.0,
+    "preco": 18000.0,
+    "hto": 15.0,
+    "prazo": 35
+   },
+   {
+    "inf": 2000001.0,
+    "sup": 9999999.0,
+    "preco": 20000.0,
+    "hto": 20.0,
+    "prazo": 35
+   }
+  ],
+  "18": [
+   {
+    "inf": 1.0,
+    "sup": 100.0,
+    "preco": 8000.0,
+    "hto": 15.0,
+    "prazo": 65
+   },
+   {
+    "inf": 101.0,
+    "sup": 500.0,
+    "preco": 9000.0,
+    "hto": 17.0,
+    "prazo": 65
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 12000.0,
+    "hto": 19.0,
+    "prazo": 65
+   },
+   {
+    "inf": 1001.0,
+    "sup": 9999999.0,
+    "preco": 20000.0,
+    "hto": 20.0,
+    "prazo": 65
+   }
+  ],
+  "19": [
+   {
+    "inf": 1.0,
+    "sup": 10000.0,
+    "preco": 7000.0,
+    "hto": 18.0,
+    "prazo": 120
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 8000.0,
+    "hto": 20.0,
+    "prazo": 120
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 10000.0,
+    "hto": 22.0,
+    "prazo": 120
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 15000.0,
+    "hto": 24.0,
+    "prazo": 120
+   },
+   {
+    "inf": 100001.0,
+    "sup": 300000.0,
+    "preco": 20000.0,
+    "hto": 26.0,
+    "prazo": 120
+   },
+   {
+    "inf": 300001.0,
+    "sup": 9999999.0,
+    "preco": 30000.0,
+    "hto": 28.0,
+    "prazo": 120
+   }
+  ],
+  "20": [
+   {
+    "inf": 1.0,
+    "sup": 10000.0,
+    "preco": 7000.0,
+    "hto": 20.0,
+    "prazo": 85
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 8000.0,
+    "hto": 22.0,
+    "prazo": 85
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 10000.0,
+    "hto": 24.0,
+    "prazo": 85
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 15000.0,
+    "hto": 26.0,
+    "prazo": 85
+   },
+   {
+    "inf": 100001.0,
+    "sup": 300000.0,
+    "preco": 20000.0,
+    "hto": 28.0,
+    "prazo": 85
+   },
+   {
+    "inf": 300001.0,
+    "sup": 9999999.0,
+    "preco": 30000.0,
+    "hto": 30.0,
+    "prazo": 85
+   }
+  ],
+  "21": [
+   {
+    "inf": 1.0,
+    "sup": 10000.0,
+    "preco": 4000.0,
+    "hto": 18.0,
+    "prazo": 55
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 5000.0,
+    "hto": 20.0,
+    "prazo": 55
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 7000.0,
+    "hto": 22.0,
+    "prazo": 55
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 10000.0,
+    "hto": 24.0,
+    "prazo": 55
+   },
+   {
+    "inf": 100001.0,
+    "sup": 300000.0,
+    "preco": 15000.0,
+    "hto": 26.0,
+    "prazo": 55
+   },
+   {
+    "inf": 300001.0,
+    "sup": 9999999.0,
+    "preco": 30000.0,
+    "hto": 28.0,
+    "prazo": 55
+   }
+  ],
+  "22": [
+   {
+    "inf": 1.0,
+    "sup": 10000.0,
+    "preco": 4000.0,
+    "hto": 18.0,
+    "prazo": 55
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 5000.0,
+    "hto": 20.0,
+    "prazo": 55
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 7000.0,
+    "hto": 22.0,
+    "prazo": 55
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 10000.0,
+    "hto": 24.0,
+    "prazo": 55
+   },
+   {
+    "inf": 100001.0,
+    "sup": 300000.0,
+    "preco": 15000.0,
+    "hto": 26.0,
+    "prazo": 55
+   },
+   {
+    "inf": 300001.0,
+    "sup": 9999999.0,
+    "preco": 30000.0,
+    "hto": 28.0,
+    "prazo": 55
+   }
+  ],
+  "23": [
+   {
+    "inf": 1.0,
+    "sup": 10000.0,
+    "preco": 4000.0,
+    "hto": 18.0,
+    "prazo": 55
+   },
+   {
+    "inf": 10001.0,
+    "sup": 20000.0,
+    "preco": 5000.0,
+    "hto": 20.0,
+    "prazo": 55
+   },
+   {
+    "inf": 20001.0,
+    "sup": 50000.0,
+    "preco": 7000.0,
+    "hto": 22.0,
+    "prazo": 55
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 10000.0,
+    "hto": 24.0,
+    "prazo": 55
+   },
+   {
+    "inf": 100001.0,
+    "sup": 300000.0,
+    "preco": 15000.0,
+    "hto": 26.0,
+    "prazo": 55
+   },
+   {
+    "inf": 300001.0,
+    "sup": 9999999.0,
+    "preco": 30000.0,
+    "hto": 28.0,
+    "prazo": 55
+   }
+  ],
+  "24": [
+   {
+    "inf": 1.0,
+    "sup": 100.0,
+    "preco": 2500.0,
+    "hto": 14.5,
+    "prazo": 60
+   },
+   {
+    "inf": 101.0,
+    "sup": 200.0,
+    "preco": 3500.0,
+    "hto": 15.0,
+    "prazo": 60
+   },
+   {
+    "inf": 201.0,
+    "sup": 300.0,
+    "preco": 4000.0,
+    "hto": 15.5,
+    "prazo": 60
+   },
+   {
+    "inf": 301.0,
+    "sup": 500.0,
+    "preco": 5000.0,
+    "hto": 16.0,
+    "prazo": 60
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 6000.0,
+    "hto": 16.5,
+    "prazo": 60
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 8000.0,
+    "hto": 17.0,
+    "prazo": 60
+   },
+   {
+    "inf": 5001.0,
+    "sup": 9999999.0,
+    "preco": 10000.0,
+    "hto": 17.5,
+    "prazo": 60
+   }
+  ],
+  "25": [
+   {
+    "inf": 1.0,
+    "sup": 100.0,
+    "preco": 2500.0,
+    "hto": 14.5,
+    "prazo": 60
+   },
+   {
+    "inf": 101.0,
+    "sup": 200.0,
+    "preco": 3500.0,
+    "hto": 15.0,
+    "prazo": 60
+   },
+   {
+    "inf": 201.0,
+    "sup": 300.0,
+    "preco": 4000.0,
+    "hto": 15.5,
+    "prazo": 60
+   },
+   {
+    "inf": 301.0,
+    "sup": 500.0,
+    "preco": 5000.0,
+    "hto": 16.0,
+    "prazo": 60
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 6000.0,
+    "hto": 16.5,
+    "prazo": 60
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 8000.0,
+    "hto": 17.0,
+    "prazo": 60
+   },
+   {
+    "inf": 5001.0,
+    "sup": 9999999.0,
+    "preco": 10000.0,
+    "hto": 17.5,
+    "prazo": 60
+   }
+  ],
+  "26": [
+   {
+    "inf": 1.0,
+    "sup": 100.0,
+    "preco": 2500.0,
+    "hto": 14.5,
+    "prazo": 60
+   },
+   {
+    "inf": 101.0,
+    "sup": 200.0,
+    "preco": 3500.0,
+    "hto": 15.0,
+    "prazo": 60
+   },
+   {
+    "inf": 201.0,
+    "sup": 300.0,
+    "preco": 4000.0,
+    "hto": 15.5,
+    "prazo": 60
+   },
+   {
+    "inf": 301.0,
+    "sup": 500.0,
+    "preco": 5000.0,
+    "hto": 16.0,
+    "prazo": 60
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 6000.0,
+    "hto": 16.5,
+    "prazo": 60
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 8000.0,
+    "hto": 17.0,
+    "prazo": 60
+   },
+   {
+    "inf": 5001.0,
+    "sup": 9999999.0,
+    "preco": 0.0,
+    "hto": 0.0,
+    "prazo": 0
+   }
+  ],
+  "27": [
+   {
+    "inf": 1.0,
+    "sup": 300.0,
+    "preco": 1500.0,
+    "hto": 14.5,
+    "prazo": 50
+   },
+   {
+    "inf": 301.0,
+    "sup": 500.0,
+    "preco": 2000.0,
+    "hto": 15.0,
+    "prazo": 50
+   },
+   {
+    "inf": 501.0,
+    "sup": 900.0,
+    "preco": 2500.0,
+    "hto": 15.5,
+    "prazo": 50
+   },
+   {
+    "inf": 901.0,
+    "sup": 1000.0,
+    "preco": 3500.0,
+    "hto": 16.0,
+    "prazo": 50
+   },
+   {
+    "inf": 1001.0,
+    "sup": 2000.0,
+    "preco": 4000.0,
+    "hto": 16.5,
+    "prazo": 50
+   },
+   {
+    "inf": 2001.0,
+    "sup": 9999999.0,
+    "preco": 0.0,
+    "hto": 17.0,
+    "prazo": 50
+   }
+  ],
+  "28": [
+   {
+    "inf": 1.0,
+    "sup": 5.0,
+    "preco": 1100.0,
+    "hto": 7.5,
+    "prazo": 20
+   },
+   {
+    "inf": 6.0,
+    "sup": 10.0,
+    "preco": 1500.0,
+    "hto": 8.0,
+    "prazo": 20
+   },
+   {
+    "inf": 11.0,
+    "sup": 20.0,
+    "preco": 2100.0,
+    "hto": 8.5,
+    "prazo": 20
+   },
+   {
+    "inf": 21.0,
+    "sup": 50.0,
+    "preco": 4100.0,
+    "hto": 9.0,
+    "prazo": 20
+   },
+   {
+    "inf": 51.0,
+    "sup": 9999999.0,
+    "preco": 6000.0,
+    "hto": 10.0,
+    "prazo": 20
+   }
+  ],
+  "30": [
+   {
+    "inf": 1.0,
+    "sup": 100000.0,
+    "preco": 1500.0,
+    "hto": 7.5,
+    "prazo": 45
+   },
+   {
+    "inf": 100001.0,
+    "sup": 500000.0,
+    "preco": 2500.0,
+    "hto": 8.0,
+    "prazo": 45
+   },
+   {
+    "inf": 500001.0,
+    "sup": 1000000.0,
+    "preco": 3500.0,
+    "hto": 8.5,
+    "prazo": 45
+   },
+   {
+    "inf": 1000001.0,
+    "sup": 5000000.0,
+    "preco": 5550.0,
+    "hto": 9.0,
+    "prazo": 45
+   },
+   {
+    "inf": 5000001.0,
+    "sup": 10000000.0,
+    "preco": 8000.0,
+    "hto": 10.0,
+    "prazo": 45
+   },
+   {
+    "inf": 10000001.0,
+    "sup": 999999999.0,
+    "preco": 12000.0,
+    "hto": 12.0,
+    "prazo": 45
+   }
+  ],
+  "31": [
+   {
+    "inf": 1.0,
+    "sup": 100000.0,
+    "preco": 1500.0,
+    "hto": 7.5,
+    "prazo": 45
+   },
+   {
+    "inf": 100001.0,
+    "sup": 500000.0,
+    "preco": 2500.0,
+    "hto": 8.0,
+    "prazo": 45
+   },
+   {
+    "inf": 500001.0,
+    "sup": 1000000.0,
+    "preco": 3500.0,
+    "hto": 8.5,
+    "prazo": 45
+   },
+   {
+    "inf": 1000001.0,
+    "sup": 5000000.0,
+    "preco": 5550.0,
+    "hto": 9.0,
+    "prazo": 45
+   },
+   {
+    "inf": 5000001.0,
+    "sup": 10000000.0,
+    "preco": 8000.0,
+    "hto": 10.0,
+    "prazo": 45
+   },
+   {
+    "inf": 10000001.0,
+    "sup": 999999999.0,
+    "preco": 12000.0,
+    "hto": 12.0,
+    "prazo": 45
+   }
+  ],
+  "32": [
+   {
+    "inf": 1.0,
+    "sup": 100.0,
+    "preco": 2500.0,
+    "hto": 14.5,
+    "prazo": 60
+   },
+   {
+    "inf": 101.0,
+    "sup": 200.0,
+    "preco": 3500.0,
+    "hto": 15.0,
+    "prazo": 60
+   },
+   {
+    "inf": 201.0,
+    "sup": 300.0,
+    "preco": 4000.0,
+    "hto": 15.5,
+    "prazo": 60
+   },
+   {
+    "inf": 301.0,
+    "sup": 500.0,
+    "preco": 5000.0,
+    "hto": 16.0,
+    "prazo": 60
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 6000.0,
+    "hto": 16.5,
+    "prazo": 60
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 8000.0,
+    "hto": 17.0,
+    "prazo": 60
+   },
+   {
+    "inf": 5001.0,
+    "sup": 9999999.0,
+    "preco": 10000.0,
+    "hto": 17.5,
+    "prazo": 60
+   }
+  ],
+  "33": [
+   {
+    "inf": 1.0,
+    "sup": 100.0,
+    "preco": 1500.0,
+    "hto": 14.5,
+    "prazo": 60
+   },
+   {
+    "inf": 101.0,
+    "sup": 200.0,
+    "preco": 2000.0,
+    "hto": 15.0,
+    "prazo": 60
+   },
+   {
+    "inf": 201.0,
+    "sup": 300.0,
+    "preco": 2500.0,
+    "hto": 15.5,
+    "prazo": 60
+   },
+   {
+    "inf": 301.0,
+    "sup": 500.0,
+    "preco": 2800.0,
+    "hto": 16.0,
+    "prazo": 60
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 3000.0,
+    "hto": 16.5,
+    "prazo": 60
+   },
+   {
+    "inf": 1001.0,
+    "sup": 5000.0,
+    "preco": 4000.0,
+    "hto": 17.0,
+    "prazo": 60
+   },
+   {
+    "inf": 5001.0,
+    "sup": 9999999.0,
+    "preco": 5000.0,
+    "hto": 17.5,
+    "prazo": 60
+   }
+  ],
+  "34": [
+   {
+    "inf": 1.0,
+    "sup": 9999999.0,
+    "preco": 2000.0,
+    "hto": 12.0,
+    "prazo": 60
+   }
+  ],
+  "35": [
+   {
+    "inf": 1.0,
+    "sup": 9999999.0,
+    "preco": 2000.0,
+    "hto": 12.0,
+    "prazo": 60
+   }
+  ],
+  "36": [
+   {
+    "inf": 1.0,
+    "sup": 50000.0,
+    "preco": 1100.0,
+    "hto": 3.0,
+    "prazo": 60
+   },
+   {
+    "inf": 50001.0,
+    "sup": 100000.0,
+    "preco": 1900.0,
+    "hto": 3.0,
+    "prazo": 60
+   },
+   {
+    "inf": 100001.0,
+    "sup": 500000.0,
+    "preco": 2500.0,
+    "hto": 3.0,
+    "prazo": 60
+   },
+   {
+    "inf": 500001.0,
+    "sup": 9999999.0,
+    "preco": 4000.0,
+    "hto": 3.0,
+    "prazo": 60
+   }
+  ],
+  "61": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 1250.0,
+    "hto": 4.5,
+    "prazo": 35
+   }
+  ],
+  "62": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 1800.0,
+    "hto": 4.5,
+    "prazo": 35
+   }
+  ],
+  "63": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 800.0,
+    "hto": 4.5,
+    "prazo": 56
+   }
+  ],
+  "64": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 1200.0,
+    "hto": 4.5,
+    "prazo": 35
+   }
+  ],
+  "65": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 1200.0,
+    "hto": 4.5,
+    "prazo": 35
+   }
+  ],
+  "66": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 1200.0,
+    "hto": 4.5,
+    "prazo": 35
+   }
+  ],
+  "67": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 1200.0,
+    "hto": 4.5,
+    "prazo": 35
+   }
+  ],
+  "68": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 1200.0,
+    "hto": 4.5,
+    "prazo": 35
+   }
+  ],
+  "69": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 1200.0,
+    "hto": 4.5,
+    "prazo": 35
+   }
+  ],
+  "83": [
+   {
+    "inf": 1.0,
+    "sup": 1000.0,
+    "preco": 1000.0,
+    "hto": 6.0,
+    "prazo": 56
+   },
+   {
+    "inf": 1001.0,
+    "sup": 99999999.0,
+    "preco": 1450.0,
+    "hto": 8.0,
+    "prazo": 56
+   }
+  ],
+  "84": [
+   {
+    "inf": 1.0,
+    "sup": 1000.0,
+    "preco": 1000.0,
+    "hto": 6.0,
+    "prazo": 56
+   },
+   {
+    "inf": 1001.0,
+    "sup": 99999999.0,
+    "preco": 1450.0,
+    "hto": 8.0,
+    "prazo": 56
+   }
+  ],
+  "85": [
+   {
+    "inf": 1.0,
+    "sup": 1000.0,
+    "preco": 1000.0,
+    "hto": 6.0,
+    "prazo": 56
+   },
+   {
+    "inf": 1001.0,
+    "sup": 99999999.0,
+    "preco": 1450.0,
+    "hto": 8.0,
+    "prazo": 56
+   }
+  ],
+  "86": [
+   {
+    "inf": 1.0,
+    "sup": 1000.0,
+    "preco": 1000.0,
+    "hto": 6.0,
+    "prazo": 56
+   },
+   {
+    "inf": 1001.0,
+    "sup": 99999999.0,
+    "preco": 1450.0,
+    "hto": 8.0,
+    "prazo": 56
+   }
+  ],
+  "87": [
+   {
+    "inf": 1.0,
+    "sup": 1000.0,
+    "preco": 1000.0,
+    "hto": 6.0,
+    "prazo": 56
+   },
+   {
+    "inf": 1001.0,
+    "sup": 99999999.0,
+    "preco": 1450.0,
+    "hto": 8.0,
+    "prazo": 56
+   }
+  ],
+  "88": [
+   {
+    "inf": 1.0,
+    "sup": 1000.0,
+    "preco": 1450.0,
+    "hto": 6.0,
+    "prazo": 56
+   },
+   {
+    "inf": 1001.0,
+    "sup": 99999999.0,
+    "preco": 1900.0,
+    "hto": 8.0,
+    "prazo": 56
+   }
+  ],
+  "89": [
+   {
+    "inf": 1.0,
+    "sup": 1000.0,
+    "preco": 1450.0,
+    "hto": 6.0,
+    "prazo": 65
+   },
+   {
+    "inf": 1001.0,
+    "sup": 99999999.0,
+    "preco": 1900.0,
+    "hto": 8.0,
+    "prazo": 65
+   }
+  ],
+  "91": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 2500.0,
+    "hto": 12.0,
+    "prazo": 90
+   }
+  ],
+  "92": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 3000.0,
+    "hto": 16.0,
+    "prazo": 120
+   }
+  ],
+  "93": [
+   {
+    "inf": 1.0,
+    "sup": 500.0,
+    "preco": 1000.0,
+    "hto": 6.0,
+    "prazo": 56
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 1500.0,
+    "hto": 8.0,
+    "prazo": 56
+   },
+   {
+    "inf": 1001.0,
+    "sup": 9999999.0,
+    "preco": 2000.0,
+    "hto": 10.0,
+    "prazo": 65
+   }
+  ],
+  "94": [
+   {
+    "inf": 1.0,
+    "sup": 500.0,
+    "preco": 1000.0,
+    "hto": 6.0,
+    "prazo": 56
+   },
+   {
+    "inf": 501.0,
+    "sup": 1000.0,
+    "preco": 1500.0,
+    "hto": 8.0,
+    "prazo": 56
+   },
+   {
+    "inf": 1001.0,
+    "sup": 9999999.0,
+    "preco": 2000.0,
+    "hto": 10.0,
+    "prazo": 65
+   }
+  ],
+  "95": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 1500.0,
+    "hto": 8.0,
+    "prazo": 95
+   }
+  ],
+  "55": [
+   {
+    "inf": 1.0,
+    "sup": 3.0,
+    "preco": 1800.0,
+    "hto": 5.0,
+    "prazo": 75
+   },
+   {
+    "inf": 4.0,
+    "sup": 6.0,
+    "preco": 3600.0,
+    "hto": 5.5,
+    "prazo": 75
+   },
+   {
+    "inf": 7.0,
+    "sup": 12.0,
+    "preco": 4800.0,
+    "hto": 6.0,
+    "prazo": 75
+   },
+   {
+    "inf": 13.0,
+    "sup": 20.0,
+    "preco": 6000.0,
+    "hto": 6.5,
+    "prazo": 75
+   },
+   {
+    "inf": 21.0,
+    "sup": 30.0,
+    "preco": 7500.0,
+    "hto": 7.0,
+    "prazo": 75
+   },
+   {
+    "inf": 31.0,
+    "sup": 50.0,
+    "preco": 9000.0,
+    "hto": 7.5,
+    "prazo": 75
+   },
+   {
+    "inf": 51.0,
+    "sup": 9999999.0,
+    "preco": 12000.0,
+    "hto": 8.0,
+    "prazo": 75
+   }
+  ],
+  "81": [
+   {
+    "inf": 1.0,
+    "sup": 99999999.0,
+    "preco": 1500.0,
+    "hto": 5.0,
+    "prazo": 35
+   }
+  ]
+ },
+ "custos": [
+  {
+   "area": "Engenharia",
+   "descricao": "ART",
+   "valor": 103.03,
+   "tipo": "interno"
+  },
+  {
+   "area": "Engenharia",
+   "descricao": "Impressões e plotagens",
+   "valor": 20.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Engenharia",
+   "descricao": "Deslocamento (Km ida e volta)",
+   "valor": 1.4,
+   "tipo": "interno"
+  },
+  {
+   "area": "Engenharia",
+   "descricao": "Alimentação",
+   "valor": 25.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Engenharia",
+   "descricao": "Hospedagem",
+   "valor": 120.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Engenharia",
+   "descricao": "Mão de Obra Terceirizada",
+   "valor": 0.0,
+   "tipo": "terceiros"
+  },
+  {
+   "area": "Engenharia",
+   "descricao": "Locação de equipamentos",
+   "valor": 0.0,
+   "tipo": "locacao"
+  },
+  {
+   "area": "Engenharia",
+   "descricao": "Comissão de vendas p/ Parceiros",
+   "valor": 0.0,
+   "tipo": "vendas"
+  },
+  {
+   "area": "Engenharia",
+   "descricao": "Reconhecimento de Firma",
+   "valor": 10.94,
+   "tipo": "interno"
+  },
+  {
+   "area": "Prefeitura",
+   "descricao": "TAXA DE APROVAÇÃO - Prefeitura",
+   "valor": 0.0,
+   "tipo": "taxa"
+  },
+  {
+   "area": "Prefeitura",
+   "descricao": "Impressões e plotagens",
+   "valor": 20.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Prefeitura",
+   "descricao": "Deslocamento (Km ida e volta)",
+   "valor": 1.4,
+   "tipo": "interno"
+  },
+  {
+   "area": "Prefeitura",
+   "descricao": "Alimentação",
+   "valor": 25.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Prefeitura",
+   "descricao": "Hospedagem",
+   "valor": 120.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Prefeitura",
+   "descricao": "Mão de Obra Terceirizada",
+   "valor": 0.0,
+   "tipo": "terceiros"
+  },
+  {
+   "area": "Prefeitura",
+   "descricao": "Locação de equipamentos",
+   "valor": 0.0,
+   "tipo": "locacao"
+  },
+  {
+   "area": "Prefeitura",
+   "descricao": "Outros Custos operacionais",
+   "valor": 0.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "CRI",
+   "descricao": "EMOLUMENTOS - CRI",
+   "valor": 0.0,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Prenotação",
+   "valor": 65.31,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Arquivamento",
+   "valor": 13.16,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Processamento Usucapião",
+   "valor": 3061.16,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Abertura de Matrícula",
+   "valor": 89.5,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Processamento Loteamento",
+   "valor": 33.74,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Averbação Lote Loteamento",
+   "valor": 8.03,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Notificação Extrajudicial",
+   "valor": 216.06,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Diligência",
+   "valor": 39.96,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Sucitar Dúvida",
+   "valor": 35.59,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Descaracterização",
+   "valor": 35.59,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Averbação Informações Complem.",
+   "valor": 35.59,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Emol. Divórcio Consensual",
+   "valor": 639.66,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Tx de Averb Condominio",
+   "valor": 33.74,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Tx de Averb Cond. acima 12 unid.",
+   "valor": 6.56,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CRI",
+   "descricao": "Tx para Baixa de Usufruto",
+   "valor": 35.59,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "EMOLUMENTOS - CARTÓRIO DE NOTAS",
+   "valor": 0.0,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "Certidão Atualizada",
+   "valor": 40.28,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "Certidão Atualizada de Onos",
+   "valor": 62.78,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "Certidão Atualizada de Ações",
+   "valor": 62.78,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "Certidão Registro Civil",
+   "valor": 63.11,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "Certidão Registro Civil C Avereb.",
+   "valor": 74.47,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "Procuração Genérica",
+   "valor": 67.25,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "Procuração de Situação Jurídica",
+   "valor": 213.08,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "Reconhecimento de Firma",
+   "valor": 10.94,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "Tx de Escritura Condominio",
+   "valor": 33.74,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "Tx de Escritura Cond. acima 12 unid.",
+   "valor": 6.56,
+   "tipo": "taxa"
+  },
+  {
+   "area": "CN",
+   "descricao": "Arquivamentos",
+   "valor": 13.16,
+   "tipo": "interno"
+  },
+  {
+   "area": "Bombeiros",
+   "descricao": "TAXAS BOMBEIROS",
+   "valor": 0.0,
+   "tipo": "taxa"
+  },
+  {
+   "area": "Bombeiros",
+   "descricao": "Impressões e plotagens",
+   "valor": 20.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Bombeiros",
+   "descricao": "Deslocamento (Km ida e volta)",
+   "valor": 1.4,
+   "tipo": "interno"
+  },
+  {
+   "area": "Bombeiros",
+   "descricao": "Alimentação",
+   "valor": 25.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Bombeiros",
+   "descricao": "Hospedagem",
+   "valor": 120.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Bombeiros",
+   "descricao": "Mão de Obra Terceirizada",
+   "valor": 0.0,
+   "tipo": "terceiros"
+  },
+  {
+   "area": "Bombeiros",
+   "descricao": "Locação de equipamentos",
+   "valor": 0.0,
+   "tipo": "locacao"
+  },
+  {
+   "area": "Jurídico",
+   "descricao": "TAXAS JURIDICO",
+   "valor": 0.0,
+   "tipo": "taxa"
+  },
+  {
+   "area": "Jurídico",
+   "descricao": "Impressões e plotagens",
+   "valor": 20.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Jurídico",
+   "descricao": "Deslocamento (Km ida e volta)",
+   "valor": 1.4,
+   "tipo": "interno"
+  },
+  {
+   "area": "Jurídico",
+   "descricao": "Alimentação",
+   "valor": 25.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Jurídico",
+   "descricao": "Hospedagem",
+   "valor": 120.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Jurídico",
+   "descricao": "Mão de Obra Auxiliar",
+   "valor": 0.0,
+   "tipo": "terceiros"
+  },
+  {
+   "area": "Jurídico",
+   "descricao": "Locação de equipamentos",
+   "valor": 0.0,
+   "tipo": "locacao"
+  },
+  {
+   "area": "Jurídico",
+   "descricao": "Comissão de vendas p/ Parceiros",
+   "valor": 0.0,
+   "tipo": "vendas"
+  },
+  {
+   "area": "INCRA",
+   "descricao": "Impressões e plotagens",
+   "valor": 20.0,
+   "tipo": "taxa"
+  },
+  {
+   "area": "INCRA",
+   "descricao": "Deslocamento (Km ida e volta)",
+   "valor": 1.4,
+   "tipo": "interno"
+  },
+  {
+   "area": "INCRA",
+   "descricao": "Alimentação",
+   "valor": 25.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "INCRA",
+   "descricao": "Hospedagem",
+   "valor": 120.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "INCRA",
+   "descricao": "Mão de Obra Auxiliar",
+   "valor": 0.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "INCRA",
+   "descricao": "Locação de equipamentos",
+   "valor": 0.0,
+   "tipo": "terceiros"
+  },
+  {
+   "area": "INCRA",
+   "descricao": "Comissão de vendas p/ Parceiros",
+   "valor": 0.0,
+   "tipo": "locacao"
+  },
+  {
+   "area": "Receita Federal",
+   "descricao": "Impressões e plotagens",
+   "valor": 20.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Receita Federal",
+   "descricao": "Deslocamento (Km ida e volta)",
+   "valor": 1.4,
+   "tipo": "interno"
+  },
+  {
+   "area": "Receita Federal",
+   "descricao": "Alimentação",
+   "valor": 25.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Receita Federal",
+   "descricao": "Hospedagem",
+   "valor": 120.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Receita Federal",
+   "descricao": "Mão de Obra Terceirizada",
+   "valor": 0.0,
+   "tipo": "terceiros"
+  },
+  {
+   "area": "Receita Federal",
+   "descricao": "Locação de equipamentos",
+   "valor": 0.0,
+   "tipo": "locacao"
+  },
+  {
+   "area": "Receita Federal",
+   "descricao": "Comissão de vendas p/ Parceiros",
+   "valor": 0.0,
+   "tipo": "vendas"
+  },
+  {
+   "area": "Receita Estadual",
+   "descricao": "Impressões e plotagens",
+   "valor": 20.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Receita Estadual",
+   "descricao": "Deslocamento (Km ida e volta)",
+   "valor": 1.4,
+   "tipo": "interno"
+  },
+  {
+   "area": "Receita Estadual",
+   "descricao": "Alimentação",
+   "valor": 25.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Receita Estadual",
+   "descricao": "Hospedagem",
+   "valor": 120.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "Receita Estadual",
+   "descricao": "Mão de Obra Auxiliar",
+   "valor": 0.0,
+   "tipo": "terceiros"
+  },
+  {
+   "area": "Receita Estadual",
+   "descricao": "Locação de equipamentos",
+   "valor": 0.0,
+   "tipo": "locacao"
+  },
+  {
+   "area": "Receita Estadual",
+   "descricao": "Comissão de vendas p/ Parceiros",
+   "valor": 0.0,
+   "tipo": "vendas"
+  },
+  {
+   "area": "COPASA",
+   "descricao": "Impressões e plotagens",
+   "valor": 20.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "COPASA",
+   "descricao": "Deslocamento (Km ida e volta)",
+   "valor": 1.4,
+   "tipo": "interno"
+  },
+  {
+   "area": "COPASA",
+   "descricao": "Alimentação",
+   "valor": 25.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "COPASA",
+   "descricao": "Hospedagem",
+   "valor": 120.0,
+   "tipo": "interno"
+  },
+  {
+   "area": "COPASA",
+   "descricao": "Mão de Obra Auxiliar",
+   "valor": 0.0,
+   "tipo": "terceiros"
+  },
+  {
+   "area": "COPASA",
+   "descricao": "Locação de equipamentos",
+   "valor": 0.0,
+   "tipo": "locacao"
+  },
+  {
+   "area": "COPASA",
+   "descricao": "Comissão de vendas p/ Parceiros",
+   "valor": 0.0,
+   "tipo": "vendas"
+  }
+ ],
+ "emolumentos": {
+  "cri": {
+   "faixas": [
+    {
+     "inf": 1,
+     "sup": 1400,
+     "valor": 224.99
+    },
+    {
+     "inf": 1400.01,
+     "sup": 2720,
+     "valor": 367
+    },
+    {
+     "inf": 2720.01,
+     "sup": 5440,
+     "valor": 531.85
+    },
+    {
+     "inf": 5440.01,
+     "sup": 7000,
+     "valor": 736.29
+    },
+    {
+     "inf": 7000.01,
+     "sup": 14000,
+     "valor": 981.85
+    },
+    {
+     "inf": 14000.01,
+     "sup": 28000,
+     "valor": 1268.51
+    },
+    {
+     "inf": 28000.01,
+     "sup": 42000,
+     "valor": 1595.57
+    },
+    {
+     "inf": 42000.01,
+     "sup": 56000,
+     "valor": 1964.09
+    },
+    {
+     "inf": 56000.01,
+     "sup": 70000,
+     "valor": 2373.37
+    },
+    {
+     "inf": 70000.01,
+     "sup": 105000,
+     "valor": 2987.03
+    },
+    {
+     "inf": 105000.01,
+     "sup": 140000,
+     "valor": 3792.41
+    },
+    {
+     "inf": 140000.01,
+     "sup": 175000,
+     "valor": 4055.5
+    },
+    {
+     "inf": 175000.01,
+     "sup": 210000,
+     "valor": 4319.05
+    },
+    {
+     "inf": 210000.01,
+     "sup": 280000,
+     "valor": 4857.74
+    },
+    {
+     "inf": 280000.01,
+     "sup": 350000,
+     "valor": 4991.56
+    },
+    {
+     "inf": 350000.01,
+     "sup": 420000,
+     "valor": 5125.99
+    },
+    {
+     "inf": 420000.01,
+     "sup": 560000,
+     "valor": 5615.93
+    },
+    {
+     "inf": 560000.01,
+     "sup": 700000,
+     "valor": 5924.58
+    },
+    {
+     "inf": 700000.01,
+     "sup": 840000,
+     "valor": 6233.86
+    },
+    {
+     "inf": 840000.01,
+     "sup": 1120000,
+     "valor": 6974.65
+    },
+    {
+     "inf": 1120000.01,
+     "sup": 1400000,
+     "valor": 7554.75
+    },
+    {
+     "inf": 1400000.01,
+     "sup": 1680000,
+     "valor": 8135.84
+    },
+    {
+     "inf": 1680000.01,
+     "sup": 3200000,
+     "valor": 8718.12
+    },
+    {
+     "inf": 3200000.01,
+     "sup": 3700000,
+     "valor": 12943.91
+    }
+   ],
+   "atos": [
+    {
+     "ato": "Prenotação",
+     "valor": 65.31
+    },
+    {
+     "ato": "Arquivamento",
+     "valor": 13.16
+    },
+    {
+     "ato": "Processamento Usucapião",
+     "valor": 3061.16
+    },
+    {
+     "ato": "Abertura de Matrícula",
+     "valor": 89.5
+    },
+    {
+     "ato": "Processamento Loteamento",
+     "valor": 33.74
+    },
+    {
+     "ato": "Averbação Lote Loteamento",
+     "valor": 8.03
+    },
+    {
+     "ato": "Notificação Extrajudicial",
+     "valor": 216.06
+    },
+    {
+     "ato": "Diligência",
+     "valor": 39.96
+    },
+    {
+     "ato": "Sucitar Dúvida",
+     "valor": 35.59
+    },
+    {
+     "ato": "Descaracterização",
+     "valor": 35.59
+    },
+    {
+     "ato": "Averbação Informações Complem.",
+     "valor": 35.59
+    },
+    {
+     "ato": "Emol. Divórcio Consensual",
+     "valor": 639.66
+    },
+    {
+     "ato": "Tx de Averb Condominio",
+     "valor": 33.74
+    },
+    {
+     "ato": "Tx de Averb Cond. acima 12 unid.",
+     "valor": 6.56
+    },
+    {
+     "ato": "Tx para Baixa de Usufruto",
+     "valor": 35.59
+    }
+   ]
+  },
+  "cn": {
+   "faixas": [
+    {
+     "inf": 1,
+     "sup": 1400,
+     "valor": 224.99
+    },
+    {
+     "inf": 1400.01,
+     "sup": 2720,
+     "valor": 367
+    },
+    {
+     "inf": 2720.01,
+     "sup": 5440,
+     "valor": 531.85
+    },
+    {
+     "inf": 5440.01,
+     "sup": 7000,
+     "valor": 736.29
+    },
+    {
+     "inf": 7000.01,
+     "sup": 14000,
+     "valor": 981.85
+    },
+    {
+     "inf": 14000.01,
+     "sup": 28000,
+     "valor": 1268.51
+    },
+    {
+     "inf": 28000.01,
+     "sup": 42000,
+     "valor": 1595.57
+    },
+    {
+     "inf": 42000.01,
+     "sup": 56000,
+     "valor": 1964.09
+    },
+    {
+     "inf": 56000.01,
+     "sup": 70000,
+     "valor": 2373.37
+    },
+    {
+     "inf": 70000.01,
+     "sup": 105000,
+     "valor": 2987.03
+    },
+    {
+     "inf": 105000.01,
+     "sup": 140000,
+     "valor": 3792.41
+    },
+    {
+     "inf": 140000.01,
+     "sup": 175000,
+     "valor": 4055.5
+    },
+    {
+     "inf": 175000.01,
+     "sup": 210000,
+     "valor": 4319.05
+    },
+    {
+     "inf": 210000.01,
+     "sup": 280000,
+     "valor": 4857.74
+    },
+    {
+     "inf": 280000.01,
+     "sup": 350000,
+     "valor": 4991.56
+    },
+    {
+     "inf": 350000.01,
+     "sup": 420000,
+     "valor": 5125.99
+    },
+    {
+     "inf": 420000.01,
+     "sup": 560000,
+     "valor": 5615.93
+    },
+    {
+     "inf": 560000.01,
+     "sup": 700000,
+     "valor": 5924.58
+    },
+    {
+     "inf": 700000.01,
+     "sup": 840000,
+     "valor": 6233.86
+    },
+    {
+     "inf": 840000.01,
+     "sup": 1120000,
+     "valor": 6974.65
+    },
+    {
+     "inf": 1120000.01,
+     "sup": 1400000,
+     "valor": 7554.75
+    },
+    {
+     "inf": 1400000.01,
+     "sup": 1680000,
+     "valor": 8135.84
+    },
+    {
+     "inf": 1680000.01,
+     "sup": 3200000,
+     "valor": 8718.12
+    },
+    {
+     "inf": 3200000.01,
+     "sup": 3700000,
+     "valor": 12943.91
+    }
+   ],
+   "atos": [
+    {
+     "ato": "Certidão Atualizada",
+     "valor": 40.28
+    },
+    {
+     "ato": "Certidão Atualizada de Onos",
+     "valor": 62.78
+    },
+    {
+     "ato": "Certidão Atualizada de Ações",
+     "valor": 62.78
+    },
+    {
+     "ato": "Certidão Registro Civil",
+     "valor": 63.11
+    },
+    {
+     "ato": "Certidão Registro Civil C Avereb.",
+     "valor": 74.47
+    },
+    {
+     "ato": "Procuração Genérica",
+     "valor": 67.25
+    },
+    {
+     "ato": "Procuração de Situação Jurídica",
+     "valor": 213.08
+    },
+    {
+     "ato": "Reconhecimento de Firma",
+     "valor": 10.94
+    },
+    {
+     "ato": "Tx de Escritura Condominio",
+     "valor": 33.74
+    },
+    {
+     "ato": "Tx de Escritura Cond. acima 12 unid.",
+     "valor": 6.56
+    },
+    {
+     "ato": "Arquivamentos",
+     "valor": 13.16
+    }
+   ]
+  }
+ },
+ "prefeitura": {
+  "32": {
+   "valor": 141.25,
+   "por": "processo"
+  },
+  "33": {
+   "valor": 0.0,
+   "por": "processo"
+  },
+  "60": {
+   "valor": 0.0,
+   "por": "processo"
+  },
+  "63": {
+   "valor": 0.0,
+   "por": "processo"
+  },
+  "83": {
+   "valor": 124.30000000000001,
+   "por": "processo"
+  },
+  "84": {
+   "valor": 124.30000000000001,
+   "por": "processo"
+  },
+  "85": {
+   "valor": 124.30000000000001,
+   "por": "processo"
+  },
+  "86": {
+   "valor": 110.62,
+   "por": "lote"
+  },
+  "87": {
+   "valor": 110.62,
+   "por": "lote"
+  },
+  "88": {
+   "valor": 110.62,
+   "por": "lote"
+  },
+  "89": {
+   "valor": 0.0,
+   "por": "processo"
+  },
+  "90": {
+   "valor": 0.0,
+   "por": "processo"
+  },
+  "91": {
+   "valor": 0.0,
+   "por": "processo"
+  },
+  "92": {
+   "valor": 0.0,
+   "por": "processo"
+  },
+  "93": {
+   "valor": 113.0,
+   "por": "processo"
+  },
+  "94": {
+   "valor": 113.0,
+   "por": "processo"
+  }
+ },
+ "juros": [
+  {
+   "parcelas": 1,
+   "taxa_cliente": 0.0517,
+   "taxa_empresa": 0.0396
+  },
+  {
+   "parcelas": 2,
+   "taxa_cliente": 0.0605,
+   "taxa_empresa": 0.049122
+  },
+  {
+   "parcelas": 3,
+   "taxa_cliente": 0.0694,
+   "taxa_empresa": 0.05704
+  },
+  {
+   "parcelas": 4,
+   "taxa_cliente": 0.0793,
+   "taxa_empresa": 0.0649
+  },
+  {
+   "parcelas": 5,
+   "taxa_cliente": 0.0895,
+   "taxa_empresa": 0.07344
+  },
+  {
+   "parcelas": 6,
+   "taxa_cliente": 0.1009,
+   "taxa_empresa": 0.0822
+  },
+  {
+   "parcelas": 7,
+   "taxa_cliente": 0.1113,
+   "taxa_empresa": 0.0917
+  },
+  {
+   "parcelas": 8,
+   "taxa_cliente": 0.1219,
+   "taxa_empresa": 0.1001
+  },
+  {
+   "parcelas": 9,
+   "taxa_cliente": 0.1322,
+   "taxa_empresa": 0.1087
+  },
+  {
+   "parcelas": 10,
+   "taxa_cliente": 0.1427,
+   "taxa_empresa": 0.1168
+  },
+  {
+   "parcelas": 11,
+   "taxa_cliente": 0.1534,
+   "taxa_empresa": 0.1249
+  },
+  {
+   "parcelas": 12,
+   "taxa_cliente": 0.1756,
+   "taxa_empresa": 0.133
+  },
+  {
+   "parcelas": 13,
+   "taxa_cliente": 0.1866,
+   "taxa_empresa": 0.1494
+  },
+  {
+   "parcelas": 14,
+   "taxa_cliente": 0.1977,
+   "taxa_empresa": 0.1573
+  },
+  {
+   "parcelas": 15,
+   "taxa_cliente": 0.2089,
+   "taxa_empresa": 0.1651
+  },
+  {
+   "parcelas": 16,
+   "taxa_cliente": 0.2201,
+   "taxa_empresa": 0.1728
+  },
+  {
+   "parcelas": 17,
+   "taxa_cliente": 0.2313,
+   "taxa_empresa": 0.1804
+  },
+  {
+   "parcelas": 18,
+   "taxa_cliente": 0.2427,
+   "taxa_empresa": 0.1879
+  },
+  {
+   "parcelas": 19,
+   "taxa_cliente": 0.2541,
+   "taxa_empresa": 0.1953
+  },
+  {
+   "parcelas": 20,
+   "taxa_cliente": 0.2656,
+   "taxa_empresa": 0.2026
+  },
+  {
+   "parcelas": 21,
+   "taxa_cliente": 0.2771,
+   "taxa_empresa": 0.2098
+  },
+  {
+   "parcelas": 22,
+   "taxa_cliente": 0.2887,
+   "taxa_empresa": 0.217
+  },
+  {
+   "parcelas": 23,
+   "taxa_cliente": 0.3004,
+   "taxa_empresa": 0.224
+  },
+  {
+   "parcelas": 24,
+   "taxa_cliente": 0.2827,
+   "taxa_empresa": 0.231
+  }
+ ],
+ "descontos": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "pacotes": [
+  {
+   "id": 1,
+   "nome": "Regularização de casa (habite-se e averbação)",
+   "descricao": "Projeto da obra existente, aprovação na prefeitura, habite-se e averbação no cartório.",
+   "itens": [
+    24,
+    93,
+    32,
+    44
+   ]
+  },
+  {
+   "id": 2,
+   "nome": "Usucapião extrajudicial",
+   "descricao": "Levantamento, projeto, aprovação na prefeitura, ata no cartório de notas e registro.",
+   "itens": [
+    1,
+    6,
+    84,
+    58,
+    51
+   ]
+  },
+  {
+   "id": 3,
+   "nome": "Desmembramento de terreno",
+   "descricao": "Levantamento, projeto, aprovação na prefeitura e averbação no cartório.",
+   "itens": [
+    1,
+    15,
+    86,
+    41
+   ]
+  },
+  {
+   "id": 4,
+   "nome": "Retificação de área",
+   "descricao": "Levantamento, projeto, aprovação na prefeitura e averbação da retificação.",
+   "itens": [
+    1,
+    7,
+    85,
+    37
+   ]
+  },
+  {
+   "id": 5,
+   "nome": "Georreferenciamento rural",
+   "descricao": "Levantamento, projeto de georreferenciamento e averbação no cartório.",
+   "itens": [
+    1,
+    13,
+    39
+   ]
+  },
+  {
+   "id": 6,
+   "nome": "Divisão entre herdeiros",
+   "descricao": "Levantamento, projeto de divisão, aprovação e registro da divisão.",
+   "itens": [
+    1,
+    14,
+    88,
+    47
+   ]
+  },
+  {
+   "id": 7,
+   "nome": "Compra e venda (escritura e registro)",
+   "descricao": "ITBI, escritura no cartório de notas e registro no cartório de imóveis.",
+   "itens": [
+    63,
+    56,
+    49
+   ]
+  }
+ ]
+}
