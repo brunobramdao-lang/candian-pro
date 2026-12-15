@@ -1,1 +1,18 @@
-[]
+[
+  {"titulo": "Configure a sua empresa", "descricao": "Logo, cor, contato e modelo da proposta", "grupo": "Comece por aqui", "duracao": "0:36", "url": "/tutoriais/01-sua-empresa.mp4", "capa": "/tutoriais/01-sua-empresa.jpg"},
+  {"titulo": "Crie um orçamento", "descricao": "Do cliente ao valor final", "grupo": "Comece por aqui", "duracao": "0:47", "url": "/tutoriais/02-criar-orcamento.mp4", "capa": "/tutoriais/02-criar-orcamento.jpg"},
+  {"titulo": "Adicione um pacote pronto", "descricao": "Vários serviços de uma vez", "grupo": "Comece por aqui", "duracao": "0:35", "url": "/tutoriais/03-pacotes.mp4", "capa": "/tutoriais/03-pacotes.jpg"},
+  {"titulo": "Envie a proposta", "descricao": "WhatsApp, e-mail, link ou PDF", "grupo": "Comece por aqui", "duracao": "0:33", "url": "/tutoriais/04-enviar-proposta.mp4", "capa": "/tutoriais/04-enviar-proposta.jpg"},
+  {"titulo": "Seus clientes", "descricao": "Histórico e novo orçamento em um toque", "grupo": "Comece por aqui", "duracao": "0:27", "url": "/tutoriais/05-clientes.mp4", "capa": "/tutoriais/05-clientes.jpg"},
+  {"titulo": "Ajuste os seus preços", "descricao": "Um por um ou todos de uma vez", "grupo": "Comece por aqui", "duracao": "0:39", "url": "/tutoriais/06-servicos-e-precos.mp4", "capa": "/tutoriais/06-servicos-e-precos.jpg"},
+  {"titulo": "Como fazer o upgrade", "descricao": "Libere mais funções na mesma conta", "grupo": "Libere mais funções", "duracao": "0:43", "url": "/tutoriais/07-fazer-upgrade.mp4", "capa": "/tutoriais/07-fazer-upgrade.jpg"},
+  {"titulo": "Veja o seu lucro", "descricao": "Custos, taxas e margem", "grupo": "Plano Completo", "duracao": "0:44", "url": "/tutoriais/08-lucro.mp4", "capa": "/tutoriais/08-lucro.jpg"},
+  {"titulo": "O cliente aceita pelo link", "descricao": "Com nome, data, hora e Pix da entrada", "grupo": "Plano Completo", "duracao": "0:30", "url": "/tutoriais/09-aceite-pelo-link.mp4", "capa": "/tutoriais/09-aceite-pelo-link.jpg"},
+  {"titulo": "Situação e retorno", "descricao": "Saiba quem está sem resposta", "grupo": "Plano Completo", "duracao": "0:36", "url": "/tutoriais/10-situacao-e-retorno.mp4", "capa": "/tutoriais/10-situacao-e-retorno.jpg"},
+  {"titulo": "Veja os seus resultados", "descricao": "Quanto fechou, perdeu e por quê", "grupo": "Plano Completo", "duracao": "0:24", "url": "/tutoriais/11-resultados.mp4", "capa": "/tutoriais/11-resultados.jpg"},
+  {"titulo": "Gere o contrato", "descricao": "Preenchido com os dados do orçamento", "grupo": "Plano Completo", "duracao": "0:34", "url": "/tutoriais/12-contrato.mp4", "capa": "/tutoriais/12-contrato.jpg"},
+  {"titulo": "Cobre a entrada por Pix", "descricao": "QR Code, copia e cola e recibo", "grupo": "Plano Completo", "duracao": "0:31", "url": "/tutoriais/13-pix-e-recibo.mp4", "capa": "/tutoriais/13-pix-e-recibo.jpg"},
+  {"titulo": "Calcule o cartão", "descricao": "Parcela, taxa e quanto você recebe", "grupo": "Plano Completo", "duracao": "0:24", "url": "/tutoriais/14-cartao.mp4", "capa": "/tutoriais/14-cartao.jpg"},
+  {"titulo": "Cadastre seus vendedores", "descricao": "Cada proposta com o nome de quem atende", "grupo": "Plano Completo", "duracao": "0:27", "url": "/tutoriais/15-vendedores.mp4", "capa": "/tutoriais/15-vendedores.jpg"},
+  {"titulo": "Cardápio de Serviços", "descricao": "Monte o PDF com a sua marca", "grupo": "Cardápio de Serviços", "duracao": "0:31", "url": "/tutoriais/16-cardapio.mp4", "capa": "/tutoriais/16-cardapio.jpg"}
+]

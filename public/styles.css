@@ -562,3 +562,31 @@ code{font-size:12px;background:#EEF5F1;padding:1px 5px;border-radius:5px}
 @media(max-width:860px){.auth .hero p:not(.trecho),.auth .hero .trecho{display:none}.auth .hero{gap:14px}.auth .hero h1{font-size:26px;margin:6px 0 0}.auth .hero>p.small{display:none}}
 .cd-busca label{display:flex !important;flex-direction:row !important;align-items:center;gap:8px;font-weight:600;width:auto}
 .cd-busca label input{width:auto !important;min-width:0;margin:0}
+
+/* ajustes de celular: valores em uma linha, título e Fechar lado a lado, caixa de seleção junto do texto */
+@media(max-width:760px){
+  .kpis:not(.k4) .kpi{padding:10px 9px}
+  .kpis:not(.k4) .kpi b{white-space:nowrap;overflow-wrap:normal;font-size:clamp(10.5px,3.05vw,15px);letter-spacing:-.02em}
+}
+label.row{flex-wrap:nowrap}
+label.row input[type=checkbox]{flex:none}
+.modal>.between:first-child{flex-wrap:nowrap;align-items:flex-start}
+.modal>.between:first-child .btn{flex:none}
+
+/* tutoriais em vídeo vertical */
+.vgrupo{margin:26px 0 12px;font-size:19px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.vcard{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;width:100%;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.vcard:focus-visible{outline:3px solid #8CC63F;outline-offset:2px}
+.vcapa{position:relative;display:block;aspect-ratio:9/16;background:#0E3A26}
+.vcapa img{width:100%;height:100%;object-fit:cover;display:block}
+.vcapa i{position:absolute;left:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:#9CCB3B;display:grid;place-items:center}
+.vcapa i svg{width:20px;height:20px;margin-left:3px;fill:#0B2E1E}
+.vcapa em{position:absolute;right:12px;bottom:20px;font-style:normal;font-size:13px;font-weight:700;color:#fff;background:rgba(0,0,0,.45);padding:3px 8px;border-radius:99px}
+.vinfo{display:block;padding:11px 12px 13px}
+.vinfo b{display:block;font-size:15px;line-height:1.3}
+.vinfo span{display:block;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.35}
+.vplay{position:fixed;inset:0;z-index:200;background:rgba(5,20,13,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:12px}
+.vplay video{height:min(calc(100dvh - 92px),calc((100vw - 24px)*16/9));max-width:100%;aspect-ratio:9/16;border-radius:12px;background:#0E3A26}
+.vplay .row{justify-content:center;flex-wrap:nowrap}
+@media(max-width:760px){.vgrid{grid-template-columns:1fr 1fr;gap:12px}}

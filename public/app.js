@@ -1118,13 +1118,25 @@ async function telaEmpresa(el) {
 // ---------------- tutoriais ----------------
 async function telaTutoriais(el) {
   const vids = await api('/api/tutoriais').catch(() => []);
-  const player = (v) => /youtube\.com|youtu\.be|vimeo\.com/.test(v.url || '')
-    ? `<iframe src="${esc(v.url)}" allowfullscreen></iframe>`
-    : `<video src="${esc(v.url)}" controls preload="metadata"></video>`;
-  el.innerHTML = `<h1>Tutoriais</h1><p class="sub">Aprenda a usar cada função em poucos minutos.</p>
+  const grupos = [...new Set(vids.map((v) => v.grupo || 'Videoaulas'))];
+  const play = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z"/></svg>';
+  el.innerHTML = `<h1>Tutoriais</h1><p class="sub">Vídeos curtos, sem som, com o passo a passo de cada função.</p>
     ${fundadorHTML()}
-    <div class="card"><h2>${ic('phone')} Use o Candian Pro como aplicativo</h2><p class="small" style="margin:0"><b>Android (Chrome):</b> abra o menu ⋮ e toque em "Instalar app" ou "Adicionar à tela inicial".<br><b>iPhone (Safari):</b> toque em Compartilhar e depois em "Adicionar à Tela de Início".<br>O ícone do Candian Pro aparece junto dos seus aplicativos.</p></div>
-    ${vids.length ? `<div class="videos">${vids.map((v) => `<div class="video">${player(v)}<div class="info"><b>${esc(v.titulo)}</b><div class="small muted">${esc(v.descricao || '')}</div></div></div>`).join('')}</div>` : '<div class="card empty">As videoaulas estarão disponíveis em breve.</div>'}`;
+    ${vids.length ? grupos.map((g) => `<h2 class="vgrupo">${esc(g)}</h2><div class="vgrid">${vids.map((v, i) => ((v.grupo || 'Videoaulas') === g ? `<button class="vcard" data-v="${i}"><span class="vcapa">${v.capa ? `<img src="${esc(v.capa)}" alt="" loading="lazy">` : ''}<i>${play}</i>${v.duracao ? `<em>${esc(v.duracao)}</em>` : ''}</span><span class="vinfo"><b>${esc(v.titulo)}</b><span>${esc(v.descricao || '')}</span></span></button>` : '')).join('')}</div>`).join('') : '<div class="card empty">As videoaulas estarão disponíveis em breve.</div>'}
+    <div class="card" style="margin-top:22px"><h2>${ic('phone')} Use o Candian Pro como aplicativo</h2><p class="small" style="margin:0"><b>Android (Chrome):</b> abra o menu ⋮ e toque em "Instalar app" ou "Adicionar à tela inicial".<br><b>iPhone (Safari):</b> toque em Compartilhar e depois em "Adicionar à Tela de Início".<br>O ícone do Candian Pro aparece junto dos seus aplicativos.</p></div>`;
+  const abre = (i) => {
+    const v = vids[i], bg = document.createElement('div');
+    bg.className = 'vplay'; bg.setAttribute('role', 'dialog'); bg.setAttribute('aria-label', v.titulo);
+    bg.innerHTML = `<video src="${esc(v.url)}" ${v.capa ? `poster="${esc(v.capa)}"` : ''} controls autoplay muted playsinline></video><div class="row"><button class="btn sec" data-x>Fechar</button>${vids[i + 1] ? '<button class="btn" data-p>Próximo vídeo</button>' : ''}</div>`;
+    const fecha = () => { const x = $('video', bg); if (x) x.pause(); bg.remove(); document.removeEventListener('keydown', tecla); window.removeEventListener('hashchange', fecha); };
+    const tecla = (e) => { if (e.key === 'Escape') fecha(); };
+    document.addEventListener('keydown', tecla); window.addEventListener('hashchange', fecha);
+    bg.onclick = (e) => { if (e.target === bg) fecha(); };
+    $('[data-x]', bg).onclick = fecha;
+    const px = $('[data-p]', bg); if (px) px.onclick = () => { fecha(); abre(i + 1); };
+    document.body.appendChild(bg); $('[data-x]', bg).focus();
+  };
+  $$('[data-v]', el).forEach((b) => (b.onclick = () => abre(+b.dataset.v)));
 }
 
 // ---------------- upgrade ----------------
