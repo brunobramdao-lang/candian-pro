@@ -1132,14 +1132,14 @@ function telaUpgrade(el) {
   const pr = S.me.precos, ck = S.me.checkout;
   const link = (k) => (ck[k] ? `${ck[k]}${ck[k].includes('?') ? '&' : '?'}email=${encodeURIComponent(S.me.email)}` : '');
   const botao = (k, txt) => window.DemoAPI ? `<button class="btn" data-sim="${k}">${txt}</button>` : link(k) ? `<a class="btn" style="text-align:center;text-decoration:none" href="${esc(link(k))}" target="_blank" rel="noopener">${txt}</a>` : `<button class="btn" disabled>Pagamento em breve</button>`;
-  const temC = full(), temD = S.me.cardapio;
+  const temC = !!full(), temD = !!S.me.cardapio; // quem já tem um dos dois não vê o combo: só falta o outro
   const RECURSOS = ['Custo, margem e lucro de cada orçamento', 'Alerta quando o desconto dá prejuízo', 'Cliente aceita a proposta pelo link', 'Situação de cada orçamento e motivo das perdas', 'Lembrete de retorno com mensagem pronta', 'Painel de resultados: fechado, perdido e taxa de fechamento', 'Contrato preenchido automaticamente', 'Cobrança da entrada por Pix e recibo em PDF', 'Taxas de cartório e prefeitura automáticas', 'Calculadora do cartão', 'Vários vendedores', 'Orçamentos ilimitados'];
   el.innerHTML = `<h1>Desbloqueie o sistema completo</h1><p class="sub">Pare de só orçar. Saiba quanto cada orçamento deixa no seu bolso.</p>
-  <div class="cards">
+  <div class="cards${temC !== temD ? ' dois' : ''}">
     <div class="plan"><h3>Sistema Completo</h3><div class="price">R$ ${esc(pr.completo)}<small> pagamento único</small></div>
       <ul>${RECURSOS.map((r) => `<li>${r}</li>`).join('')}</ul>${temC ? '<div class="owned">✓ Você já tem</div>' : botao('completo', 'Quero o completo')}</div>
-    <div class="plan best"><span class="tag">MAIS ESCOLHIDO</span><h3>Completo + Cardápio de Serviços</h3><div class="price">R$ ${esc(pr.combo)}<small> pagamento único</small></div>
-      <ul>${RECURSOS.map((r) => `<li>${r}</li>`).join('')}<li><b>Cardápio com 95 serviços</b> e o passo a passo de cada um, com a sua marca</li></ul>${temC && temD ? '<div class="owned">✓ Você já tem</div>' : botao('combo', 'Quero tudo')}</div>
+    ${temC !== temD ? '' : `<div class="plan best"><span class="tag">MAIS ESCOLHIDO</span><h3>Completo + Cardápio de Serviços</h3><div class="price">R$ ${esc(pr.combo)}<small> pagamento único</small></div>
+      <ul>${RECURSOS.map((r) => `<li>${r}</li>`).join('')}<li><b>Cardápio com 95 serviços</b> e o passo a passo de cada um, com a sua marca</li></ul>${temC && temD ? '<div class="owned">✓ Você já tem</div>' : botao('combo', 'Quero tudo')}</div>`}
     <div class="plan"><h3>Cardápio de Serviços</h3><div class="price">R$ ${esc(pr.cardapio)}<small> pagamento único</small></div>
       <ul><li>95 serviços explicados para o cliente</li><li>Passo a passo de cada serviço, do primeiro contato à entrega</li><li>Organizado por área, com sumário</li><li>Com a sua logo, cores e contato</li><li>Exporta em PDF para enviar no WhatsApp</li></ul>${temD ? '<div class="owned">✓ Você já tem</div>' : botao('cardapio', 'Quero o cardápio')}</div>
   </div>${window.DemoAPI ? '<p class="small muted" style="margin-top:14px">Na demonstração, o botão libera o plano na hora. No sistema real, ele leva ao checkout.</p>' : `<div class="card aviso" style="margin-top:16px"><b>Use o mesmo e-mail da sua conta na compra: ${esc(S.me.email)}</b><p class="small muted" style="margin:6px 0 0">Assim que o pagamento for aprovado, as funções aparecem aqui sozinhas. Pagou no Pix ou cartão? Leva de 1 a 2 minutos. No boleto, até 3 dias úteis.${S.me.suporte ? ` Comprou com outro e-mail? <a href="https://wa.me/${esc(S.me.suporte)}" target="_blank" rel="noopener">Chame o suporte</a> que a gente libera.` : ''}</p></div>`}`;
