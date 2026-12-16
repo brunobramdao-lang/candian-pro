@@ -8,7 +8,7 @@ Sistema web de orçamentos para escritórios de engenharia, topografia e regular
 |---|---|
 | **Básico (R$ 47)**: compra na página de vendas | 95 serviços com faixas de preço, pacotes prontos, ajuste de preço da região, proposta em PDF e proposta online (link) com a marca do cliente, envio por WhatsApp e e-mail, aviso de quando o cliente abriu, cadastro de clientes, dicas de venda, até 15 orçamentos salvos, boleto parcelado e desconto à vista, instalação como app no celular |
 | **Completo (+R$ 47)** | Custo, margem e lucro de cada orçamento, alerta de desconto que dá prejuízo, aceite online pelo cliente, situação de cada orçamento com motivo de perda, lembrete de retorno, painel de resultados, contrato automático, cobrança da entrada por Pix (QR Code e copia e cola) e recibo, taxas de cartório e prefeitura automáticas, calculadora do cartão, vários vendedores, orçamentos ilimitados |
-| **Completo + Cardápio (R$ 67)** | Tudo acima e o Cardápio de Serviços |
+| **Completo + Cardápio (R$ 57)** | Tudo acima e o Cardápio de Serviços |
 | **Cardápio (R$ 19)** | Cardápio de Serviços: 95 serviços por área, com sumário e a marca do cliente, exportado em PDF |
 
 ## Como publicar
@@ -23,7 +23,7 @@ O sistema roda no Railway (app + banco PostgreSQL no mesmo projeto), publicado a
 | `KIWIFY_TOKEN` | Token do webhook criado na Kiwify | (copiado da Kiwify) |
 | `KIWIFY_PRODUTOS` | ID de cada produto da Kiwify e o que ele libera | `abc123:base,def456:completo,ghi789:combo,jkl012:cardapio` |
 | `CHECKOUT_COMPLETO` / `CHECKOUT_COMBO` / `CHECKOUT_CARDAPIO` | Links de checkout dos upgrades (aparecem dentro do app) | `https://pay.kiwify.com.br/...` |
-| `PRECO_COMPLETO` / `PRECO_COMBO` / `PRECO_CARDAPIO` | Preços mostrados nos cards (padrão 47 / 67 / 19) | |
+| `PRECO_COMPLETO` / `PRECO_COMBO` / `PRECO_CARDAPIO` | Preços mostrados nos cards (padrão 47 / 57 / 19) | |
 | `SUPORTE_WHATSAPP` | WhatsApp do suporte, com DDI e DDD | `5532999999999` |
 | `RESEND_API_KEY` e `EMAIL_FROM` | Opcional: e-mail automático com o link de acesso | `Candian Pro <acesso@candianpro.com.br>` |
 | `LIMITE_ORCAMENTOS_BASICO` | Orçamentos salvos no básico (padrão 15) | |

@@ -32,7 +32,7 @@ const CFG = {
   },
   precos: {
     completo: process.env.PRECO_COMPLETO || '47',
-    combo: process.env.PRECO_COMBO || '67',
+    combo: process.env.PRECO_COMBO || '57',
     cardapio: process.env.PRECO_CARDAPIO || '19',
   },
 };
