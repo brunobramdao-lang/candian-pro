@@ -362,6 +362,13 @@ p{margin:0 0 14px}
 .cp .link{text-align:center;font-size:14px;color:var(--verde2);font-weight:600}
 .player{position:relative;width:min(420px,100%);border-radius:24px;overflow:hidden;background:#000;border:1px solid rgba(240,221,170,.35)}
 .player video{width:100%;aspect-ratio:9/16;max-height:calc(100dvh - 60px);object-fit:contain;background:#000}
+.somb{position:absolute;top:12px;right:12px;z-index:3;display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 13px 0 11px;border-radius:999px;border:1px solid rgba(240,221,170,.45);background:rgba(4,20,12,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font:700 12.5px var(--fh);cursor:pointer;transition:background .2s,transform .2s}
+.somb:hover{transform:scale(1.04)}
+.somb svg{width:18px;height:18px;flex:0 0 18px}
+.somb.on{background:var(--grad-ouro);color:#132A1D;border-color:transparent}
+.somb.carregando{opacity:.7}
+.trio .somb{top:auto;bottom:62px;right:10px;height:34px;padding:0 10px;font-size:11.5px}
+@media (max-width:640px){.trio .somb{bottom:10px;right:8px;padding:0;width:34px;justify-content:center}.trio .lado1 .somb{right:auto;left:8px}.trio .somb span{display:none}}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.1,1)}
 .rv.in{opacity:1;transform:none}
 @media (max-width:980px){
@@ -510,11 +517,11 @@ p{margin:0 0 14px}
       <p>Entregas de escritura, cerimônias de entrega de títulos, clientes com o documento na mão. Tudo publicado no Instagram da Candian Imóveis.</p>
     </div>
     <div class="trilho">
-      <figure class="reel"><video muted loop playsinline preload="none" poster="/curso/img/reel-clarice.jpg" data-src="/curso/img/reel-clarice.mp4"></video><figcaption>Entrega de escritura da Clarice<small>Ela tentou regularizar o imóvel por mais de 10 anos.</small><button type="button" class="ouvir" data-ouvir="/curso/img/depoimento-clarice.mp4"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg>Ouvir o depoimento</button></figcaption></figure>
-      <figure class="reel"><video muted loop playsinline preload="none" poster="/curso/img/reel-entregas.jpg" data-src="/curso/img/reel-entregas.mp4"></video><figcaption>Dia de entregas no escritório<small>Clientes saindo com a pasta e o documento.</small></figcaption></figure>
-      <figure class="reel"><video muted loop playsinline preload="none" poster="/curso/img/reel-cerimonia-uba.jpg" data-src="/curso/img/reel-cerimonia-uba.mp4"></video><figcaption>Cerimônia de entrega de títulos em Ubá<small>Regularização de um bairro inteiro.</small></figcaption></figure>
-      <figure class="reel"><video muted loop playsinline preload="none" poster="/curso/img/reel-cerimonia-documento.jpg" data-src="/curso/img/reel-cerimonia-documento.mp4"></video><figcaption>O documento na mão do cliente<small>Cerimônia de entrega de regularização.</small></figcaption></figure>
-      <figure class="reel"><video muted loop playsinline preload="none" poster="/curso/img/reel-mapa.jpg" data-src="/curso/img/reel-mapa.mp4"></video><figcaption>Rafael explicando o mapa a um morador<small>Explicar com clareza é o que faz o cliente decidir.</small></figcaption></figure>
+      <figure class="reel"><video muted loop playsinline preload="none" poster="/curso/img/reel-clarice.jpg" data-src="/curso/img/reel-clarice.mp4" data-som="/curso/img/depoimento-clarice.mp4" data-rotulo="Ouvir o depoimento"></video><figcaption>Entrega de escritura da Clarice<small>Ela tentou regularizar o imóvel por mais de 10 anos.</small></figcaption></figure>
+      <figure class="reel"><video muted loop playsinline preload="none" poster="/curso/img/reel-entregas.jpg" data-src="/curso/img/reel-entregas.mp4" data-som="/curso/img/som-entregas.mp4"></video><figcaption>Dia de entregas no escritório<small>Clientes saindo com a pasta e o documento.</small></figcaption></figure>
+      <figure class="reel"><video muted loop playsinline preload="none" poster="/curso/img/reel-cerimonia-uba.jpg" data-src="/curso/img/reel-cerimonia-uba.mp4" data-som="/curso/img/som-cerimonia-uba.mp4" data-rotulo="Ouvir os clientes"></video><figcaption>Cerimônia de entrega de títulos em Ubá<small>Regularização de um bairro inteiro.</small></figcaption></figure>
+      <figure class="reel"><video muted loop playsinline preload="none" poster="/curso/img/reel-cerimonia-documento.jpg" data-src="/curso/img/reel-cerimonia-documento.mp4" data-som="/curso/img/som-cerimonia-documento.mp4"></video><figcaption>O documento na mão do cliente<small>Cerimônia de entrega de regularização.</small></figcaption></figure>
+      <figure class="reel"><video muted loop playsinline preload="none" poster="/curso/img/reel-mapa.jpg" data-src="/curso/img/reel-mapa.mp4" data-som="/curso/img/som-mapa.mp4"></video><figcaption>Rafael explicando o mapa a um morador<small>Explicar com clareza é o que faz o cliente decidir.</small></figcaption></figure>
     </div>
     <div class="elogios">
       <div class="elogio vidro rv">
@@ -548,7 +555,7 @@ p{margin:0 0 14px}
       <p class="rotina">Quando você sabe vender, o lucro deixa de ser esforço e vira rotina.</p>
       <div class="bonus-ouro vidro"><span class="tag">Módulo bônus</span><p><b>Onde está o ouro.</b> O Rafael mostra como a Candian chegou aos contratos grandes e o que muda quando quem contrata é uma prefeitura ou uma construtora.</p></div>
     </div>
-    <div><figure class="rv"><video muted loop playsinline preload="none" poster="/curso/img/reel-reurb-uba.jpg" data-src="/curso/img/reel-reurb-uba.mp4" class="auto"></video><figcaption>As primeiras escrituras do REURB em Ubá<small>Mais de 1.000 famílias e cerca de 40 bairros</small></figcaption></figure><p class="fonte-post">Fonte: publicação da Candian Imóveis no Instagram sobre o ciclo de entregas das escrituras em Ubá.</p></div>
+    <div><figure class="rv"><video muted loop playsinline preload="none" poster="/curso/img/reel-reurb-uba.jpg" data-src="/curso/img/reel-reurb-uba.mp4" class="auto" data-som="/curso/img/som-reurb-uba.mp4" data-rotulo="Ouvir o Rafael"></video><figcaption>As primeiras escrituras do REURB em Ubá<small>Mais de 1.000 famílias e cerca de 40 bairros</small></figcaption></figure><p class="fonte-post">Fonte: publicação da Candian Imóveis no Instagram sobre o ciclo de entregas das escrituras em Ubá.</p></div>
   </div>
 </section>
 
@@ -797,9 +804,9 @@ p{margin:0 0 14px}
     });
   } else {
     palco.innerHTML = '<div class="trio" id="trio">' +
-      '<figure class="lado1"><video muted loop playsinline autoplay preload="metadata" poster="/curso/img/reel-entregas.jpg" src="/curso/img/reel-entregas.mp4"></video><span class="ao-vivo">Entregas reais</span><figcaption>Dia de entregas na Candian<small>Clientes com o documento na mão</small></figcaption></figure>' +
+      '<figure class="lado1"><video muted loop playsinline autoplay preload="metadata" poster="/curso/img/reel-entregas.jpg" src="/curso/img/reel-entregas.mp4" data-som="/curso/img/som-entregas.mp4"></video><span class="ao-vivo">Entregas reais</span><figcaption>Dia de entregas na Candian<small>Clientes com o documento na mão</small></figcaption></figure>' +
       '<figure class="meio"><img src="/oferta/img/d604faff8aff266366642cade0e16050.jpg" alt="Rafael Candian na sede da Candian Imóveis"><figcaption>Rafael Candian<small>14 anos de atuação · Ubá (MG)</small></figcaption></figure>' +
-      '<figure class="lado2"><video muted loop playsinline autoplay preload="metadata" poster="/curso/img/reel-cerimonia-documento.jpg" src="/curso/img/reel-cerimonia-documento.mp4"></video><span class="ao-vivo">Cerimônia</span><figcaption>Entrega de títulos<small>Regularização concluída</small></figcaption></figure></div>';
+      '<figure class="lado2"><video muted loop playsinline autoplay preload="metadata" poster="/curso/img/reel-cerimonia-documento.jpg" src="/curso/img/reel-cerimonia-documento.mp4" data-som="/curso/img/som-cerimonia-documento.mp4"></video><span class="ao-vivo">Cerimônia</span><figcaption>Entrega de títulos<small>Regularização concluída</small></figcaption></figure></div>';
   }
   function inclina(area, alvo, forca){
     if (reduz || !area || !alvo || !window.matchMedia('(pointer:fine)').matches) return;
@@ -832,10 +839,37 @@ p{margin:0 0 14px}
   var reels = $$('.reel video, video.auto');
   if ('IntersectionObserver' in window) {
     var ioR = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
-      if (e.isIntersecting) { if (!v.getAttribute('src')) v.src = v.getAttribute('data-src'); var p = v.play(); if (p && p.catch) p.catch(function(){}); } else v.pause(); }); }, { threshold: .4 });
+      if (e.isIntersecting) { if (!v.getAttribute('src')) v.src = v.getAttribute('data-src'); if (v === comSom && v.paused === false) return; var p = v.play(); if (p && p.catch) p.catch(function(){}); } else v.pause(); }); }, { threshold: .4 });
     reels.forEach(function(v){ ioR.observe(v); });
   } else reels.forEach(function(v){ v.src = v.getAttribute('data-src'); });
 
+
+  // ---- som nos vídeos: um de cada vez, só quando a pessoa pede ----
+  var ICON_MUDO = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg>';
+  var ICON_SOM = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>';
+  var comSom = null;
+  function rotulo(b, v, on){ b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); b.innerHTML = (on ? ICON_SOM : ICON_MUDO) + '<span>' + (on ? 'Som ligado' : (v.getAttribute('data-rotulo') || 'Ativar som')) + '</span>'; b.setAttribute('aria-label', on ? 'Desligar o som' : 'Ligar o som do vídeo'); }
+  function voltaMudo(v){
+    if (!v._loop) return;
+    v.muted = true; v.loop = true; v.src = v._loop; v._loop = null;
+    var p = v.play(); if (p && p.catch) p.catch(function(){});
+    rotulo(v._btn, v, false); if (comSom === v) comSom = null;
+  }
+  $$('video[data-som]').forEach(function(v){
+    var b = document.createElement('button'); b.type = 'button'; b.className = 'somb'; v._btn = b; rotulo(b, v, false);
+    v.parentNode.appendChild(b);
+    b.addEventListener('click', function(e){
+      e.stopPropagation();
+      if (comSom === v) { voltaMudo(v); return; }
+      if (comSom) voltaMudo(comSom);
+      v._loop = v.currentSrc || v.getAttribute('src') || v.getAttribute('data-src');
+      v.loop = false; v.src = v.getAttribute('data-som'); v.muted = false; v.currentTime = 0;
+      comSom = v; rotulo(b, v, true);
+      var p = v.play(); if (p && p.catch) p.catch(function(){ voltaMudo(v); });
+      if (!sessao.get('cc_som')) { sessao.set('cc_som', '1'); px('trackCustom', 'AtivouSom'); }
+    });
+    v.addEventListener('ended', function(){ if (comSom === v) voltaMudo(v); });
+  });
   var mp = $('#mplayer'), pv = $('#pvideo');
   $$('[data-ouvir]').forEach(function(b){ b.addEventListener('click', function(){
     pv.src = b.getAttribute('data-ouvir'); mp.classList.add('on'); mp.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden';
