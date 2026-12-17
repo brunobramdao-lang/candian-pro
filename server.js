@@ -77,7 +77,7 @@ const wrap = (fn) => (req, res) => fn(req, res).catch((e) => { console.error(e);
 function publico(u) {
   return {
     id: u.id, email: u.email, nome: u.nome, plano: u.plano, cardapio: !!u.cardapio,
-    admin: ehAdmin(u), perfil: u.perfil || {},
+    admin: ehAdmin(u), painel: ehAdmin(u) || !!u.painel, perfil: u.perfil || {},
   };
 }
 
@@ -571,6 +571,7 @@ async function webhookKiwify(req, res) {
   const raw = Buffer.isBuffer(req.body) ? req.body : Buffer.from(String(req.body || ''));
   if (!assinaturaOk(raw, req.query.signature)) return res.status(401).json({ erro: 'assinatura inválida' });
   let d; try { d = JSON.parse(raw.toString('utf8')); } catch { return res.status(400).json({ erro: 'json inválido' }); }
+  try { await painel.registrar(d); } catch (e) { console.error('[painel] venda', e.message); }
   const evento = String(d.webhook_event_type || d.order_status || '');
   const pedido = String(d.order_id || d.subscription_id || '');
   const email = norm(pega(d, 'Customer.email', 'customer.email', 'email'));
@@ -603,7 +604,7 @@ async function webhookKiwify(req, res) {
 
 // ---------- admin ----------
 app.get('/api/admin/usuarios', auth, soAdmin, wrap(async (req, res) => {
-  const us = await db.q('SELECT id, email, nome, plano, cardapio, criado_em, perfil, status, senha_definida, telefone FROM usuarios ORDER BY id DESC');
+  const us = await db.q('SELECT id, email, nome, plano, cardapio, criado_em, perfil, status, senha_definida, telefone, painel FROM usuarios ORDER BY id DESC');
   res.json(us.map(({ perfil, ...u }) => ({ ...u, empresa: (perfil && perfil.empresa) || '', onboarding: (perfil && perfil.onboarding) || null })));
 }));
 app.get('/api/admin/compras', auth, soAdmin, wrap(async (req, res) => {
@@ -626,12 +627,13 @@ app.get('/api/admin/base.csv', auth, soAdmin, wrap(async (req, res) => {
 }));
 
 app.put('/api/admin/usuarios/:id', auth, soAdmin, wrap(async (req, res) => {
-  const { plano, cardapio, status } = req.body || {};
+  const { plano, cardapio, status, painel: pn } = req.body || {};
   if (plano && !['basico', 'completo'].includes(plano)) return res.status(400).json({ erro: 'Plano inválido' });
   if (status && !['ativo', 'bloqueado'].includes(status)) return res.status(400).json({ erro: 'Situação inválida' });
   if (plano) await db.q('UPDATE usuarios SET plano=$1 WHERE id=$2', [plano, +req.params.id]);
   if (cardapio !== undefined) await db.q('UPDATE usuarios SET cardapio=$1 WHERE id=$2', [!!cardapio, +req.params.id]);
   if (status) await db.q('UPDATE usuarios SET status=$1 WHERE id=$2', [status, +req.params.id]);
+  if (pn !== undefined) await db.q('UPDATE usuarios SET painel=$1 WHERE id=$2', [!!pn, +req.params.id]);
   res.json({ ok: true });
 }));
 
@@ -666,7 +668,10 @@ app.post('/api/webhook/pagamento', wrap(async (req, res) => {
   } catch { res.status(400).json({ erro: 'dados inválidos' }); }
 }));
 
+// ---------- painel financeiro ----------
+const painel = require('./painel')({ app, db, auth, ehAdmin, wrap, produtosDaVenda, PRODUTOS });
+
 app.get(/^(?!\/api\/).*/, (req, res) => res.sendFile(path.join(__dirname, 'public', 'index.html')));
 
 const PORT = process.env.PORT || 3000;
-db.init().then(() => app.listen(PORT, '0.0.0.0', () => console.log(`[Candian Pro] rodando na porta ${PORT}`)));
+db.init().then(() => painel.init()).then(() => app.listen(PORT, '0.0.0.0', () => console.log(`[Candian Pro] rodando na porta ${PORT}`)));

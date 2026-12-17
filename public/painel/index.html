@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0A2C1C">
+<link rel="icon" type="image/png" href="/marca/favicon-32.png">
+<title>Painel financeiro · Candian Pro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="painel.css">
+<script type="importmap">{"imports":{"three":"/vendor/three/three.module.js","three/addons/":"/vendor/three-addons/"}}</script>
+<script src="/vendor/chart.umd.min.js"></script>
+</head>
+<body>
+<div class="bg"></div>
+<header class="top">
+  <div class="marca"><img src="/marca/Candian Pro - logo fundo escuro.png" alt="Candian Pro"><span class="sep"></span><b>Painel financeiro</b></div>
+  <div class="vivo" id="vivo"><i></i><span>carregando…</span></div>
+  <div class="acoes">
+    <button class="bt fant" id="sync" title="Puxar agora o gasto da Meta">Sincronizar Meta</button>
+    <button class="bt fant" id="ajustes">Ajustes</button>
+    <a class="bt fant" href="/">Voltar ao app</a>
+  </div>
+</header>
+
+<section class="filtros">
+  <div class="chips" id="chips">
+    <button data-p="hoje">Hoje</button><button data-p="ontem">Ontem</button><button data-p="7">7 dias</button>
+    <button data-p="30">30 dias</button><button data-p="mes">Este mês</button><button data-p="mespassado">Mês passado</button><button data-p="tudo">Desde o lançamento</button>
+  </div>
+  <div class="datas"><label>De <input type="date" id="de"></label><label>Até <input type="date" id="ate"></label></div>
+</section>
+
+<div id="aviso"></div>
+
+<main id="conteudo" class="carregando">
+  <section class="hero">
+    <div class="lucro card">
+      <span class="rot">Lucro líquido no período</span>
+      <div class="valor" id="k-lucro">—</div>
+      <div class="sub" id="k-lucro-sub"></div>
+      <div class="conta" id="conta"></div>
+    </div>
+    <div class="trio">
+      <div class="card k"><span class="rot">Faturamento bruto</span><b id="k-bruto">—</b><small id="k-bruto-sub"></small></div>
+      <div class="card k"><span class="rot">Investido em anúncios</span><b id="k-inv">—</b><small id="k-inv-sub"></small></div>
+      <div class="card k"><span class="rot">ROAS</span><b id="k-roas">—</b><small id="k-roas-sub"></small></div>
+    </div>
+  </section>
+
+  <section class="kgrid" id="kgrid"></section>
+
+  <section class="card funil" id="funil"></section>
+
+  <section class="card">
+    <div class="cab"><h2 id="t-serie">Faturamento, gasto e lucro</h2><div class="leg" id="leg-serie"></div></div>
+    <div class="graf"><canvas id="c-serie"></canvas></div>
+  </section>
+
+  <section class="duo">
+    <div class="card tres">
+      <div class="cab"><h2>Picos de venda por horário</h2>
+        <div class="seg" id="seg3d"><button data-m="vendas" class="on">Vendas</button><button data-m="bruto">Faturamento</button></div></div>
+      <p class="nota">Cada barra é um horário de um dia da semana. Arraste para girar, use a rolagem para aproximar.</p>
+      <div id="c3d"><div class="tip" id="tip3d"></div></div>
+    </div>
+    <div class="card">
+      <div class="cab"><h2>Vendas e gasto por hora</h2></div>
+      <p class="nota" id="pico"></p>
+      <div class="graf alto"><canvas id="c-hora"></canvas></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="cab"><h2>Campanhas</h2><span class="nota">Vendas ligadas pela UTM utm_campaign</span></div>
+    <div class="tab" id="t-camp"></div>
+  </section>
+  <section class="card">
+    <div class="cab"><h2>Criativos</h2><span class="nota">Somando todas as campanhas, pela UTM utm_content</span></div>
+    <div class="tab" id="t-cri"></div>
+  </section>
+  <section class="duo">
+    <div class="card"><div class="cab"><h2>Produtos</h2></div><div class="tab" id="t-prod"></div></div>
+    <div class="card"><div class="cab"><h2>Últimas vendas</h2></div><div class="tab" id="t-ult"></div></div>
+  </section>
+  <p class="rodape" id="rodape"></p>
+</main>
+
+<dialog id="dlg">
+  <form method="dialog" class="dlg">
+    <h2>Ajustes do cálculo</h2>
+    <p class="nota">Esses números entram no lucro líquido. Vale para todo o painel.</p>
+    <div class="g2">
+      <label>Imposto sobre as vendas (%)<input id="a-iv" inputmode="decimal" placeholder="ex.: 6"><small>Alíquota do Simples ou do seu regime</small></label>
+      <label>Imposto sobre o anúncio (%)<input id="a-im" inputmode="decimal" placeholder="ex.: 12,15"><small>O que a Meta cobra a mais na fatura</small></label>
+    </div>
+    <h3>Custos fixos mensais</h3>
+    <p class="nota">Ferramentas, servidor, equipe. Entram divididos por dia no período escolhido.</p>
+    <div id="a-custos"></div>
+    <button type="button" class="bt fant peq" id="a-add">+ Adicionar custo</button>
+    <div class="fim"><button value="cancel" class="bt fant">Cancelar</button><button id="a-salvar" value="ok" class="bt">Salvar</button></div>
+  </form>
+</dialog>
+<div class="toast" id="toast"></div>
+<script type="module" src="painel.js"></script>
+</body>
+</html>

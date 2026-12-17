@@ -140,6 +140,7 @@ function shell(ativo) {
     ${lk('tutoriais', 'play', 'Tutoriais')}
     ${tudo ? '' : `<a href="#/upgrade" class="up ${ativo === 'upgrade' ? 'on' : ''}">${ic('star')}<span>Desbloquear tudo</span></a>`}
     ${S.me.admin ? lk('admin', 'gear', 'Admin') : ''}
+    ${S.me.painel ? `<a href="/painel/">${ic('chart')}<span>Painel financeiro</span></a>` : ''}
     <a href="javascript:void 0" id="instalar" ${S.instalar ? '' : 'hidden'}>${ic('phone')}<span>Instalar no celular</span></a>
     <div class="spacer"></div>
     <a href="javascript:void 0" id="sair">${ic('out')}<span>Sair</span></a>
@@ -1182,11 +1183,12 @@ async function telaAdmin(el) {
       <select id="np"><option value="base">Básico</option><option value="completo">Completo</option><option value="combo">Completo + Cardápio</option><option value="cardapio">Só Cardápio</option></select>
       <button class="btn" id="criar">Liberar</button></div><div class="small" id="nres" style="margin-top:10px"></div></div>
     <div class="card"><div class="between"><h2 style="margin:0">Contas</h2><input id="fu" placeholder="Buscar e-mail, nome ou empresa" style="max-width:300px"></div>
-      <table class="t stack" style="margin-top:12px"><tr><th>Conta</th><th>Perfil</th><th>Plano</th><th>Cardápio</th><th>Situação</th><th></th></tr>
+      <table class="t stack" style="margin-top:12px"><tr><th>Conta</th><th>Perfil</th><th>Plano</th><th>Cardápio</th><th>Painel</th><th>Situação</th><th></th></tr>
       ${f.map((u) => `<tr><td data-l="Cliente"><b>${esc(u.email)}</b><div class="small muted">${esc([u.nome, u.empresa].filter(Boolean).join(' · '))} · desde ${new Date(u.criado_em).toLocaleDateString('pt-BR')}${u.senha_definida === false ? ' · <b style="color:#B26B00">ainda não criou a senha</b>' : ''}</div></td>
         <td class="small" data-l="Perfil">${u.onboarding ? esc([u.onboarding.cargo, u.onboarding.cidade, u.onboarding.dificuldade].filter(Boolean).join(' · ')) + (u.onboarding.consentimento ? '' : ' <span class="muted">(sem autorização)</span>') : '<span class="muted">não respondeu</span>'}</td>
         <td data-l="Plano"><select data-pl="${u.id}"><option value="basico" ${u.plano === 'basico' ? 'selected' : ''}>Básico</option><option value="completo" ${u.plano === 'completo' ? 'selected' : ''}>Completo</option></select></td>
         <td data-l="Cardápio"><input type="checkbox" style="width:auto" data-cd="${u.id}" ${u.cardapio ? 'checked' : ''}></td>
+        <td data-l="Painel financeiro"><input type="checkbox" style="width:auto" data-pn="${u.id}" ${u.painel ? 'checked' : ''} title="Acesso ao painel financeiro"></td>
         <td data-l="Situação"><select data-stu="${u.id}"><option value="ativo" ${u.status !== 'bloqueado' ? 'selected' : ''}>Ativo</option><option value="bloqueado" ${u.status === 'bloqueado' ? 'selected' : ''}>Suspenso</option></select></td>
         <td class="num acoes"><button class="btn sm sec" data-lk="${u.id}">${ic('link')} Link de acesso</button></td></tr>`).join('')}</table></div>
     <div class="card"><h2>Últimos avisos da Kiwify</h2>${compras.length ? `<table class="t stack small"><tr><th>Quando</th><th>E-mail</th><th>Evento</th><th>Resultado</th></tr>${compras.slice(0, 60).map((c) => `<tr><td data-l="Atualizado">${new Date(c.criado_em).toLocaleString('pt-BR')}</td><td data-l="Cliente">${esc(c.email || '—')}<div class="muted">${esc(c.produtos || '')} · pedido ${esc(c.order_id || '')}</div></td><td data-l="Evento">${esc(c.evento)}</td><td data-l="Resultado">${esc(c.resultado)}</td></tr>`).join('')}</table>` : '<p class="small muted">Nenhum aviso recebido ainda. Na Kiwify, use "Testar webhook" para conferir a ligação.</p>'}</div>`;
@@ -1194,6 +1196,7 @@ async function telaAdmin(el) {
     $('#cpwh', el).onclick = () => copiar($('#wh', el).value);
     $$('[data-pl]', el).forEach((x) => (x.onchange = async () => { await api('/api/admin/usuarios/' + x.dataset.pl, { method: 'PUT', body: { plano: x.value } }); us.find((u) => u.id === +x.dataset.pl).plano = x.value; toast('Plano atualizado'); }));
     $$('[data-cd]', el).forEach((x) => (x.onchange = async () => { await api('/api/admin/usuarios/' + x.dataset.cd, { method: 'PUT', body: { cardapio: x.checked } }); us.find((u) => u.id === +x.dataset.cd).cardapio = x.checked; toast('Cardápio atualizado'); }));
+    $$('[data-pn]', el).forEach((x) => (x.onchange = async () => { await api('/api/admin/usuarios/' + x.dataset.pn, { method: 'PUT', body: { painel: x.checked } }); us.find((u) => u.id === +x.dataset.pn).painel = x.checked; toast(x.checked ? 'Acesso ao painel liberado' : 'Acesso ao painel removido'); }));
     $$('[data-stu]', el).forEach((x) => (x.onchange = async () => { await api('/api/admin/usuarios/' + x.dataset.stu, { method: 'PUT', body: { status: x.value } }); us.find((u) => u.id === +x.dataset.stu).status = x.value; toast(x.value === 'bloqueado' ? 'Acesso suspenso' : 'Acesso reativado'); }));
     $$('[data-lk]', el).forEach((b) => (b.onclick = async () => { const r = await api(`/api/admin/usuarios/${b.dataset.lk}/link`, { method: 'POST' }); mostraLink(r.email, r.link, r.telefone); }));
     $('#criar', el).onclick = async () => {
