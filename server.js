@@ -14,6 +14,8 @@ const CFG = {
   appNome: process.env.APP_NAME || 'Candian Pro',
   jwtSecret: process.env.JWT_SECRET || crypto.randomBytes(32).toString('hex'),
   adminEmail: (process.env.ADMIN_EMAIL || '').trim().toLowerCase(),
+  // outros administradores (sócios), separados por vírgula; entram pelo link de acesso normal, sem o atalho do dono
+  outrosAdmins: (process.env.ADMIN_EMAILS_EXTRAS || '').split(',').map(x => x.trim().toLowerCase()).filter(Boolean),
   codigoAcesso: process.env.ACCESS_CODE || '',
   webhookSecret: process.env.WEBHOOK_SECRET || '',
   appUrl: (process.env.APP_URL || '').replace(/\/+$/, ''),
@@ -48,7 +50,7 @@ app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
 const norm = (e) => String(e || '').trim().toLowerCase();
-const ehAdmin = (u) => !!CFG.adminEmail && norm(u.email) === CFG.adminEmail;
+const ehAdmin = (u) => { const e = norm(u.email); return (!!CFG.adminEmail && e === CFG.adminEmail) || CFG.outrosAdmins.includes(e); };
 const completo = (u) => u.plano === 'completo';
 
 function token(u) {
@@ -494,7 +496,7 @@ app.post('/api/acesso/solicitar', wrap(async (req, res) => {
   }
   if (!u) return res.json({ ok: false, motivo: 'sem_compra' });
   if (u.status === 'bloqueado' && !ehAdmin(u)) return res.json({ ok: false, motivo: 'bloqueado' });
-  if (ehAdmin(u) && u.senha_definida === false) {
+  if (CFG.adminEmail && norm(u.email) === CFG.adminEmail && u.senha_definida === false) {
     const link = await gerarLinkAcesso(u, urlBase(req), 1);
     return res.json({ ok: true, token: link.split('/acesso/')[1] });
   }
