@@ -419,7 +419,10 @@ async function criarOuLiberar(email, nome, produto, senhaInicial, extra = {}) {
     // conta nasce sem senha: o cliente cria a dele no "Primeiro acesso"
     senha = senhaInicial || null;
     const hash = await bcrypt.hash(senha || crypto.randomBytes(24).toString('hex'), 10);
-    [u] = await db.q('INSERT INTO usuarios (email, senha_hash, nome, senha_definida, telefone) VALUES ($1,$2,$3,$4,$5) RETURNING *', [e, hash, nome || '', !!senha, extra.telefone || null]);
+    // ON CONFLICT: a Kiwify manda um aviso por produto (principal + order bumps) ao mesmo tempo;
+    // o primeiro cria a conta e os outros só liberam o que compraram
+    [u] = await db.q('INSERT INTO usuarios (email, senha_hash, nome, senha_definida, telefone) VALUES ($1,$2,$3,$4,$5) ON CONFLICT (email) DO NOTHING RETURNING *', [e, hash, nome || '', !!senha, extra.telefone || null]);
+    if (!u) { nova = false; senha = null; [u] = await db.q('SELECT * FROM usuarios WHERE email=$1', [e]); }
   }
   if (p.plano && !(p.plano === 'basico' && u.plano === 'completo')) await db.q('UPDATE usuarios SET plano=$1 WHERE id=$2', [p.plano, u.id]);
   if (p.cardapio) await db.q('UPDATE usuarios SET cardapio=true WHERE id=$1', [u.id]);
@@ -440,9 +443,17 @@ async function revogar(email, produto) {
   return 'nada a fazer';
 }
 
-async function gerarLinkAcesso(u, base, dias = 7) {
-  const t = novoAcesso();
-  await db.q('UPDATE usuarios SET acesso_token=$1, acesso_expira=$2 WHERE id=$3', [t, new Date(Date.now() + dias * 864e5), u.id]);
+async function gerarLinkAcesso(u, base, dias = 7, reaproveitar = false) {
+  const t = novoAcesso(), expira = new Date(Date.now() + dias * 864e5);
+  if (reaproveitar) {
+    // mantém o link que ainda vale por mais de 1 dia, para um e-mail novo não invalidar o anterior
+    const [r] = await db.q(`UPDATE usuarios SET
+        acesso_token = CASE WHEN acesso_token IS NOT NULL AND acesso_expira > NOW() + INTERVAL '1 day' THEN acesso_token ELSE $1 END,
+        acesso_expira = CASE WHEN acesso_token IS NOT NULL AND acesso_expira > NOW() + INTERVAL '1 day' THEN acesso_expira ELSE $2 END
+      WHERE id=$3 RETURNING acesso_token`, [t, expira, u.id]);
+    return `${base}/acesso/${r.acesso_token}`;
+  }
+  await db.q('UPDATE usuarios SET acesso_token=$1, acesso_expira=$2 WHERE id=$3', [t, expira, u.id]);
   return `${base}/acesso/${t}`;
 }
 
@@ -463,7 +474,7 @@ const emailBase = (titulo, texto, botao, link) => `<div style="font-family:Arial
   <p style="margin:26px 0"><a href="${link}" style="background:#1E6B45;color:#fff;padding:14px 26px;border-radius:40px;text-decoration:none;font-weight:bold;display:inline-block">${botao}</a></p>
   <p style="font-size:12px;color:#6B7D73">Se o botão não abrir, copie este endereço: ${link}</p></div></div>`;
 async function emailBoasVindas(u, base, produtos) {
-  const link = await gerarLinkAcesso(u, base);
+  const link = await gerarLinkAcesso(u, base, 7, true);
   const nomes = produtos.map((p) => (PRODUTOS[p] || {}).nome).filter(Boolean).join(', ');
   return enviarEmail(u.email, 'Seu acesso ao Candian Pro chegou', emailBase('Bem-vindo ao Candian Pro', `Sua compra (${nomes}) foi confirmada. Toque no botão para criar sua senha e entrar. O link vale por 7 dias.`, 'Criar minha senha', link));
 }
@@ -578,7 +589,9 @@ async function webhookKiwify(req, res) {
   if (aprovado) {
     let r;
     for (const p of produtos) r = await criarOuLiberar(email, nome, p, null, { telefone });
-    const mandou = r.semSenha ? await emailBoasVindas(r.u, base, produtos) : await emailLiberado(r.u, base, produtos);
+    // um e-mail por compra: os avisos dos order bumps chegam junto com o do produto principal
+    const [recente] = await db.q("SELECT id FROM compras WHERE email=$1 AND resultado LIKE '%e-mail enviado%' AND criado_em > NOW() - INTERVAL '15 minutes'", [email]);
+    const mandou = recente ? false : r.semSenha ? await emailBoasVindas(r.u, base, produtos) : await emailLiberado(r.u, base, produtos);
     await registra(`liberado: ${produtos.join(' + ')}${r.nova ? ' (conta nova)' : ''}${mandou ? ', e-mail enviado' : ''}`);
     return res.json({ ok: true });
   }
