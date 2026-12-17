@@ -69,7 +69,7 @@ function aplicaMarca() {
 const rotas = {
   '': telaOrcamentos, orcamentos: telaOrcamentos, novo: telaEditor, orcamento: telaEditor,
   servicos: telaServicos, custos: telaCustos, cardapio: telaCardapio, empresa: telaEmpresa,
-  tutoriais: telaTutoriais, upgrade: telaUpgrade, admin: telaAdmin,
+  tutoriais: telaTutoriais, upgrade: telaUpgrade, admin: telaAdmin, lista: telaLista,
   clientes: telaClientes, resultados: telaResultados, boasvindas: telaBoasVindas,
 };
 const tokenPublico = () => { const m = location.pathname.match(/^\/p\/([\w-]+)/) || location.hash.match(/^#\/p\/([\w-]+)/); return m && m[1]; };
@@ -140,6 +140,7 @@ function shell(ativo) {
     ${lk('tutoriais', 'play', 'Tutoriais')}
     ${tudo ? '' : `<a href="#/upgrade" class="up ${ativo === 'upgrade' ? 'on' : ''}">${ic('star')}<span>Desbloquear tudo</span></a>`}
     ${S.me.admin ? lk('admin', 'gear', 'Admin') : ''}
+    ${S.me.admin ? lk('lista', 'users', 'Lista de espera do curso') : ''}
     ${S.me.painel ? `<a href="/painel/">${ic('chart')}<span>Painel financeiro</span></a>` : ''}
     <a href="javascript:void 0" id="instalar" ${S.instalar ? '' : 'hidden'}>${ic('phone')}<span>Instalar no celular</span></a>
     <div class="spacer"></div>
@@ -1157,6 +1158,55 @@ function telaUpgrade(el) {
       <ul><li>95 serviços explicados para o cliente</li><li>Passo a passo de cada serviço, do primeiro contato à entrega</li><li>Organizado por área, com sumário</li><li>Com a sua logo, cores e contato</li><li>Exporta em PDF para enviar no WhatsApp</li></ul>${temD ? '<div class="owned">✓ Você já tem</div>' : botao('cardapio', 'Quero o cardápio')}</div>
   </div>${window.DemoAPI ? '<p class="small muted" style="margin-top:14px">Na demonstração, o botão libera o plano na hora. No sistema real, ele leva ao checkout.</p>' : `<div class="card aviso" style="margin-top:16px"><b>Use o mesmo e-mail da sua conta na compra: ${esc(S.me.email)}</b><p class="small muted" style="margin:6px 0 0">Assim que o pagamento for aprovado, as funções aparecem aqui sozinhas. Pagou no Pix ou cartão? Leva de 1 a 2 minutos. No boleto, até 3 dias úteis.${S.me.suporte ? ` Comprou com outro e-mail? <a href="https://wa.me/${esc(S.me.suporte)}" target="_blank" rel="noopener">Chame o suporte</a> que a gente libera.` : ''}</p></div>`}`;
   $$('[data-sim]', el).forEach((b) => (b.onclick = () => window.DemoAPI.comprar(b.dataset.sim)));
+}
+
+// ---------------- lista de espera do curso ----------------
+async function telaLista(el) {
+  if (!S.me.admin) return (el.innerHTML = '<p>Acesso negado.</p>');
+  const hoje = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+  let de = '', ate = '', busca = '';
+  const fone = (w) => { const d = String(w || '').replace(/^55/, ''); return d.length === 11 ? `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}` : d.length === 10 ? `(${d.slice(0, 2)}) ${d.slice(2, 6)}-${d.slice(6)}` : w; };
+  const pct = (a, b) => (b ? Math.round((a / b) * 1000) / 10 + '%' : '—');
+  async function carregar() {
+    el.innerHTML = '<p class="muted">Carregando…</p>';
+    const q = new URLSearchParams(); if (de) q.set('de', de); if (ate) q.set('ate', ate);
+    const r = await api('/api/admin/lista?' + q);
+    const f = (t) => (r.funil.find((x) => x.tipo === t) || { n: 0, pessoas: 0 });
+    const vis = f('visita').pessoas, ck = f('checkout').pessoas, ld = r.leads.length, cp = f('candianpro').n, vd = f('video').pessoas;
+    const draw = () => {
+      const lista = r.leads.filter((l) => (l.nome + ' ' + l.whatsapp + ' ' + (l.email || '') + ' ' + (l.utm_content || '')).toLowerCase().includes(busca.toLowerCase()));
+      el.innerHTML = `<div class="between"><div><h1>Lista de espera do curso</h1><p class="sub">Página <a href="/curso/" target="_blank" rel="noopener">/curso</a> · ${r.leads.length} pessoas na lista no período.</p></div><a class="btn sec" href="/api/admin/lista.csv" download>Baixar lista (CSV)</a></div>
+      <div class="card"><div class="grid4">
+        <div><label>De</label><input type="date" id="lde" value="${de}" max="${hoje}"></div>
+        <div><label>Até</label><input type="date" id="late" value="${ate}" max="${hoje}"></div>
+        <div style="align-self:end"><button class="btn sec" id="lhoje">Hoje</button> <button class="btn sec" id="ltudo">Tudo</button></div></div></div>
+      <div class="card"><h2>Funil da página</h2><table class="t stack"><tr><th>Etapa</th><th class="num">Pessoas</th><th class="num">Conversão</th></tr>
+        <tr><td data-l="Etapa">Visitaram a página</td><td class="num" data-l="Pessoas"><b>${vis}</b></td><td class="num" data-l="Conversão">—</td></tr>
+        <tr><td data-l="Etapa">Deram play no vídeo</td><td class="num" data-l="Pessoas"><b>${vd}</b></td><td class="num" data-l="Conversão">${pct(vd, vis)} das visitas</td></tr>
+        <tr><td data-l="Etapa">Clicaram em comprar (finalização de compra)</td><td class="num" data-l="Pessoas"><b>${ck}</b></td><td class="num" data-l="Conversão">${pct(ck, vis)} das visitas</td></tr>
+        <tr><td data-l="Etapa">Entraram na lista</td><td class="num" data-l="Pessoas"><b>${ld}</b></td><td class="num" data-l="Conversão">${pct(ld, ck)} de quem clicou</td></tr>
+        <tr><td data-l="Etapa">Clicaram no Candian Pro</td><td class="num" data-l="Pessoas"><b>${cp}</b></td><td class="num" data-l="Conversão">${pct(cp, ld)} da lista</td></tr></table>
+        <p class="small muted" style="margin:10px 0 0">Contagem pelo navegador de cada pessoa. O custo por evento fica no Gerenciador de Anúncios.</p></div>
+      <div class="card"><h2>Por anúncio</h2>${r.porAnuncio.length ? `<table class="t stack small"><tr><th>Campanha</th><th>Anúncio</th><th class="num">Visitas</th><th class="num">Cliques em comprar</th><th class="num">Lista</th></tr>
+        ${r.porAnuncio.map((a) => `<tr><td data-l="Campanha">${esc(a.campanha)}</td><td data-l="Anúncio">${esc(a.anuncio)}</td><td class="num" data-l="Visitas">${a.visitas}</td><td class="num" data-l="Cliques">${a.checkouts}</td><td class="num" data-l="Lista"><b>${a.leads}</b></td></tr>`).join('')}</table>` : '<p class="small muted">Nenhuma visita registrada no período.</p>'}
+        <p class="small muted" style="margin:10px 0 0">Vem das UTMs do link. Nos anúncios, use utm_campaign={{campaign.name}} e utm_content={{ad.name}}.</p></div>
+      <div class="card"><div class="between"><h2 style="margin:0">Pessoas na lista</h2><input id="lbusca" placeholder="Buscar nome, WhatsApp ou anúncio" style="max-width:300px"></div>
+        ${lista.length ? `<table class="t stack" style="margin-top:12px"><tr><th>Nome</th><th>WhatsApp</th><th>Área</th><th>Origem</th><th>Quando</th></tr>
+        ${lista.map((l) => `<tr><td data-l="Nome"><b>${esc(l.nome)}</b>${l.email ? `<div class="small muted">${esc(l.email)}</div>` : ''}</td>
+          <td data-l="WhatsApp"><a href="https://wa.me/${esc(l.whatsapp)}" target="_blank" rel="noopener">${esc(fone(l.whatsapp))}</a></td>
+          <td class="small" data-l="Área">${esc(l.area || '—')}</td>
+          <td class="small" data-l="Origem">${esc([l.utm_source, l.utm_campaign, l.utm_content].filter(Boolean).join(' · ') || 'direto')}</td>
+          <td class="small" data-l="Quando">${new Date(l.criado_em).toLocaleString('pt-BR')}${l.vezes > 1 ? ` <span class="muted">(${l.vezes}x)</span>` : ''}</td></tr>`).join('')}</table>` : '<p class="small muted" style="margin-top:12px">Ninguém na lista ainda.</p>'}</div>`;
+      $('#lbusca', el).value = busca;
+      $('#lbusca', el).oninput = (e) => { busca = e.target.value; const p = e.target.selectionStart; draw(); const x = $('#lbusca', el); x.focus(); x.setSelectionRange(p, p); };
+      $('#lde', el).onchange = (e) => { de = e.target.value; carregar(); };
+      $('#late', el).onchange = (e) => { ate = e.target.value; carregar(); };
+      $('#lhoje', el).onclick = () => { de = ate = hoje; carregar(); };
+      $('#ltudo', el).onclick = () => { de = ate = ''; carregar(); };
+    };
+    draw();
+  }
+  await carregar();
 }
 
 // ---------------- admin ----------------

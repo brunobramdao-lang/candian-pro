@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Método Proposta Blindada · Curso de Rafael Candian</title>
+<meta name="description" content="O método que a Candian Imóveis usa há 14 anos para levar cada pedido de regularização do “quanto custa?” ao contrato assinado. 7 módulos, 29 aulas, modelos prontos.">
+<meta name="theme-color" content="#06180F">
+<meta property="og:title" content="Método Proposta Blindada · Curso de Rafael Candian">
+<meta property="og:description" content="Pare de perder os clientes que já te pedem orçamento. O método da Candian Imóveis, com a tabela de 95 serviços e os modelos prontos.">
+<meta property="og:image" content="/oferta/img/d604faff8aff266366642cade0e16050.jpg">
+<link rel="icon" href="/marca/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1723108582526012');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1723108582526012&ev=PageView&noscript=1" alt=""></noscript>
+<style>
+:root{
+  --mata:#05160E; --noite:#0A2518; --verde:#0E3A26; --verde2:#1E6B45; --folha:#3E9A63;
+  --ouro:#CDAA5F; --ouro-claro:#F0DDAA; --ouro-escuro:#8C6A2B;
+  --papel:#F6F8F4; --nevoa:#E9F1EB; --tinta:#0F2219; --cinza:#4A5C52; --linha:#D6E2DA;
+  --vidro:rgba(255,255,255,.055); --borda-vidro:rgba(240,221,170,.20);
+  --grad-ouro:linear-gradient(135deg,#F3E2B1 0%,#D8B66B 38%,#B58E45 72%,#E6CB86 100%);
+  --sombra:0 30px 80px -40px rgba(5,22,14,.55);
+  --r:22px; --wrap:1120px;
+  --fh:'Montserrat',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --fb:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--fb);color:var(--tinta);background:var(--papel);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--fh);line-height:1.12;margin:0;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(28px,4.4vw,44px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 14px}
+.wrap{width:min(var(--wrap),100% - 40px);margin-inline:auto}
+.estreito{max-width:760px}
+:focus-visible{outline:3px solid var(--ouro);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- superfícies ---------- */
+.escuro{position:relative;color:#EAF2EC;background:
+  radial-gradient(1200px 600px at 15% -10%,rgba(62,154,99,.28),transparent 60%),
+  radial-gradient(900px 500px at 95% 10%,rgba(205,170,95,.12),transparent 60%),
+  linear-gradient(180deg,var(--noite),var(--mata));isolation:isolate}
+.escuro::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.07;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.escuro h2{color:#fff}
+.escuro p{color:#C9D8CF}
+.claro{background:linear-gradient(180deg,#FFFFFF 0%,var(--papel) 40%,var(--nevoa) 100%)}
+.secao{padding:clamp(72px,10vw,120px) 0}
+.intro{max-width:720px;margin-bottom:clamp(32px,5vw,52px)}
+.intro p{font-size:18px;color:var(--cinza);margin-top:16px}
+.escuro .intro p{color:#B9CBC0}
+.vidro{background:var(--vidro);border:1px solid var(--borda-vidro);border-radius:var(--r);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 24px 60px -30px rgba(0,0,0,.6)}
+.cartao{background:#fff;border:1px solid var(--linha);border-radius:var(--r);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 24px 50px -36px rgba(14,58,38,.35)}
+
+/* ---------- botões ---------- */
+.btn-ouro{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;
+  font:800 17px/1 var(--fh);letter-spacing:.01em;color:#132A1D;padding:21px 34px;border-radius:999px;background:var(--grad-ouro);
+  box-shadow:0 0 0 1px rgba(255,240,200,.55) inset,0 14px 34px -10px rgba(205,170,95,.6),0 2px 0 rgba(255,255,255,.4) inset;overflow:hidden;
+  transition:transform .2s ease,box-shadow .2s ease;text-decoration:none;min-height:58px}
+.btn-ouro::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;transform:skewX(-20deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:brilho 4.5s ease-in-out infinite}
+.btn-ouro:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(255,240,200,.7) inset,0 20px 44px -10px rgba(205,170,95,.75)}
+.btn-ouro svg{width:20px;height:20px}
+@keyframes brilho{0%,60%{left:-60%}85%,100%{left:130%}}
+.btn-fantasma{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid rgba(14,58,38,.25);background:#fff;color:var(--verde);
+  font:700 15px/1 var(--fh);padding:15px 22px;border-radius:999px;cursor:pointer;text-decoration:none}
+.micro{font-size:14px;color:#A9BDB1;margin-top:14px}
+.claro .micro{color:var(--cinza)}
+
+/* ---------- topo ---------- */
+.topo{position:absolute;top:0;left:0;right:0;z-index:20;padding:18px 0}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.topo img{height:26px;width:auto}
+.topo span{font:600 13px var(--fb);color:#B9CBC0}
+
+/* ---------- hero ---------- */
+.hero{padding:104px 0 72px;overflow:hidden}
+.hero .luz{position:absolute;z-index:-1;width:60vmax;height:60vmax;left:50%;top:-30vmax;transform:translateX(-50%);
+  background:radial-gradient(closest-side,rgba(240,221,170,.18),rgba(62,154,99,.12) 45%,transparent 70%);filter:blur(10px);animation:respira 9s ease-in-out infinite}
+@keyframes respira{0%,100%{opacity:.75;transform:translateX(-50%) scale(1)}50%{opacity:1;transform:translateX(-50%) scale(1.08)}}
+.hero .chao{position:absolute;z-index:-1;left:-20%;right:-20%;bottom:-2px;height:46%;transform:perspective(700px) rotateX(62deg);transform-origin:bottom;
+  background-image:linear-gradient(rgba(205,170,95,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(205,170,95,.16) 1px,transparent 1px);background-size:64px 64px;
+  -webkit-mask-image:linear-gradient(to top,#000 10%,transparent 85%);mask-image:linear-gradient(to top,#000 10%,transparent 85%)}
+.hero-in{text-align:center;display:flex;flex-direction:column;align-items:center}
+.selo{display:inline-flex;align-items:center;gap:10px;font:600 14px var(--fb);color:var(--ouro-claro);padding:8px 16px 8px 8px;border-radius:999px;margin:0 0 26px}
+.selo img{width:30px;height:30px;border-radius:50%;object-fit:cover;border:1px solid rgba(240,221,170,.5)}
+.hero h1{font-size:clamp(34px,6.2vw,66px);font-weight:800;max-width:980px;color:#fff;
+  background:linear-gradient(180deg,#FFFFFF 30%,#E9F0EA 70%,#D9CBA2 120%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero h1 .l{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .l>span{display:block;animation:sobe 1s cubic-bezier(.2,.7,.1,1) both}
+.hero h1 .l:nth-child(2)>span{animation-delay:.18s}
+@keyframes sobe{from{transform:translateY(105%);opacity:0}to{transform:none;opacity:1}}
+.hero .lead{font-size:clamp(17px,2.1vw,20px);max-width:720px;margin:24px auto 0;color:#C9D8CF;animation:aparece 1s .45s both}
+@keyframes aparece{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.palco{width:100%;max-width:900px;margin:40px auto 0;perspective:1400px;animation:aparece 1.1s .6s both}
+.vsl{position:relative;border-radius:24px;padding:2px;background:conic-gradient(from var(--a,0deg),rgba(240,221,170,.85),rgba(62,154,99,.35),rgba(205,170,95,.9),rgba(14,58,38,.4),rgba(240,221,170,.85));
+  animation:gira 10s linear infinite;box-shadow:0 50px 120px -50px rgba(0,0,0,.9),0 0 90px -30px rgba(205,170,95,.45)}
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes gira{to{--a:360deg}}
+.vsl .tela{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000}
+.vsl iframe,.vsl video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.vsl .capa{position:absolute;inset:0;border:0;padding:0;cursor:pointer;background:#000;width:100%}
+.vsl .capa img{width:100%;height:100%;object-fit:cover;opacity:.72;transition:transform 1.2s ease,opacity .4s}
+.vsl .capa:hover img{transform:scale(1.03);opacity:.85}
+.vsl .play{position:absolute;left:50%;top:50%;width:92px;height:92px;margin:-46px 0 0 -46px;border-radius:50%;background:var(--grad-ouro);display:grid;place-items:center;
+  box-shadow:0 0 0 12px rgba(240,221,170,.16),0 20px 50px rgba(0,0,0,.5)}
+.vsl .play::before{content:"";position:absolute;inset:-12px;border-radius:50%;border:1px solid rgba(240,221,170,.6);animation:onda 2.2s ease-out infinite}
+@keyframes onda{from{transform:scale(1);opacity:.9}to{transform:scale(1.5);opacity:0}}
+.vsl .play svg{width:34px;height:34px;margin-left:5px;fill:#132A1D}
+.vsl .som{position:absolute;left:0;right:0;bottom:18px;text-align:center;font:700 14px var(--fh);color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+
+/* hero sem vídeo: composição 3D */
+.cena{position:relative;height:clamp(380px,52vw,520px);transform-style:preserve-3d;transition:transform .25s ease-out}
+.cena .foto{position:absolute;left:50%;top:0;width:clamp(230px,32vw,330px);transform:translateX(-50%) translateZ(40px);border-radius:180px 180px 26px 26px;overflow:hidden;
+  border:1px solid rgba(240,221,170,.45);box-shadow:0 40px 100px -40px rgba(0,0,0,.95),0 0 0 8px rgba(240,221,170,.06)}
+.cena .foto img{width:100%;aspect-ratio:623/770;object-fit:cover}
+.cena .foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,22,14,.85))}
+.cena .foto figcaption{position:absolute;left:0;right:0;bottom:16px;z-index:2;font:700 15px var(--fh);color:#fff}
+.cena .foto figcaption small{display:block;font:500 12.5px var(--fb);color:var(--ouro-claro);margin-top:2px}
+.flutua{position:absolute;padding:14px 16px;text-align:left;width:clamp(180px,22vw,240px);animation:boia 7s ease-in-out infinite}
+.flutua b{display:block;font:700 14.5px/1.3 var(--fh);color:#fff}
+.flutua span{display:block;font-size:13px;color:#B9CBC0;line-height:1.4;margin-top:4px}
+.flutua i{font-style:normal;display:inline-block;font:800 11.5px var(--fh);color:#132A1D;background:var(--grad-ouro);padding:3px 8px;border-radius:999px;margin-bottom:8px}
+.f1{left:0;top:16%;transform:translateZ(90px) rotateY(14deg)}
+.f2{right:0;top:8%;transform:translateZ(70px) rotateY(-14deg);animation-delay:-2.3s}
+.f3{right:4%;bottom:6%;transform:translateZ(110px) rotateY(-10deg);animation-delay:-4.6s}
+.f4{left:3%;bottom:2%;transform:translateZ(60px) rotateY(12deg);animation-delay:-1.2s}
+@keyframes boia{0%,100%{translate:0 0}50%{translate:0 -10px}}
+
+.hero .cta{margin-top:38px;display:flex;flex-direction:column;align-items:center}
+.provas{list-style:none;padding:0;margin:52px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;width:100%;max-width:900px}
+.provas li{padding:20px 18px;text-align:center}
+.provas strong{display:block;font:800 clamp(28px,4vw,40px)/1 var(--fh);background:var(--grad-ouro);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.provas span{display:block;font-size:14px;color:#B9CBC0;margin-top:8px}
+
+/* ---------- dor ---------- */
+.dor-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.zap{padding:22px;border-radius:28px;background:linear-gradient(180deg,#0F3D29,#0A2B1D);box-shadow:var(--sombra);position:relative;overflow:hidden}
+.zap::before{content:"";position:absolute;inset:0;opacity:.06;background:radial-gradient(circle at 20% 20%,#fff 1px,transparent 1.5px) 0 0/22px 22px}
+.zap-top{display:flex;align-items:center;gap:12px;padding:4px 4px 16px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:16px;position:relative}
+.zap-top .av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#6E8E7C,#38584A);display:grid;place-items:center;font:700 15px var(--fh);color:#fff}
+.zap-top b{display:block;font:700 15px var(--fh);color:#fff}.zap-top small{color:#9FB6A9;font-size:12.5px}
+.bal{position:relative;max-width:82%;margin:0 0 10px;padding:11px 14px 18px;border-radius:4px 16px 16px 16px;background:#fff;color:#14241B;font-size:15.5px;line-height:1.45;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.bal small{position:absolute;right:10px;bottom:4px;font-size:11px;color:#7C8C83}
+.bal.eu{margin-left:auto;border-radius:16px 4px 16px 16px;background:#D9F7C4}
+.bal.eu small{color:#4C8DD6}
+.visto{text-align:center;font-size:12.5px;color:#9FB6A9;margin:16px 0 4px;position:relative}
+.visto::before,.visto::after{content:"";display:inline-block;width:40px;height:1px;background:rgba(255,255,255,.18);vertical-align:middle;margin:0 10px}
+.dor-txt p{font-size:18px;color:var(--cinza)}
+.dor-txt p strong{color:var(--tinta)}
+.dor-txt .forte{font:700 20px/1.45 var(--fh);color:var(--verde);border-left:3px solid var(--ouro);padding-left:18px;margin-top:22px}
+
+/* ---------- mercado ---------- */
+.lados{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lado{padding:clamp(24px,3.5vw,36px)}
+.lado h3{font-size:19px;margin-bottom:18px;color:#fff}
+.lado ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.lado li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px;color:#C9D8CF;line-height:1.5}
+.lado li svg{flex:0 0 22px;height:22px;margin-top:1px}
+.lado.fraco{opacity:.86}
+.lado.fraco li{color:#9FB6A9}
+.lado.forte{border-color:rgba(240,221,170,.45);background:linear-gradient(180deg,rgba(205,170,95,.10),rgba(255,255,255,.03))}
+.lado.forte h3{color:var(--ouro-claro)}
+.fonte{font-size:13.5px;color:#8FA69A;margin-top:22px}
+
+/* ---------- método ---------- */
+.trilha{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:passo;perspective:1200px}
+.trilha li{position:relative;padding:28px 24px 26px;counter-increment:passo;transition:transform .5s cubic-bezier(.2,.7,.1,1),box-shadow .4s}
+.trilha li::before{content:counter(passo);display:grid;place-items:center;width:44px;height:44px;border-radius:14px;margin-bottom:18px;
+  font:800 18px var(--fh);color:#132A1D;background:var(--grad-ouro);box-shadow:0 10px 24px -10px rgba(205,170,95,.7)}
+.trilha li:hover{transform:translateY(-6px) rotateX(4deg);box-shadow:0 40px 70px -40px rgba(14,58,38,.55)}
+.trilha h3{font-size:19px;color:var(--verde);margin-bottom:8px}
+.trilha p{font-size:15.5px;color:var(--cinza);margin:0}
+.trilha .mod{display:inline-block;font:700 12px var(--fh);color:var(--verde2);background:var(--nevoa);padding:4px 10px;border-radius:999px;margin-top:14px}
+
+/* ---------- conteúdo ---------- */
+.resumo-num{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 28px}
+.resumo-num div{padding:14px 20px;border-radius:16px;background:#fff;border:1px solid var(--linha)}
+.resumo-num b{font:800 24px var(--fh);color:var(--verde)}.resumo-num span{font-size:14px;color:var(--cinza);margin-left:6px}
+.modulos{display:grid;gap:12px}
+.modulo{overflow:hidden}
+.modulo summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:auto 1fr auto auto;gap:16px;align-items:center;padding:20px 22px}
+.modulo summary::-webkit-details-marker{display:none}
+.modulo .n{font:800 14px var(--fh);color:var(--ouro-escuro);background:linear-gradient(135deg,#FBF3DE,#F1E2B9);border:1px solid #E7D29C;width:46px;height:46px;border-radius:14px;display:grid;place-items:center}
+.modulo summary h3{font-size:18px;color:var(--tinta)}
+.modulo summary p{margin:3px 0 0;font-size:14.5px;color:var(--cinza)}
+.modulo .dur{font:700 14px var(--fh);color:var(--verde2);white-space:nowrap}
+.modulo .seta{width:22px;height:22px;transition:transform .3s;color:var(--verde2)}
+.modulo[open] .seta{transform:rotate(180deg)}
+.aulas{list-style:none;margin:0;padding:0 22px 18px 84px;display:grid;gap:2px}
+.aulas li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid #EDF2EE;font-size:15.5px}
+.aulas li span{color:var(--cinza);white-space:nowrap;font-size:14px}
+
+/* ---------- entregáveis ---------- */
+.entrega{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(28px,5vw,60px);align-items:center}
+.itens{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.item{padding:20px}
+.item .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(205,170,95,.14);border:1px solid rgba(240,221,170,.3);margin-bottom:14px}
+.item .ic svg{width:22px;height:22px;stroke:var(--ouro-claro)}
+.item h3{font-size:16.5px;color:#fff;margin-bottom:6px}
+.item p{font-size:14.5px;margin:0;color:#B9CBC0;line-height:1.5}
+.bonus{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;padding:22px;border-color:rgba(240,221,170,.55);background:linear-gradient(120deg,rgba(205,170,95,.18),rgba(255,255,255,.04) 60%)}
+.bonus .tag{font:800 12px var(--fh);color:#132A1D;background:var(--grad-ouro);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.bonus h3{color:var(--ouro-claro)}
+.vitrine{position:relative;height:clamp(420px,48vw,560px);perspective:1300px}
+.vitrine .giro{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .3s ease-out}
+.tel{position:absolute;width:44%;max-width:250px;border-radius:30px;padding:7px;background:linear-gradient(160deg,#2A4A3A,#0B2017);box-shadow:0 50px 90px -40px rgba(0,0,0,.95),inset 0 0 0 1px rgba(240,221,170,.25)}
+.tel img{border-radius:24px;width:100%;aspect-ratio:390/760;object-fit:cover;object-position:top;background:#fff}
+.t1{left:2%;top:8%;transform:translateZ(-40px) rotateY(18deg) rotateZ(-4deg)}
+.t2{left:50%;top:0;transform:translateX(-50%) translateZ(60px)}
+.t3{right:2%;top:10%;transform:translateZ(-30px) rotateY(-18deg) rotateZ(4deg)}
+
+/* ---------- rafael ---------- */
+.rafa{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.rafa .retrato{position:relative;border-radius:200px 200px 28px 28px;overflow:hidden;box-shadow:var(--sombra);border:1px solid var(--linha)}
+.rafa .retrato img{width:100%;aspect-ratio:623/770;object-fit:cover}
+.rafa .assin{position:absolute;left:16px;right:16px;bottom:16px;padding:14px 18px;border-radius:18px;background:rgba(6,24,15,.7);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;border:1px solid rgba(240,221,170,.3)}
+.rafa .assin b{font:700 17px var(--fh)}.rafa .assin span{display:block;font-size:13.5px;color:var(--ouro-claro)}
+.rafa p{font-size:18px;color:var(--cinza)}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0}
+.numeros div{padding:18px;border-radius:18px;background:#fff;border:1px solid var(--linha)}
+.numeros b{display:block;font:800 30px/1 var(--fh);color:var(--verde)}
+.numeros span{display:block;font-size:13.5px;color:var(--cinza);margin-top:8px}
+.galeria{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:12px;margin-top:clamp(28px,5vw,48px)}
+.galeria img{width:100%;height:260px;object-fit:cover;border-radius:20px}
+
+/* ---------- para quem ---------- */
+.quem{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.quem .cartao{padding:clamp(24px,3.5vw,36px)}
+.quem h3{margin-bottom:18px}
+.quem ul{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.quem li{display:flex;gap:12px;font-size:16.5px;line-height:1.5}
+.quem li svg{flex:0 0 22px;height:22px;margin-top:2px}
+.quem .nao{background:#FBFCFB}
+.quem .nao li{color:var(--cinza)}
+
+/* ---------- oferta ---------- */
+.oferta{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,48px);align-items:center}
+.pacote{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.pacote li{display:flex;gap:14px;align-items:flex-start;font-size:17px;color:#D7E3DB;line-height:1.5}
+.pacote li svg{flex:0 0 24px;height:24px;margin-top:1px}
+.pacote li b{color:#fff}
+.preco{padding:clamp(28px,4vw,40px);text-align:center;position:relative;border-color:rgba(240,221,170,.5)}
+.preco::before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:var(--grad-ouro);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.7;pointer-events:none}
+.preco .nome{font:700 15px var(--fh);color:var(--ouro-claro)}
+.preco .valor{font:800 clamp(56px,8vw,72px)/1 var(--fh);color:#fff;margin:14px 0 6px;letter-spacing:-.03em}
+.preco .valor small{font-size:.38em;vertical-align:top;margin-right:6px;position:relative;top:.5em;color:#C9D8CF}
+.preco .obs{font-size:14.5px;color:#B9CBC0;margin-bottom:26px}
+.preco .btn-ouro{width:100%}
+.selos{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:13.5px;color:#B9CBC0}
+.selos span{display:inline-flex;align-items:center;gap:6px}
+.selos svg{width:16px;height:16px}
+.garantia{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;margin-top:clamp(36px,5vw,56px);padding:clamp(22px,3vw,30px)}
+.garantia .medalha{width:92px;height:92px;border-radius:50%;background:var(--grad-ouro);display:grid;place-items:center;text-align:center;font:800 13px/1.1 var(--fh);color:#132A1D;box-shadow:0 0 0 6px rgba(240,221,170,.15)}
+.garantia .medalha b{display:block;font-size:30px}
+.garantia h3{color:#fff;margin-bottom:6px}.garantia p{margin:0}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:10px}
+.faq details{background:#fff;border:1px solid var(--linha);border-radius:18px}
+.faq summary{list-style:none;cursor:pointer;padding:20px 56px 20px 22px;font:700 17px/1.4 var(--fh);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:22px;top:50%;width:12px;height:12px;margin-top:-8px;border-right:2px solid var(--verde2);border-bottom:2px solid var(--verde2);transform:rotate(45deg);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(-135deg);margin-top:-2px}
+.faq .r{padding:0 22px 20px;color:var(--cinza);font-size:16.5px}
+.faq .r p:last-child{margin:0}
+
+/* ---------- final ---------- */
+.final{text-align:center}
+.final h2{max-width:820px;margin:0 auto}
+.final p{font-size:19px;margin:18px auto 34px;max-width:620px}
+.rodape{background:var(--mata);color:#7F978A;font-size:13.5px;padding:36px 0 110px;text-align:center}
+.rodape img{height:22px;width:auto;margin:0 auto 14px;opacity:.85}
+.rodape p{margin:6px 0}
+
+/* ---------- barra fixa (celular) ---------- */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(5,22,14,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid rgba(240,221,170,.2);transform:translateY(110%);transition:transform .35s ease;display:none}
+.barra.on{transform:none}
+.barra .btn-ouro{width:100%;padding:17px 20px;min-height:54px}
+
+/* ---------- modal ---------- */
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.modal .fundo{position:absolute;inset:0;background:rgba(3,12,8,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);animation:aparece .3s both}
+.caixa{position:relative;width:min(520px,100%);max-height:calc(100dvh - 32px);overflow:auto;border-radius:28px;color:#EAF2EC;padding:clamp(24px,4vw,34px);
+  background:radial-gradient(500px 260px at 100% 0,rgba(205,170,95,.22),transparent 60%),radial-gradient(500px 300px at 0 100%,rgba(62,154,99,.25),transparent 60%),linear-gradient(180deg,#0E3322,#071D13);
+  border:1px solid rgba(240,221,170,.35);box-shadow:0 60px 120px -40px rgba(0,0,0,.9);animation:entra .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes entra{from{opacity:0;transform:translateY(24px) scale(.97)}to{opacity:1;transform:none}}
+.fechar{position:absolute;right:14px;top:14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.06);color:#fff;cursor:pointer;display:grid;place-items:center}
+.fechar svg{width:18px;height:18px}
+.pill{display:inline-block;font:800 12.5px var(--fh);color:#132A1D;background:var(--grad-ouro);padding:6px 12px;border-radius:999px}
+.caixa h3{font-size:clamp(23px,3.4vw,28px);color:#fff;margin:16px 0 10px;padding-right:30px}
+.caixa p{color:#C9D8CF;font-size:16px}
+.compara{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(240,221,170,.25);margin:18px 0 22px}
+.compara .de,.compara .por{white-space:nowrap}
+.compara .de{font:700 18px var(--fh);color:#8FA69A;text-decoration:line-through;text-decoration-color:rgba(240,221,170,.7)}
+.compara .por{font:800 34px/1 var(--fh);background:var(--grad-ouro);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.compara small{display:block;font-size:13px;color:#B9CBC0;line-height:1.35}
+.campo{margin-bottom:14px}
+.campo label{display:block;font:600 14px var(--fb);color:#DCE7E0;margin-bottom:7px}
+.campo input{width:100%;font:500 17px var(--fb);color:#fff;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:15px 16px;outline:none;transition:border-color .2s,background .2s}
+.campo input::placeholder{color:#7F978A}
+.campo input:focus{border-color:var(--ouro);background:rgba(255,255,255,.09)}
+.campo.erro input{border-color:#E58A7A}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:600 14px var(--fb);color:#DCE7E0;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:9px 14px;cursor:pointer}
+.chips button[aria-pressed="true"]{color:#132A1D;background:var(--grad-ouro);border-color:transparent}
+.aceite{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#B9CBC0;line-height:1.45;margin:18px 0 20px;cursor:pointer}
+.aceite input{width:20px;height:20px;margin:1px 0 0;accent-color:#CDAA5F;flex:0 0 20px}
+.aceite.erro{color:#F2B4A8}
+.caixa .msg-erro{font-size:14.5px;color:#F6BDB1;margin:-4px 0 12px;font-weight:600}
+.caixa .msg-erro:empty{display:none}
+.caixa .btn-ouro{width:100%}
+.caixa .micro{text-align:center;margin-top:12px}
+.isca{position:absolute;left:-9999px}
+.ok-ic{width:64px;height:64px;border-radius:50%;background:var(--grad-ouro);display:grid;place-items:center;box-shadow:0 0 0 8px rgba(240,221,170,.12)}
+.ok-ic svg{width:32px;height:32px;stroke:#132A1D}
+.cp{margin-top:24px;padding:20px;border-radius:20px;background:#fff;color:var(--tinta);display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+.cp img{width:78px;border-radius:12px;aspect-ratio:390/600;object-fit:cover;object-position:top;border:3px solid var(--verde)}
+.cp h4{margin:0 0 4px;font:800 17px/1.3 var(--fh);color:var(--verde)}
+.cp p{color:var(--cinza);font-size:14.5px;margin:0 0 12px;line-height:1.5}
+.cp .acoes{grid-column:1/-1;display:grid;gap:10px}
+.cp .btn-verde{display:flex;align-items:center;justify-content:center;gap:8px;font:800 16px var(--fh);color:#fff;background:linear-gradient(135deg,#2A8A57,#0E3A26);border-radius:999px;padding:16px;text-decoration:none;box-shadow:0 12px 28px -12px rgba(14,58,38,.7)}
+.cp .link{text-align:center;font-size:14px;color:var(--verde2);font-weight:600}
+
+/* ---------- revelação ---------- */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.1,1)}
+.rv.in{opacity:1;transform:none}
+.trilha li.rv:nth-child(2){transition-delay:.08s}.trilha li.rv:nth-child(3){transition-delay:.16s}
+.trilha li.rv:nth-child(4){transition-delay:.24s}.trilha li.rv:nth-child(5){transition-delay:.32s}.trilha li.rv:nth-child(6){transition-delay:.4s}
+
+/* ---------- responsivo ---------- */
+@media (max-width:900px){
+  .dor-grid,.entrega,.rafa,.oferta{grid-template-columns:1fr}
+  .trilha{grid-template-columns:1fr 1fr}
+  .vitrine{order:-1}
+  .rafa .retrato{max-width:420px;margin:0 auto}
+}
+@media (max-width:640px){
+  body{font-size:16.5px}
+  .topo span{display:none}
+  .hero{padding:92px 0 56px}
+  .provas{grid-template-columns:1fr;gap:10px;margin-top:38px}
+  .provas li{display:flex;align-items:center;gap:16px;text-align:left;padding:16px 18px}
+  .provas span{margin:0}
+  .provas strong{min-width:112px;white-space:nowrap;font-size:30px}
+  .lados,.quem,.itens,.trilha{grid-template-columns:1fr}
+  .numeros{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .numeros div{padding:14px 10px}.numeros b{font-size:22px}.numeros span{font-size:12px}
+  .galeria{grid-template-columns:1fr 1fr}.galeria img{height:170px}.galeria img:nth-child(2){grid-column:1/-1;order:-1;height:210px}
+  .modulo summary{grid-template-columns:auto 1fr auto;padding:18px}
+  .modulo .dur{grid-column:2;grid-row:2;margin-top:-8px}
+  .modulo .seta{grid-column:3;grid-row:1}
+  .aulas{padding:0 18px 16px 18px}
+  .cena{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px;transform:none!important}
+  .cena .foto{position:relative;left:auto;top:auto;transform:none;grid-column:1/-1;justify-self:center;width:min(250px,72%);margin-bottom:6px!important}
+  .flutua{position:relative;left:auto!important;right:auto!important;top:auto!important;bottom:auto!important;transform:none;width:auto;padding:12px 13px;animation:none}
+  .flutua b{font-size:13px}.flutua span{font-size:12px}
+  .barra{display:block}
+  .tel{width:47%}
+  .bonus{grid-template-columns:1fr}
+  .garantia{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .cp{grid-template-columns:1fr;text-align:center}.cp img{margin:0 auto}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topo"><div class="wrap">
+  <img src="/curso/img/candian-escuro.png" alt="Candian" width="1237" height="218">
+  <span>Método Proposta Blindada</span>
+</div></header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero escuro" id="topo">
+  <div class="luz" aria-hidden="true"></div><div class="chao" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <p class="selo vidro"><img src="/oferta/img/004fdaecec181e63cb52a4eb4170dee5.jpg" alt="">Novo curso de Rafael Candian, da Candian Imóveis</p>
+    <h1><span class="l"><span>Você não precisa de mais clientes.</span></span><span class="l"><span>Precisa parar de perder os que já te chamam.</span></span></h1>
+    <p class="lead">O Método Proposta Blindada é o que a Candian Imóveis usa há 14 anos para levar cada pedido de regularização do “quanto custa?” ao contrato assinado, com entrada paga. Em 29 aulas curtas, com a tabela de 95 serviços e os modelos prontos.</p>
+
+    <div class="palco" id="palco"></div>
+
+    <div class="cta">
+      <button class="btn-ouro" data-cta="hero">Quero minha vaga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="micro">Para quem já executa regularização · Garantia de 7 dias</p>
+    </div>
+
+    <ul class="provas">
+      <li class="vidro"><strong>14 anos</strong><span>de Candian Imóveis, em Ubá (MG)</span></li>
+      <li class="vidro"><strong>+4.000</strong><span>imóveis regularizados</span></li>
+      <li class="vidro"><strong>+67 mil</strong><span>clientes atendidos</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ DOR ============ -->
+<section class="secao claro">
+  <div class="wrap dor-grid">
+    <div class="zap rv" aria-label="Exemplo de conversa de WhatsApp com um cliente">
+      <div class="zap-top"><div class="av">M</div><div><b>Cliente novo</b><small>online há 2 dias</small></div></div>
+      <div class="bal">Boa tarde! Quanto custa pra regularizar minha casa?<small>14:02</small></div>
+      <div class="bal eu">Olá! Para uma casa, fica R$ 3.800.<small>14:05 ✓✓</small></div>
+      <div class="bal">Nossa, tá caro… O outro faz pela metade.<small>14:21</small></div>
+      <div class="bal eu">Consigo fazer por R$ 3.000 à vista.<small>14:30 ✓✓</small></div>
+      <div class="bal">Vou pensar e te falo.<small>14:32</small></div>
+      <div class="visto">visualizado · sem resposta</div>
+    </div>
+    <div class="dor-txt">
+      <h2>Se uma conversa assim aconteceu esta semana, o problema não é o seu preço.</h2>
+      <p style="margin-top:22px">Você é bom no que faz. Mede, projeta, protocola, resolve no cartório. <strong>Mas entre a primeira mensagem e o contrato existe uma conversa que ninguém te ensinou a conduzir.</strong> É ali que o cliente compara números, pede desconto e some.</p>
+      <p>Aí aparece a solução que todo mundo vende: mais anúncio, mais seguidor, mais cliente. Só que mais gente entrando num atendimento que perde cliente é só mais gente perdida.</p>
+      <p class="forte">Cada “quanto custa?” que não vira contrato é dinheiro que já bateu na sua porta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MERCADO ============ -->
+<section class="secao escuro">
+  <div class="wrap">
+    <div class="intro">
+      <h2>O mercado ensina a técnica e a captação. Quase ninguém ensina o meio do caminho.</h2>
+      <p>Antes de criar o curso, a gente analisou o que os cursos de regularização vendem hoje e o que os profissionais mais perguntam. As dúvidas mais repetidas não são de técnica. São de preço e de fechamento.</p>
+    </div>
+    <div class="lados">
+      <div class="lado vidro fraco rv">
+        <h3>O que você já encontra por aí</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#8FA69A" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg>Técnica de usucapião, REURB e SIGEF</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#8FA69A" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg>Captação, tráfego e Instagram</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#8FA69A" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg>Certificado, pós e extensão</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#8FA69A" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg>“Perca o medo de cobrar”, sem dizer quanto</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#8FA69A" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg>Formações completas de R$ 797 a R$ 2.497</li>
+        </ul>
+      </div>
+      <div class="lado vidro forte rv">
+        <h3>O que faltava, e está neste curso</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>Preço real por serviço, com piso e tabela</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>Proposta que o cliente pessoa física entende e aprova</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>O que responder para “tá caro” e “o outro cobra metade”</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>A sequência de retorno para o cliente que some</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg>Fechamento com entrada, contrato por etapa e vários decisores</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fonte">Pesquisa da equipe Candian em dezembro de 2026: anúncios ativos na Biblioteca de Anúncios da Meta, 20 perfis do nicho no Instagram, 481 comentários e mais de 40 páginas de venda.</p>
+  </div>
+</section>
+
+<!-- ============ MÉTODO ============ -->
+<section class="secao claro">
+  <div class="wrap">
+    <div class="intro">
+      <h2>A proposta blindada começa antes da proposta</h2>
+      <p>São seis etapas, na ordem em que a conversa acontece. As três primeiras blindam o seu preço antes de você escrever uma linha. As três últimas sustentam esse preço até o contrato. Quem pula uma delas perde o cliente ou perde a margem.</p>
+    </div>
+    <ol class="trilha">
+      <li class="cartao rv"><h3>Triagem no WhatsApp</h3><p>Entender o que o cliente quer e para quê, e pedir os documentos certos antes de falar preço.</p><span class="mod">Módulo 1</span></li>
+      <li class="cartao rv"><h3>Ler o caso</h3><p>Matrícula, posse e realidade: os riscos que encarecem e que fazem você orçar pela metade.</p><span class="mod">Módulo 2</span></li>
+      <li class="cartao rv"><h3>Preço por serviço</h3><p>Piso mínimo, faixas por serviço e custas, taxas e ART fora do seu honorário.</p><span class="mod">Módulo 3</span></li>
+      <li class="cartao rv"><h3>Proposta que defende o preço</h3><p>Escopo, etapas, prazo e pagamento numa proposta que responde as dúvidas antes delas surgirem.</p><span class="mod">Módulo 4</span></li>
+      <li class="cartao rv"><h3>Objeção e retorno</h3><p>“Tá caro”, “o outro cobra metade”, “vou pensar”, desconto sem prejuízo e o cliente que some.</p><span class="mod">Módulo 5</span></li>
+      <li class="cartao rv"><h3>Fechamento</h3><p>Entrada, contrato por etapa e herdeiros, cônjuge e vizinho de acordo antes de começar.</p><span class="mod">Módulo 6</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ CONTEÚDO ============ -->
+<section class="secao claro" style="padding-top:24px">
+  <div class="wrap estreito" style="max-width:860px">
+    <div class="intro">
+      <h2>O conteúdo, aula por aula</h2>
+      <p>Aulas de 7 a 15 minutos. Cada uma resolve uma situação de venda com um caso real da Candian, com os dados do cliente trocados, e termina com uma tarefa para o seu escritório.</p>
+    </div>
+    <div class="resumo-num"><div><b>7</b><span>módulos</span></div><div><b>29</b><span>aulas</span></div><div><b>5h36</b><span>de vídeo</span></div><div><b>2 semanas</b><span>com 30 min por dia</span></div></div>
+    <div class="modulos" id="modulos"></div>
+  </div>
+</section>
+
+<!-- ============ ENTREGÁVEIS ============ -->
+<section class="secao escuro">
+  <div class="wrap entrega">
+    <div>
+      <div class="intro" style="margin-bottom:28px">
+        <h2>Você não sai com anotações. Sai com o material pronto para usar amanhã.</h2>
+      </div>
+      <div class="itens">
+        <div class="item vidro"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.9A8 8 0 1 1 21 12z"/></svg></div><h3>Roteiros de WhatsApp</h3><p>Triagem, objeções, desconto e a sequência de retorno.</p></div>
+        <div class="item vidro"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div><h3>Checklist do que muda o preço</h3><p>As perguntas e os documentos para ler o caso antes de orçar.</p></div>
+        <div class="item vidro"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div><h3>Planilha de piso e margem</h3><p>Seu preço mínimo e sua margem, serviço por serviço.</p></div>
+        <div class="item vidro"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div><h3>Modelo de proposta</h3><p>Com as cláusulas de escopo: o que está e o que não está incluso.</p></div>
+        <div class="item vidro"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></div><h3>Modelo de contrato por etapa</h3><p>Entrada, etapas e pagamento amarrados no papel.</p></div>
+        <div class="item vidro"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m22 8-6 4 6 4z"/></svg></div><h3>Plantão ao vivo mensal</h3><p>Encontro com o Rafael para analisar casos dos alunos.</p></div>
+        <div class="bonus vidro"><span class="tag">Bônus</span><div><h3>Candian Pro Completo durante o curso</h3><p style="margin:4px 0 0;font-size:15px;color:#C9D8CF">O app da Candian com a tabela de 95 serviços, que monta a proposta com a sua marca e envia pelo WhatsApp. É nele que você pratica as aulas de preço e proposta.</p></div></div>
+        <div class="bonus vidro"><span class="tag">Bônus</span><div><h3>E-book Reduza seu IPTU</h3><p style="margin:4px 0 0;font-size:15px;color:#C9D8CF">Material do Rafael para você usar com os seus clientes.</p></div></div>
+      </div>
+    </div>
+    <div class="vitrine" id="vitrine" aria-hidden="true">
+      <div class="giro">
+        <div class="tel t1"><img src="/oferta/img/59b560b190a88fcb3e9c43e53ada0e20.jpg" alt=""></div>
+        <div class="tel t3"><img src="/oferta/img/fdc4c8d95444605fc92a1552b4c52509.jpg" alt=""></div>
+        <div class="tel t2"><img src="/oferta/img/55b00e0b3218ac177c908b365f482f2d.jpg" alt=""></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RAFAEL ============ -->
+<section class="secao claro">
+  <div class="wrap">
+    <div class="rafa">
+      <figure class="retrato rv" style="margin:0">
+        <img loading="lazy" src="/oferta/img/d604faff8aff266366642cade0e16050.jpg" alt="Rafael Candian na sede da Candian Imóveis" width="623" height="770">
+        <figcaption class="assin"><b>Rafael Candian</b><span>Sócio da Candian Imóveis</span></figcaption>
+      </figure>
+      <div>
+        <h2>Quem ensina é quem faz isso todos os dias</h2>
+        <p style="margin-top:20px">A Candian Imóveis regulariza imóveis em Ubá (MG) e região há 14 anos. Topografia, engenharia, usucapião, retificação de área, habite-se e desmembramento, com o cliente acompanhado até o documento final no cartório.</p>
+        <div class="numeros"><div><b>14</b><span>anos de escritório</span></div><div><b>+4.000</b><span>imóveis regularizados</span></div><div><b>+67 mil</b><span>clientes atendidos</span></div></div>
+        <p>No curso, o Rafael mostra como a equipe da Candian conduz cada pedido: as mesmas perguntas de triagem, a mesma tabela de preços e os mesmos modelos de proposta e contrato. Nada de teoria de sala de aula.</p>
+      </div>
+    </div>
+    <div class="galeria">
+      <img loading="lazy" src="/oferta/img/f7d4901ae4dd12041f6a456614f6a1c3.jpg" alt="Fachada da Candian Imóveis">
+      <img loading="lazy" src="/oferta/img/95e2a3f69e590814bd67f7ace015123b.jpg" alt="Equipe da Candian trabalhando no escritório">
+      <img loading="lazy" src="/oferta/img/8f285370e5f902a71be3e8be91d48ad5.jpg" alt="Rafael Candian com uma escritura registrada" style="object-position:60% 30%">
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARA QUEM ============ -->
+<section class="secao claro" style="padding-top:0">
+  <div class="wrap">
+    <div class="intro"><h2>Para quem é este curso</h2></div>
+    <div class="quem">
+      <div class="cartao">
+        <h3 style="color:var(--verde)">É para você se</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1E6B45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Você já executa regularização: engenharia, arquitetura, topografia, advocacia ou despacho</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1E6B45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Já recebe pedidos de orçamento, mas fecha menos do que gostaria</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1E6B45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Cobra por m², pela tabela da entidade ou pelo que o colega cobra</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1E6B45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Perde cliente depois de mandar a proposta, ou dá desconto para não perder</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#1E6B45" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Já pegou serviço que deu mais trabalho do que o preço cobria</li>
+        </ul>
+      </div>
+      <div class="cartao nao">
+        <h3 style="color:var(--cinza)">Não é para você se</h3>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#9A6B5E" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg>Você ainda não executa o serviço e quer aprender a parte técnica</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#9A6B5E" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg>Procura um curso de captação, tráfego pago ou Instagram</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#9A6B5E" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg>Quer uma promessa de faturamento garantido</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#9A6B5E" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 7l10 10M17 7 7 17"/></svg>Não pretende mudar a forma como responde o cliente</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OFERTA ============ -->
+<section class="secao escuro" id="oferta">
+  <div class="wrap">
+    <div class="oferta">
+      <div>
+        <div class="intro" style="margin-bottom:28px"><h2>Tudo o que você recebe</h2></div>
+        <ul class="pacote">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>Método Proposta Blindada</b>: 7 módulos, 29 aulas, 5h36 de vídeo</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>Materiais por módulo</b>: roteiros, checklist, planilha, modelo de proposta e de contrato</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>Plantão ao vivo mensal</b> com o Rafael</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>Bônus:</b> Candian Pro Completo durante o curso</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>Bônus:</b> e-book Reduza seu IPTU</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>12 meses de acesso</b> às aulas e aos materiais</span></li>
+        </ul>
+      </div>
+      <div class="preco vidro">
+        <div class="nome">Método Proposta Blindada</div>
+        <div class="valor"><small>R$</small>497</div>
+        <div class="obs">Pagamento único · 12 meses de acesso</div>
+        <button class="btn-ouro" data-cta="oferta">Quero minha vaga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="selos">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/></svg>Garantia de 7 dias</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Pagamento seguro</span>
+        </div>
+      </div>
+    </div>
+    <div class="garantia vidro">
+      <div class="medalha"><div><b>7</b>dias</div></div>
+      <div><h3>Garantia de 7 dias</h3><p>Entre, assista às primeiras aulas e use os materiais. Se achar que o curso não é para você, peça o reembolso em até 7 dias e recebe 100% do valor de volta, sem precisar explicar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="secao claro">
+  <div class="wrap" style="max-width:860px">
+    <div class="intro"><h2>Perguntas frequentes</h2></div>
+    <div class="faq">
+      <details><summary>Por que “proposta blindada”?</summary><div class="r"><p>Porque a proposta é o momento em que o cliente decide. No método, ela só chega ao cliente depois da triagem, da leitura do caso e do preço por serviço, já com escopo, etapas, prazo e pagamento claros. Assim ela responde o “tá caro” e o “o outro cobra metade” antes de eles aparecerem.</p><p>Blindada não quer dizer que todo cliente vai fechar. Quer dizer que você não perde contrato por falta de clareza, nem trabalha no prejuízo por ter orçado pela metade.</p></div></details>
+      <details><summary>Para quem é o curso?</summary><div class="r"><p>Para engenheiros, arquitetos, topógrafos, advogados e despachantes que já executam serviços de regularização de imóveis e já recebem pedidos de orçamento. O foco é a venda: do primeiro contato ao contrato assinado.</p></div></details>
+      <details><summary>Preciso saber executar regularização?</summary><div class="r"><p>Sim. O curso não ensina a parte técnica de usucapião, retificação ou habite-se. Ele parte do princípio de que você já sabe fazer o serviço e ensina a cobrar, apresentar e fechar.</p></div></details>
+      <details><summary>O curso ensina a conseguir clientes?</summary><div class="r"><p>Não. Não tem tráfego pago, Instagram nem captação. O curso trata de não perder os clientes que já chegam até você, que é onde a maioria dos escritórios deixa dinheiro na mesa.</p></div></details>
+      <details><summary>Sou advogado (ou arquiteto, ou topógrafo). Serve para mim?</summary><div class="r"><p>Serve, se você vende serviços de regularização. A conversa com o cliente, a triagem, a proposta, as objeções e o fechamento seguem a mesma lógica. A tabela de serviços da Candian é de engenharia, topografia e regularização; você ajusta para os serviços que oferece.</p></div></details>
+      <details><summary>Os preços da tabela da Candian servem para a minha cidade?</summary><div class="r"><p>Não do jeito que estão, e isso é de propósito. A tabela mostra a lógica: piso por serviço, o que aumenta o preço e o que fica fora do honorário. Na aula 3.6 você ajusta os valores para a sua cidade e para o seu custo, dentro do app.</p></div></details>
+      <details><summary>E a tabela do CREA, do CAU ou da OAB?</summary><div class="r"><p>Ela continua sendo uma referência útil. O curso mostra por que ela sozinha não resolve: não conhece o seu custo, a sua cidade nem o tamanho do problema de cada cliente. Você aprende a montar o seu piso a partir do seu custo.</p></div></details>
+      <details><summary>Quanto tempo leva para assistir?</summary><div class="r"><p>São 29 aulas de 7 a 15 minutos, 5 horas e 36 minutos no total. Com 30 minutos por dia, você termina em cerca de duas semanas. As aulas são curtas para você aplicar uma coisa de cada vez.</p></div></details>
+      <details><summary>Por quanto tempo tenho acesso?</summary><div class="r"><p>12 meses de acesso às aulas e aos materiais, a contar da compra.</p></div></details>
+      <details><summary>Como funciona o plantão ao vivo?</summary><div class="r"><p>Uma vez por mês o Rafael faz um encontro ao vivo para analisar casos enviados pelos alunos: como cobrar, como montar a proposta, o que responder ao cliente.</p></div></details>
+      <details><summary>O que é o Candian Pro? E se eu já tiver?</summary><div class="r"><p>É o aplicativo da Candian com a tabela de 95 serviços, que monta a proposta com a sua marca e envia para o cliente pelo WhatsApp. A versão completa fica liberada para você durante o curso. Quem já tem o Candian Pro Completo recebe um bônus equivalente.</p></div></details>
+      <details><summary>Os casos mostrados são reais?</summary><div class="r"><p>Sim. São situações da Candian Imóveis, com nomes e dados dos clientes trocados para proteger a privacidade de cada um.</p></div></details>
+      <details><summary>Vou fechar mais contratos com certeza?</summary><div class="r"><p>Ninguém pode prometer isso com honestidade. O resultado depende da sua cidade, dos seus serviços e de você aplicar o que aprender. O que o curso entrega é o método que a Candian usa no dia a dia, com os modelos prontos.</p></div></details>
+      <details><summary>Como funciona a garantia?</summary><div class="r"><p>Você tem 7 dias a partir da compra. Se achar que o curso não é para você, pede o reembolso pela plataforma de pagamento e recebe 100% do valor de volta.</p></div></details>
+      <details><summary>Quais são as formas de pagamento?</summary><div class="r"><p>Cartão de crédito ou Pix, pela Kiwify, uma plataforma de pagamento segura usada por milhares de produtores no Brasil.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL ============ -->
+<section class="secao escuro final">
+  <div class="wrap">
+    <h2>O próximo “quanto custa?” já está a caminho do seu WhatsApp.</h2>
+    <p>Responda com um caminho, não com um número.</p>
+    <button class="btn-ouro" data-cta="final">Quero minha vaga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <p class="micro" style="margin-top:14px;font-size:14px">Garantia de 7 dias · 12 meses de acesso</p>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <img src="/curso/img/candian-escuro.png" alt="Candian" width="1237" height="218">
+  <p>Candian Imóveis · Ubá, Minas Gerais</p>
+  <p>Seus dados são usados só para falar sobre este curso. Para sair da lista, é só pedir pelo WhatsApp.</p>
+  <p>Este site não é afiliado ao Facebook nem à Meta.</p>
+</footer>
+
+<div class="barra" id="barra"><button class="btn-ouro" data-cta="barra">Quero minha vaga</button></div>
+
+<!-- ============ MODAL: LISTA DE ESPERA ============ -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="fundo" data-fechar></div>
+  <div class="caixa" role="dialog" aria-modal="true" aria-labelledby="mtit">
+    <button class="fechar" data-fechar aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+
+    <div id="passo1">
+      <span class="pill">Pré-lançamento</span>
+      <h3 id="mtit">As inscrições abrem em 10 de janeiro</h3>
+      <p>O curso está na fase final de produção. Quem entra agora na lista de espera garante a vaga por R$ 297 no dia da abertura. Depois, o valor é R$ 497.</p>
+      <div class="compara"><span class="de">R$ 497</span><span class="por">R$ 297</span><small>condição só para quem está na lista de espera</small></div>
+      <form id="form" novalidate>
+        <div class="campo" id="c-nome"><label for="nome">Nome completo</label><input id="nome" name="nome" autocomplete="name" placeholder="Seu nome e sobrenome" required></div>
+        <div class="campo" id="c-whatsapp"><label for="whatsapp">WhatsApp com DDD</label><input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(32) 99999-9999" required></div>
+        <div class="campo"><label id="l-area">Você atua como <span style="color:#7F978A;font-weight:500">(opcional)</span></label>
+          <div class="chips" role="group" aria-labelledby="l-area">
+            <button type="button" aria-pressed="false">Engenharia</button><button type="button" aria-pressed="false">Arquitetura</button><button type="button" aria-pressed="false">Topografia</button><button type="button" aria-pressed="false">Advocacia</button><button type="button" aria-pressed="false">Despachante</button><button type="button" aria-pressed="false">Outra área</button>
+          </div></div>
+        <input class="isca" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="aceite" id="c-consentimento"><input type="checkbox" id="consentimento"><span>Autorizo a Candian a me chamar no WhatsApp sobre o lançamento do curso. Posso sair da lista quando quiser.</span></label>
+        <p class="msg-erro" id="erro" role="alert"></p>
+        <button class="btn-ouro" type="submit" id="enviar">Garantir R$ 297 na lista</button>
+        <p class="micro">Nenhum pagamento agora. Você só recebe o aviso da abertura.</p>
+      </form>
+    </div>
+
+    <div id="passo2" hidden>
+      <div class="ok-ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div>
+      <h3 id="okTit" tabindex="-1">Você está na lista.</h3>
+      <p>No dia 10 de janeiro você recebe no WhatsApp o link para entrar no curso por R$ 297.</p>
+      <div class="cp">
+        <img src="/oferta/img/59b560b190a88fcb3e9c43e53ada0e20.jpg" alt="Tela do Candian Pro com a tabela de serviços">
+        <div><h4>Quer começar antes do curso?</h4><p>O Candian Pro é o app da Candian com a tabela de 95 serviços, que monta a sua proposta com a sua marca. É a ferramenta que você vai usar nas aulas. Acesso na hora, por R$&nbsp;47.</p></div>
+        <div class="acoes">
+          <a class="btn-verde" id="cpComprar" href="https://pay.kiwify.com.br/g5jL78P" target="_blank" rel="noopener">Quero o Candian Pro por R$&nbsp;47</a>
+          <a class="link" id="cpVer" href="/oferta" target="_blank" rel="noopener">Ver como o app funciona</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  // ---- vídeo de vendas: preencha UM dos campos quando a VSL estiver pronta ----
+  var VSL = { youtube: '', vimeo: '', mp4: '', iframe: '', capa: '/oferta/img/95e2a3f69e590814bd67f7ace015123b.jpg' };
+
+  var $ = function(s, r){ return (r || document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var guarda = { get: function(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }, set: function(k, v){ try { localStorage.setItem(k, v); } catch(e){} } };
+  var sessao = { get: function(k){ try { return sessionStorage.getItem(k); } catch(e){ return null; } }, set: function(k, v){ try { sessionStorage.setItem(k, v); } catch(e){} } };
+  var uid = function(){ return (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : Date.now().toString(36) + Math.random().toString(36).slice(2); };
+
+  // ---- origem (UTM) e visitante ----
+  var visitante = guarda.get('cc_vis') || uid(); guarda.set('cc_vis', visitante);
+  var q = new URLSearchParams(location.search);
+  var CHAVES = ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'];
+  var origem = {};
+  try { origem = JSON.parse(guarda.get('cc_utm') || '{}'); } catch(e){}
+  if (CHAVES.some(function(k){ return q.get(k); })) { origem = {}; CHAVES.forEach(function(k){ if (q.get(k)) origem[k] = q.get(k).slice(0, 150); }); guarda.set('cc_utm', JSON.stringify(origem)); }
+  var cookie = function(n){ var m = document.cookie.match(new RegExp('(?:^|; )' + n + '=([^;]*)')); return m ? decodeURIComponent(m[1]) : ''; };
+  var fbc = function(){ var c = cookie('_fbc'); if (c) return c; return origem.fbclid ? 'fb.1.' + Date.now() + '.' + origem.fbclid : ''; };
+  var base = function(){ var o = { visitante: visitante, pagina: location.href.split('#')[0], fbp: cookie('_fbp'), fbc: fbc() }; for (var k in origem) o[k] = origem[k]; return o; };
+  function envia(url, dados){
+    var corpo = JSON.stringify(dados);
+    if (navigator.sendBeacon && url.indexOf('/evento') > -1) { try { if (navigator.sendBeacon(url, new Blob([corpo], { type: 'application/json' }))) return Promise.resolve(); } catch(e){} }
+    return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: corpo, keepalive: true });
+  }
+  function evento(tipo, extra){ var d = base(); d.tipo = tipo; if (extra) for (var k in extra) d[k] = extra[k]; envia('/api/curso/evento', d).catch(function(){}); }
+  var px = function(){ try { window.fbq && fbq.apply(null, arguments); } catch(e){} };
+
+  if (!sessao.get('cc_visita')) { sessao.set('cc_visita', '1'); evento('visita'); }
+
+  // ---- palco do hero: vídeo (se houver) ou composição 3D ----
+  var palco = $('#palco');
+  var temVideo = VSL.youtube || VSL.vimeo || VSL.mp4 || VSL.iframe;
+  if (temVideo) {
+    palco.innerHTML = '<div class="vsl"><div class="tela"><button class="capa" type="button" aria-label="Assistir ao vídeo"><img src="' + VSL.capa + '" alt=""><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span><span class="som">Assista com o som ligado · 5 minutos</span></button></div></div>';
+    $('.capa', palco).addEventListener('click', function(){
+      var tela = $('.tela', palco), src;
+      if (VSL.mp4) { tela.innerHTML = '<video src="' + VSL.mp4 + '" controls autoplay playsinline></video>'; }
+      else {
+        if (VSL.youtube) src = 'https://www.youtube-nocookie.com/embed/' + VSL.youtube + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+        else if (VSL.vimeo) src = 'https://player.vimeo.com/video/' + VSL.vimeo + '?autoplay=1&title=0&byline=0&portrait=0';
+        else src = VSL.iframe;
+        tela.innerHTML = '<iframe src="' + src + '" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen title="Vídeo do curso"></iframe>';
+      }
+      if (!sessao.get('cc_video')) { sessao.set('cc_video', '1'); evento('video'); px('trackCustom', 'PlayVSL'); }
+    });
+  } else {
+    palco.innerHTML = '<div class="cena" id="cena">' +
+      '<figure class="foto" style="margin:0"><img src="/oferta/img/d604faff8aff266366642cade0e16050.jpg" alt="Rafael Candian na sede da Candian Imóveis"><figcaption>Rafael Candian<small>Candian Imóveis · Ubá (MG)</small></figcaption></figure>' +
+      '<div class="flutua vidro f1"><i>Triagem</i><b>“Antes do preço, me conta: é para vender ou financiar?”</b></div>' +
+      '<div class="flutua vidro f2"><i>Preço por serviço</i><b>95 serviços com piso</b><span>custas e ART fora do honorário</span></div>' +
+      '<div class="flutua vidro f3"><i>Proposta</i><b>Escopo, etapas e prazo</b><span>o cliente entende pelo que paga</span></div>' +
+      '<div class="flutua vidro f4"><i>Fechamento</i><b>Entrada + contrato por etapa</b></div></div>';
+  }
+
+  // inclinação 3D com o mouse (hero e vitrine)
+  function inclina(area, alvo, forca){
+    if (reduz || !area || !alvo || !window.matchMedia('(pointer:fine)').matches) return;
+    area.addEventListener('pointermove', function(e){
+      var r = area.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+      alvo.style.transform = 'rotateY(' + (x * forca) + 'deg) rotateX(' + (-y * forca * .6) + 'deg)';
+    });
+    area.addEventListener('pointerleave', function(){ alvo.style.transform = ''; });
+  }
+  inclina(palco, $('#cena'), 10);
+  inclina($('#vitrine'), $('#vitrine .giro'), 14);
+
+  // ---- módulos e aulas ----
+  var MODS = [
+    ['0','Boas-vindas','Como o curso e o app funcionam',[['Como o curso funciona e como usar o Candian Pro',8],['As 4 etapas: triar, precificar, apresentar e fechar',7]]],
+    ['1','Triagem no WhatsApp','Entender o pedido antes de falar preço',[['Por que não dar preço na primeira mensagem',10],['As perguntas de triagem: o que o cliente quer e para quê',12],['Os documentos para pedir antes de orçar',10],['Quando cobrar pelo diagnóstico',12]]],
+    ['2','Ler o caso para cobrar','O que no caso muda o preço',[['Matrícula, posse e realidade: o que muda o preço',14],['Os riscos que encarecem: confrontante, herdeiros, órgão',12],['Casos mistos: dois ou três serviços no mesmo imóvel',12],['Estudo de caso Candian: do pedido ao orçamento',14]]],
+    ['3','Preço por serviço','A tabela dos 95 serviços na prática',[['Por que cobrar por m² dá prejuízo, e o piso mínimo',12],['Usucapião e retificação de área',15],['Habite-se, averbação e desmembramento',14],['Topografia e georreferenciamento',12],['Custas, taxas e ART fora do seu honorário',12],['Ajustando a tabela para a sua cidade no app',12]]],
+    ['4','Proposta que defende o preço','O documento que o cliente aprova',[['A estrutura da proposta Candian',12],['Escopo: o que está incluso, o que não está e as exigências',14],['Prazo sem prometer o prazo do cartório',10],['Montando a proposta no app, do zero',14]]],
+    ['5','Objeção e retorno','Quando o cliente trava ou some',[['“Tá caro”: como responder',12],['“O outro cobra metade”',10],['Desconto que não vira prejuízo',10],['O cliente que some: a sequência de retorno',12],['Roteiros prontos de WhatsApp',10]]],
+    ['6','Fechamento','Do sim ao dinheiro da entrada',[['Entrada e formas de pagamento',10],['Contrato por etapa',12],['Vários decisores: herdeiros, cônjuge e vizinho',12],['Do “sim” ao início do serviço',10]]]
+  ];
+  var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return { '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' }[c]; }); };
+  $('#modulos').innerHTML = MODS.map(function(m, i){
+    var tot = m[3].reduce(function(a, x){ return a + x[1]; }, 0);
+    return '<details class="modulo cartao"' + (i === 3 ? ' open' : '') + '><summary><span class="n">' + m[0] + '</span><div><h3>' + esc(m[1]) + '</h3><p>' + esc(m[2]) + '</p></div><span class="dur">' + m[3].length + ' aulas · ' + tot + ' min</span>' +
+      '<svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>' +
+      '<ol class="aulas">' + m[3].map(function(a, j){ return '<li><b style="font-weight:600">' + m[0] + '.' + (j + 1) + ' ' + esc(a[0]) + '</b><span>' + a[1] + ' min</span></li>'; }).join('') + '</ol></details>';
+  }).join('');
+
+  // ---- revelação ao rolar ----
+  if ('IntersectionObserver' in window && !reduz) {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { rootMargin: '0px 0px -10% 0px' });
+    $$('.rv').forEach(function(el){ io.observe(el); });
+  } else { $$('.rv').forEach(function(el){ el.classList.add('in'); }); }
+
+  // ---- barra fixa no celular + ViewContent ----
+  var barra = $('#barra'), vc = false, hero = $('#topo'), oferta = $('#oferta');
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY, h = hero.offsetHeight;
+    var naOferta = oferta.getBoundingClientRect().top < window.innerHeight && oferta.getBoundingClientRect().bottom > 0;
+    barra.classList.toggle('on', y > h * .8 && !naOferta);
+    if (!vc && y > h) { vc = true; px('track', 'ViewContent', { content_name: 'Método Proposta Blindada', value: 497, currency: 'BRL' }); }
+  }, { passive: true });
+
+  // ---- modal da lista de espera ----
+  var modal = $('#modal'), ultimoFoco = null;
+  function abre(origemCta){
+    ultimoFoco = document.activeElement;
+    modal.classList.add('on'); modal.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden';
+    setTimeout(function(){ var n = $('#passo2').hidden ? $('#nome') : $('#okTit'); n && n.focus(); }, 60);
+    if (!sessao.get('cc_ck')) {
+      var id = uid(); sessao.set('cc_ck', id);
+      px('track', 'InitiateCheckout', { content_name: 'Método Proposta Blindada', value: 497, currency: 'BRL' }, { eventID: id });
+      evento('checkout', { event_id: id, cta: origemCta });
+    }
+  }
+  function fecha(){ modal.classList.remove('on'); modal.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; ultimoFoco && ultimoFoco.focus && ultimoFoco.focus(); }
+  $$('[data-cta]').forEach(function(b){ b.addEventListener('click', function(){ abre(b.getAttribute('data-cta')); }); });
+  $$('[data-fechar]').forEach(function(b){ b.addEventListener('click', fecha); });
+  document.addEventListener('keydown', function(e){
+    if (!modal.classList.contains('on')) return;
+    if (e.key === 'Escape') fecha();
+    if (e.key === 'Tab') {
+      var f = $$('button,input,a[href]', $('.caixa')).filter(function(x){ return x.offsetParent !== null && !x.classList.contains('isca'); });
+      if (!f.length) return;
+      if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+    }
+  });
+  if (location.hash === '#lista') abre('link');
+
+  // máscara do WhatsApp
+  var zap = $('#whatsapp');
+  zap.addEventListener('input', function(){
+    var d = zap.value.replace(/\D/g, '');
+    if (d.length > 11 && d.indexOf('55') === 0) d = d.slice(2);
+    d = d.slice(0, 11);
+    var v = d;
+    if (d.length > 2) v = '(' + d.slice(0, 2) + ') ' + d.slice(2);
+    if (d.length > 7) v = '(' + d.slice(0, 2) + ') ' + d.slice(2, d.length - 4) + '-' + d.slice(-4);
+    zap.value = v;
+  });
+  var area = '';
+  $$('.chips button').forEach(function(b){ b.addEventListener('click', function(){
+    var ja = b.getAttribute('aria-pressed') === 'true';
+    $$('.chips button').forEach(function(x){ x.setAttribute('aria-pressed', 'false'); });
+    if (!ja) { b.setAttribute('aria-pressed', 'true'); area = b.textContent; } else area = '';
+  }); });
+
+  var form = $('#form'), erro = $('#erro'), btn = $('#enviar');
+  function marca(campo, msg){
+    $$('.campo,.aceite', form).forEach(function(c){ c.classList.remove('erro'); });
+    if (campo) { var c = $('#c-' + campo); c && c.classList.add('erro'); var i = c && $('input', c); i && i.focus(); }
+    erro.textContent = msg || '';
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nome = $('#nome').value.trim().replace(/\s+/g, ' ');
+    var d = zap.value.replace(/\D/g, '');
+    if (nome.length < 3 || nome.indexOf(' ') < 0) return marca('nome', 'Digite seu nome e sobrenome.');
+    if (d.length < 10 || d.length > 11) return marca('whatsapp', 'Digite o WhatsApp com DDD, só números.');
+    if (!$('#consentimento').checked) return marca('consentimento', 'Marque a autorização para avisarmos você no WhatsApp.');
+    marca();
+    btn.disabled = true; btn.textContent = 'Enviando…';
+    var id = uid(), dados = base();
+    dados.nome = nome; dados.whatsapp = d; dados.area = area; dados.consentimento = true; dados.event_id = id; dados.site = form.site.value;
+    envia('/api/curso/lista', dados).then(function(r){ return r.json().then(function(j){ return { ok: r.ok, j: j }; }); }).then(function(res){
+      if (!res.ok) { btn.disabled = false; btn.textContent = 'Garantir R$ 297 na lista'; return marca(res.j.campo, res.j.erro || 'Não foi possível enviar. Tente de novo.'); }
+      px('track', 'Lead', { content_name: 'Lista de espera do curso', value: 297, currency: 'BRL' }, { eventID: id });
+      guarda.set('cc_lista', '1');
+      $('#okTit').textContent = 'Você está na lista, ' + nome.split(' ')[0] + '.';
+      $('#passo1').hidden = true; $('#passo2').hidden = false; $('#okTit').focus();
+    }).catch(function(){ btn.disabled = false; btn.textContent = 'Garantir R$ 297 na lista'; marca(null, 'Sem conexão. Confira a internet e tente de novo.'); });
+  });
+
+  // Candian Pro: leva a origem para o checkout da Kiwify
+  var cp = $('#cpComprar'), u = new URL(cp.href);
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){ if (origem[k]) u.searchParams.set(k, origem[k]); });
+  u.searchParams.set('src', 'curso-lista'); cp.href = u.toString();
+  var ov = new URL($('#cpVer').href, location.href); ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k){ if (origem[k]) ov.searchParams.set(k, origem[k]); }); $('#cpVer').href = ov.pathname + ov.search;
+  cp.addEventListener('click', function(){ var id = uid(); px('trackCustom', 'CliqueCandianPro', { value: 47, currency: 'BRL' }, { eventID: id }); evento('candianpro', { event_id: id }); });
+})();
+</script>
+</body>
+</html>

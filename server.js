@@ -673,7 +673,10 @@ app.post('/api/webhook/pagamento', wrap(async (req, res) => {
 // ---------- painel financeiro ----------
 const painel = require('./painel')({ app, db, auth, ehAdmin, wrap, produtosDaVenda, PRODUTOS });
 
+// ---------- pré-lançamento do curso (lista de espera) ----------
+const curso = require('./curso')({ app, db, auth, soAdmin, wrap });
+
 app.get(/^(?!\/api\/).*/, (req, res) => res.sendFile(path.join(__dirname, 'public', 'index.html')));
 
 const PORT = process.env.PORT || 3000;
-db.init().then(() => painel.init()).then(() => app.listen(PORT, '0.0.0.0', () => console.log(`[Candian Pro] rodando na porta ${PORT}`)));
+db.init().then(() => painel.init()).then(() => curso.init()).then(() => app.listen(PORT, '0.0.0.0', () => console.log(`[Candian Pro] rodando na porta ${PORT}`)));
