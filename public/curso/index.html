@@ -193,6 +193,25 @@ p{margin:0 0 14px}
 .fita li b{font:700 13px var(--fh);color:var(--ouro-claro)}
 .fita .av{width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#1E6B45,#0E3A26);display:grid;place-items:center;font:800 12px var(--fh);color:#fff}
 @keyframes corre{to{transform:translateX(-50%)}}
+.ouro{position:relative;color:#EAF2EC;background:radial-gradient(900px 520px at 85% 30%,rgba(205,170,95,.22),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(62,154,99,.18),transparent 60%),linear-gradient(180deg,#030D08,#06180F);overflow:hidden;isolation:isolate}
+.ouro::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 120px,rgba(240,221,170,.035) 120px 121px)}
+.ouro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:center}
+.ouro h2{font-size:clamp(32px,5vw,56px);font-weight:900;color:#fff;letter-spacing:-.025em}
+.ouro h2 span{display:block;background:var(--grad-ouro);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.ouro p{font-size:18.5px;color:#C9D8CF}
+.ouro p b{color:#fff}
+.alvos{list-style:none;padding:0;margin:24px 0;display:flex;flex-wrap:wrap;gap:10px}
+.alvos li{font:700 14.5px var(--fh);color:var(--ouro-claro);padding:10px 16px;border-radius:999px;border:1px solid rgba(240,221,170,.4);background:rgba(205,170,95,.08)}
+.rotina{margin:26px 0 0;font:800 clamp(20px,2.4vw,26px)/1.35 var(--fh);color:#fff}
+.ouro figure{margin:0;position:relative;border-radius:28px;overflow:hidden;border:1px solid rgba(240,221,170,.45);box-shadow:0 60px 120px -50px rgba(0,0,0,.95),0 0 80px -30px rgba(205,170,95,.5)}
+.ouro figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.ouro figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 20px 20px;background:linear-gradient(180deg,transparent,rgba(3,13,8,.92));font:700 15px/1.4 var(--fh);color:#fff}
+.ouro figcaption small{display:block;font:500 13px var(--fb);color:var(--ouro-claro);margin-top:4px}
+.bonus-ouro{margin-top:28px;padding:22px 24px;display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;border-color:rgba(240,221,170,.55)}
+.bonus-ouro .tag{font:800 12px var(--fh);color:#132A1D;background:var(--grad-ouro);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.bonus-ouro p{margin:0;font-size:16px}
+@media (max-width:980px){.ouro-grid{grid-template-columns:1fr}.ouro figure{max-width:440px}}
+@media (max-width:640px){.bonus-ouro{grid-template-columns:1fr}}
 .promessas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:clamp(40px,6vw,64px)}
 .promessa{padding:30px 26px;position:relative;overflow:hidden}
 .promessa .n{font:900 64px/1 var(--fh);position:absolute;right:18px;top:12px;color:rgba(14,58,38,.06)}
@@ -510,6 +529,21 @@ p{margin:0 0 14px}
   </div>
 </section>
 
+<section class="secao ouro">
+  <div class="wrap ouro-grid">
+    <div>
+      <span class="sobre" style="color:var(--ouro-claro)">Onde está o ouro</span>
+      <h2>Aprenda a vender onde <span>poucos profissionais chegam.</span></h2>
+      <p style="margin-top:22px">Prefeituras, construtoras, obras grandes. É ali que estão os contratos que mudam o ano de um escritório. E quase ninguém do mercado chega lá.</p>
+      <p><b>A Candian chegou.</b> Hoje o escritório tem contratos com as prefeituras de Ubá e de Juiz de Fora, e atende construtoras e obras de grande porte. Não foi sorte: foi a forma de se posicionar, de apresentar o trabalho e de vender.</p>
+      <ul class="alvos"><li>Prefeitura de Ubá</li><li>Prefeitura de Juiz de Fora</li><li>Construtoras</li><li>Obras de grande porte</li></ul>
+      <p class="rotina">Quando você sabe vender, o lucro deixa de ser esforço e vira rotina.</p>
+      <div class="bonus-ouro vidro"><span class="tag">Módulo bônus</span><p><b>Onde está o ouro.</b> O Rafael mostra como a Candian chegou aos contratos grandes e o que muda quando quem contrata é uma prefeitura ou uma construtora.</p></div>
+    </div>
+    <figure class="rv"><img loading="lazy" src="/curso/img/p-ouro.jpg" alt="Rafael Candian em cerimônia de entrega de regularização, ao lado de um cliente com o documento"><figcaption>Rafael Candian em cerimônia de entrega de regularização<small>Cliente com o documento na mão</small></figcaption></figure>
+  </div>
+</section>
+
 <section class="secao claro">
   <div class="wrap">
     <div class="intro centro">
@@ -583,6 +617,7 @@ p{margin:0 0 14px}
           <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>Modelos prontos</b>: mensagens de WhatsApp, proposta e contrato</span><em>Materiais</em></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>Plantão ao vivo mensal</b> com o Rafael, analisando casos dos alunos</span><em>Ao vivo</em></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>Candian Pro Completo</b> durante o curso, com 95 serviços</span><em>Bônus</em></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>Módulo Onde está o ouro</b>: como a Candian chegou aos contratos com prefeituras e construtoras</span><em>Bônus</em></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>E-book Reduza seu IPTU</b>, para usar com os seus clientes</span><em>Bônus</em></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="#E8CF8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.6 2.6L16 9.5"/></svg><span><b>12 meses de acesso</b> às aulas e aos materiais</span><em>Acesso</em></li>
         </ul>
@@ -824,13 +859,14 @@ p{margin:0 0 14px}
     ['3','O preço certo','Quanto cobrar em cada área, com segurança',[['Por que cobrar por metro ou pela tabela do colega dá prejuízo',12],['Preço de serviços de engenharia, arquitetura e topografia',15],['Preço de serviços jurídicos: usucapião, inventário e divisão',14],['Preço de serviços de cartório, prefeitura e compra e venda',12],['Taxas e custos que não saem do seu bolso',12],['Ajustando os preços para a sua cidade no Candian Pro',12]]],
     ['4','A proposta blindada','O documento que o cliente entende e aprova',[['Como é a proposta da Candian',12],['O que está incluso e o que não está',14],['Prazo sem prometer o que não depende de você',10],['Montando a proposta no Candian Pro, do zero',14]]],
     ['5','Quando o cliente trava','Objeções e o cliente que some',[['“Tá caro”: o que responder',12],['“O outro faz mais barato”',10],['Desconto que não vira prejuízo',10],['O cliente que sumiu: a sequência de retorno',12],['Mensagens prontas de WhatsApp',10]]],
-    ['6','O fechamento','Do “sim” ao dinheiro da entrada',[['Entrada e formas de pagamento',10],['Contrato por etapa',12],['Quando mais de uma pessoa precisa decidir',12],['Do “sim” ao início do serviço',10]]]
+    ['6','O fechamento','Do “sim” ao dinheiro da entrada',[['Entrada e formas de pagamento',10],['Contrato por etapa',12],['Quando mais de uma pessoa precisa decidir',12],['Do “sim” ao início do serviço',10]]],
+    ['★','Bônus: Onde está o ouro','Contratos com prefeituras, construtoras e obras grandes',[['Como a Candian chegou aos contratos com prefeituras',0],['O que uma construtora espera de um escritório',0],['A imagem que faz o contrato grande chegar até você',0]],1]
   ];
   $('#modulos').innerHTML = MODS.map(function(m, i){
     var tot = m[3].reduce(function(a, x){ return a + x[1]; }, 0);
-    return '<details class="modulo cartao"' + (i === 3 ? ' open' : '') + '><summary><span class="n">' + m[0] + '</span><div><h3>' + esc(m[1]) + '</h3><p>' + esc(m[2]) + '</p></div><span class="dur">' + m[3].length + ' aulas · ' + tot + ' min</span>' +
+    return '<details class="modulo cartao"' + (i === 3 ? ' open' : '') + '><summary><span class="n">' + m[0] + '</span><div><h3>' + esc(m[1]) + '</h3><p>' + esc(m[2]) + '</p></div><span class="dur">' + (m[4] ? m[3].length + ' aulas bônus' : m[3].length + ' aulas · ' + tot + ' min') + '</span>' +
       '<svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>' +
-      '<ol class="aulas">' + m[3].map(function(a, j){ return '<li><b style="font-weight:600">' + m[0] + '.' + (j + 1) + ' ' + esc(a[0]) + '</b><span>' + a[1] + ' min</span></li>'; }).join('') + '</ol></details>';
+      '<ol class="aulas">' + m[3].map(function(a, j){ return '<li><b style="font-weight:600">' + (m[4] ? '' : m[0] + '.' + (j + 1) + ' ') + esc(a[0]) + '</b><span>' + (a[1] ? a[1] + ' min' : 'bônus') + '</span></li>'; }).join('') + '</ol></details>';
   }).join('');
 
   var AREAS = [
