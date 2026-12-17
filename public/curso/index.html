@@ -195,6 +195,12 @@ p{margin:0 0 14px}
 @keyframes corre{to{transform:translateX(-50%)}}
 .ouro{position:relative;color:#EAF2EC;background:radial-gradient(900px 520px at 85% 30%,rgba(205,170,95,.22),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(62,154,99,.18),transparent 60%),linear-gradient(180deg,#030D08,#06180F);overflow:hidden;isolation:isolate}
 .ouro::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(115deg,transparent 0 120px,rgba(240,221,170,.035) 120px 121px)}
+.ouro-nums{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:24px 0}
+.ouro-nums div{padding:18px;border-radius:18px;border:1px solid rgba(240,221,170,.35);background:rgba(205,170,95,.08)}
+.ouro-nums b{display:block;font:900 clamp(30px,4vw,40px)/1 var(--fh);background:var(--grad-ouro);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.ouro-nums span{display:block;font-size:14px;color:#C9D8CF;margin-top:8px;line-height:1.4}
+.ouro figure video{width:100%;aspect-ratio:9/16;object-fit:cover;max-height:640px}
+.ouro .fonte-post{font-size:13px;color:#8FA69A;margin-top:10px}
 .ouro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,70px);align-items:center}
 .ouro h2{font-size:clamp(32px,5vw,56px);font-weight:900;color:#fff;letter-spacing:-.025em}
 .ouro h2 span{display:block;background:var(--grad-ouro);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
@@ -535,12 +541,14 @@ p{margin:0 0 14px}
       <span class="sobre" style="color:var(--ouro-claro)">Onde está o ouro</span>
       <h2>Aprenda a vender onde <span>poucos profissionais chegam.</span></h2>
       <p style="margin-top:22px">Prefeituras, construtoras, obras grandes. É ali que estão os contratos que mudam o ano de um escritório. E quase ninguém do mercado chega lá.</p>
-      <p><b>A Candian chegou.</b> Hoje o escritório tem contratos com as prefeituras de Ubá e de Juiz de Fora, e atende construtoras e obras de grande porte. Não foi sorte: foi a forma de se posicionar, de apresentar o trabalho e de vender.</p>
+      <p><b>A Candian chegou.</b> Hoje o escritório tem contratos com as prefeituras de Ubá e de Juiz de Fora, e atende construtoras e obras de grande porte. Só em Ubá, num trabalho de REURB feito com a prefeitura e o cartório, está levando escritura para mais de mil famílias. Imagine o tamanho de um contrato desses.</p>
+      <div class="ouro-nums"><div><b>+1.000</b><span>famílias recebendo escritura em Ubá</span></div><div><b>~40</b><span>bairros no mesmo projeto de REURB</span></div></div>
+      <p>Não foi sorte: foi a forma de se posicionar, de apresentar o trabalho e de vender. E muitas vezes essas portas estão mais perto do que parece: são pessoas que você provavelmente já conhece, mas ainda não soube como abordar.</p>
       <ul class="alvos"><li>Prefeitura de Ubá</li><li>Prefeitura de Juiz de Fora</li><li>Construtoras</li><li>Obras de grande porte</li></ul>
       <p class="rotina">Quando você sabe vender, o lucro deixa de ser esforço e vira rotina.</p>
       <div class="bonus-ouro vidro"><span class="tag">Módulo bônus</span><p><b>Onde está o ouro.</b> O Rafael mostra como a Candian chegou aos contratos grandes e o que muda quando quem contrata é uma prefeitura ou uma construtora.</p></div>
     </div>
-    <figure class="rv"><img loading="lazy" src="/curso/img/p-ouro.jpg" alt="Rafael Candian em cerimônia de entrega de regularização, ao lado de um cliente com o documento"><figcaption>Rafael Candian em cerimônia de entrega de regularização<small>Cliente com o documento na mão</small></figcaption></figure>
+    <div><figure class="rv"><video muted loop playsinline preload="none" poster="/curso/img/reel-reurb-uba.jpg" data-src="/curso/img/reel-reurb-uba.mp4" class="auto"></video><figcaption>As primeiras escrituras do REURB em Ubá<small>Mais de 1.000 famílias e cerca de 40 bairros</small></figcaption></figure><p class="fonte-post">Fonte: publicação da Candian Imóveis no Instagram sobre o ciclo de entregas das escrituras em Ubá.</p></div>
   </div>
 </section>
 
@@ -821,7 +829,7 @@ p{margin:0 0 14px}
     new IntersectionObserver(function(es, o){ es.forEach(function(e){ if (e.isIntersecting && !jaFoi) { jaFoi = true; o.disconnect(); setTimeout(function(){ fase('ganha'); }, 2600); } }); }, { threshold: .45 }).observe(dez);
   }
 
-  var reels = $$('.reel video');
+  var reels = $$('.reel video, video.auto');
   if ('IntersectionObserver' in window) {
     var ioR = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
       if (e.isIntersecting) { if (!v.getAttribute('src')) v.src = v.getAttribute('data-src'); var p = v.play(); if (p && p.catch) p.catch(function(){}); } else v.pause(); }); }, { threshold: .4 });
