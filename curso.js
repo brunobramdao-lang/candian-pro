@@ -94,7 +94,7 @@ module.exports = function ({ app, db, auth, soAdmin, wrap }) {
     const eventId = so(b.event_id, 80) || crypto.randomUUID();
     await db.q('INSERT INTO curso_eventos (tipo, visitante, event_id, utm_source, utm_medium, utm_campaign, utm_content) VALUES ($1,$2,$3,$4,$5,$6,$7)',
       [tipo, so(b.visitante, 60) || null, eventId, u.utm_source, u.utm_medium, u.utm_campaign, u.utm_content]);
-    if (tipo === 'checkout') capi(req, 'InitiateCheckout', eventId, {}, { content_name: 'Método Proposta Blindada', value: 497, currency: 'BRL' });
+    if (tipo === 'checkout') capi(req, 'InitiateCheckout', eventId, {}, { content_name: 'Método Proposta Blindada', value: 297, currency: 'BRL' });
     if (tipo === 'candianpro') capi(req, 'CliqueCandianPro', eventId, {}, { content_name: 'Candian Pro', value: 47, currency: 'BRL' });
     res.json({ ok: true });
   }));
