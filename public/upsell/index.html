@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manual de Serviços da Regularização | Candian</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/marca/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#FFFFFF;color:#0E2A18;font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Montserrat,sans-serif;letter-spacing:-.025em;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,5.4vw,44px);font-weight:700}
+p{margin:0}
+img{display:block;max-width:100%;height:auto}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+.sec{padding:clamp(52px,9vw,96px) 0}
+.claro{background:linear-gradient(170deg,#F7FBF8 0%,#EBF5EF 60%,#EEF7E6 100%)}
+.escuro{color:#FFFFFF;background:radial-gradient(900px 520px at 80% 0%,#1E6B45 0%,rgba(30,107,69,0) 70%),linear-gradient(170deg,#0B2E1E 0%,#0E3A26 60%,#123F2A 100%)}
+.sub{color:#33493D}
+.escuro .sub{color:#B9D6C5}
+.ok{display:flex;gap:12px;align-items:center;justify-content:center;background:#0E3A26;color:#E4F3E9;font-size:15px;padding:12px 18px;text-align:center}
+.ok b{color:#C9EC86}
+.pag{background:#FFFFFF;border-radius:6px;box-shadow:0 30px 60px -30px rgba(14,58,38,.55),0 2px 6px rgba(14,58,38,.12);overflow:hidden}
+.num{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(34px,6vw,48px);line-height:1;color:#C9EC86}
+.blocos{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:32px}
+.bloco{background:#FFFFFF;border:1px solid #D5E8DC;border-radius:16px;padding:20px}
+.bloco h3{font-size:18px;margin-bottom:6px}
+.bloco p{font-size:15px;color:#33493D}
+.leque{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+@media (max-width:760px){.leque{grid-template-columns:repeat(2,1fr)}}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+@media (max-width:760px){.duas{grid-template-columns:1fr}}
+.prop{background:#FFFFFF;border-radius:18px;padding:22px;box-shadow:0 24px 50px -30px rgba(14,58,38,.5)}
+.prop .lin{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #EAF3EE;font-size:15px}
+.prop .lin:last-child{border-bottom:0}
+.tag{display:inline-block;font-size:13px;font-weight:800;padding:5px 12px;border-radius:999px}
+.oferta{max-width:640px;margin:0 auto;background:#FFFFFF;border-radius:26px;padding:clamp(24px,5vw,44px);box-shadow:0 40px 80px -40px rgba(14,58,38,.55)}
+.preco{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(54px,12vw,76px);line-height:1;background:linear-gradient(115deg,#155234 0%,#3FA36A 40%,#9FD35A 55%,#1E6B45 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sim{display:block;width:100%;border:0;cursor:pointer;font-family:Manrope,sans-serif;font-weight:800;font-size:19px;color:#FFFFFF;padding:20px 24px;border-radius:999px;background:linear-gradient(120deg,#5CC287 0%,#2E8A57 30%,#17603C 58%,#2E8A57 80%,#4DB57A 100%);background-size:220% 100%;box-shadow:0 18px 36px -14px rgba(14,74,46,.65);transition:background-position .3s ease,transform .18s ease;text-align:center;text-decoration:none}
+.sim:hover{background-position:100% 50%;transform:translateY(-2px)}
+.nao{display:block;margin:16px auto 0;text-align:center;color:#55695D;font-size:15px;text-decoration:underline;cursor:pointer;background:none;border:0;font-family:inherit}
+.sim:focus-visible,.nao:focus-visible{outline:3px solid #1E6B45;outline-offset:3px}
+.lista{list-style:none;padding:0;margin:20px 0 0}
+.lista li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #EAF3EE;font-size:16px}
+.lista li:before{content:"";flex:none;width:18px;height:18px;margin-top:4px;border-radius:50%;background:#1E6B45 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+@media (max-width:860px){.hero{grid-template-columns:1fr}.hero .capa{max-width:340px;margin:0 auto}}
+.stats{display:grid;grid-template-columns:repeat(4,auto);gap:22px;margin-top:30px;justify-content:start}
+@media (max-width:520px){.stats{grid-template-columns:repeat(2,auto)}}
+.stats span{display:block;font-size:13px;color:#B9D6C5;margin-top:6px}
+.capa{transform:perspective(1200px) rotateY(-10deg) rotateX(3deg);box-shadow:30px 40px 70px -30px rgba(0,0,0,.7)}
+@media (prefers-reduced-motion:reduce){.sim{transition:none}}
+.mobile-cta{display:none}
+@media (max-width:760px){.mobile-cta{display:block;margin-top:26px}}
+</style>
+<!-- Meta Pixel -->
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1723108582526012');fbq('track','PageView');</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1723108582526012&ev=PageView&noscript=1"/></noscript>
+</head>
+<body>
+
+<div class="ok"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9EC86" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>Compra aprovada.</b> O acesso ao Candian Pro chega no seu e-mail. Antes, veja o que o Rafael liberou para quem acabou de entrar.</span></div>
+
+<section class="escuro sec">
+  <div class="w hero">
+    <div>
+      <p style="font-size:15px;font-weight:700;color:#C9EC86">Material interno da Candian, liberado pela primeira vez</p>
+      <h1 style="margin-top:14px;font-size:clamp(34px,6.4vw,58px);font-weight:800">O manual que treina a equipe da Candian</h1>
+      <p class="sub" style="margin-top:18px;font-size:18px;max-width:34em">Quando alguém entra na equipe do Rafael, recebe este manual: os 21 serviços de regularização explicados do problema do cliente até o registro no cartório. A tabela do Candian Pro diz quanto cobrar. O manual mostra o que você está entregando por esse preço.</p>
+      <div class="stats">
+        <div><div class="num">129</div><span>páginas</span></div>
+        <div><div class="num">21</div><span>serviços</span></div>
+        <div><div class="num">101</div><span>etapas de execução</span></div>
+        <div><div class="num">+45</div><span>leis e normas citadas</span></div>
+      </div>
+      <a href="#oferta" class="sim mobile-cta">Ver a oferta</a>
+    </div>
+    <img class="capa" src="img/capa.jpg" width="700" height="990" alt="Capa do Manual de Serviços da Regularização, da Candian">
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w">
+    <h2 style="max-width:17em">Cada serviço vem em 6 blocos, e cada bloco tem uma função na venda</h2>
+    <p class="sub" style="margin-top:14px;max-width:38em">É a mesma estrutura nos 21 serviços. Você abre o serviço que o cliente pediu e tem a conversa pronta, do primeiro contato ao contrato.</p>
+    <div class="blocos">
+      <div class="bloco"><h3>Problema resolvido</h3><p>A dor do cliente, muitas vezes na fala dele. Mostra que você entendeu o caso antes de falar em preço.</p></div>
+      <div class="bloco"><h3>Resultado gerado</h3><p>O que o cliente recebe no final. Vira o parágrafo de abertura da sua proposta.</p></div>
+      <div class="bloco"><h3>Modalidades</h3><p>Os caminhos possíveis, judicial ou extrajudicial. Você oferece opções em vez de um preço único.</p></div>
+      <div class="bloco"><h3>Viabilidades</h3><p>O que conferir antes de aceitar o serviço. Um checklist de triagem para não orçar no escuro.</p></div>
+      <div class="bloco"><h3>Execução</h3><p>As etapas na ordem: medição, projeto, prefeitura, cartório, registro. Vira o escopo da proposta e as parcelas do contrato.</p></div>
+      <div class="bloco"><h3>Legislações</h3><p>A base legal de cada serviço, para explicar com segurança por que cada etapa existe.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="claro sec">
+  <div class="w">
+    <h2 style="max-width:17em">Leia duas páginas inteiras antes de decidir</h2>
+    <p class="sub" style="margin-top:14px;max-width:38em">Este é o bloco de Viabilidades da usucapião, sem cortes. É o que a equipe da Candian confere antes de aceitar um caso: posse com intenção de dono, tempo mínimo, imóvel privado e justo título.</p>
+    <div class="duas">
+      <img class="pag" src="img/amostra-1.jpg" width="820" height="1160" loading="lazy" alt="Página 87 do manual: início do bloco de Viabilidades da usucapião">
+      <img class="pag" src="img/amostra-2.jpg" width="820" height="1160" loading="lazy" alt="Página 88 do manual: continuação das Viabilidades da usucapião">
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="w">
+    <h2 style="max-width:17em">O que tem nas outras 127 páginas</h2>
+    <p class="sub" style="margin-top:14px;max-width:38em">Sumário completo e algumas páginas por dentro. O restante fica liberado no seu acesso.</p>
+    <div class="duas" style="grid-template-columns:.8fr 1.2fr;align-items:start">
+      <img class="pag" src="img/sumario.jpg" width="700" height="990" loading="lazy" alt="Sumário com os 21 serviços do manual">
+      <div>
+        <ul class="lista" style="margin-top:0">
+          <li>Levantamento topográfico e projeto planimétrico</li>
+          <li>Terraplenagem, AVCB e loteamento</li>
+          <li>Regularização de obra existente e obra nova</li>
+          <li>Condomínio edilício, desmembramento e remembramento</li>
+          <li>Retificação de área e descaracterização</li>
+          <li>Georreferenciamento e adjudicação compulsória</li>
+          <li>Usucapião e estremação</li>
+          <li>Compra e venda, inventário, doação e divisão</li>
+          <li>REURB</li>
+        </ul>
+        <div class="leque" style="grid-template-columns:repeat(2,1fr)">
+          <img class="pag" src="img/pg36.jpg" width="600" height="849" loading="lazy" alt="Página 36: regularização de obra existente">
+          <img class="pag" src="img/pg84.jpg" width="600" height="849" loading="lazy" alt="Página 84: usucapião">
+          <img class="pag" src="img/pg91.jpg" width="600" height="849" loading="lazy" alt="Página 91: etapas de execução da usucapião">
+          <img class="pag" src="img/pg120.jpg" width="600" height="849" loading="lazy" alt="Página 120: REURB">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="escuro sec">
+  <div class="w">
+    <h2 style="max-width:17em">Na prática: a mesma usucapião, duas propostas</h2>
+    <p class="sub" style="margin-top:14px;max-width:38em">Quando o cliente acha caro, é porque só viu o valor. Com o bloco de Execução do manual, ele vê o caminho inteiro e entende o que está pagando.</p>
+    <div class="duas">
+      <div class="prop" style="color:#0E2A18">
+        <span class="tag" style="background:#F6E3E0;color:#8A2D1E">Sem o manual</span>
+        <div style="margin-top:14px">
+          <div class="lin"><span>Serviço de usucapião</span><b>R$ ____</b></div>
+        </div>
+        <p style="margin-top:14px;font-size:15px;color:#55695D">Uma linha e um valor. O cliente compara com o primeiro preço mais barato que aparecer.</p>
+      </div>
+      <div class="prop" style="color:#0E2A18">
+        <span class="tag" style="background:#E3F4D4;color:#1E6B45">Com o manual</span>
+        <div style="margin-top:14px">
+          <div class="lin"><span>1. Medição e levantamento (planimétrico ou georreferenciado)</span></div>
+          <div class="lin"><span>2. Projeto de usucapião</span></div>
+          <div class="lin"><span>3. Aprovação na prefeitura</span></div>
+          <div class="lin"><span>4. Petição ou escritura, conforme a modalidade</span></div>
+          <div class="lin"><span>5. Processo no fórum ou no cartório de notas</span></div>
+          <div class="lin"><span>6. Registro no cartório de imóveis</span></div>
+        </div>
+        <p style="margin-top:14px;font-size:15px;color:#55695D">Cada etapa explicada, na ordem, e cada uma pode virar uma parcela do contrato.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="oferta" class="claro sec">
+  <div class="w">
+    <div class="oferta">
+      <p style="text-align:center;font-size:15px;font-weight:700;color:#1E6B45">Oferta para quem acabou de entrar no Candian Pro</p>
+      <h2 style="text-align:center;margin-top:10px;font-size:clamp(26px,5vw,36px)">Manual de Serviços da Regularização</h2>
+      <ul class="lista">
+        <li>129 páginas em PDF, do jeito que a equipe da Candian recebe</li>
+        <li>21 serviços nos 6 blocos: problema, resultado, modalidades, viabilidades, execução e leis</li>
+        <li>101 etapas de execução para montar escopo e parcelas</li>
+        <li>Fica junto do seu Candian Pro, no mesmo login</li>
+      </ul>
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-top:24px">
+        <p style="font-size:15px;color:#55695D">Pagamento único<br>no mesmo meio de pagamento</p>
+        <div class="preco">R$ <span data-preco>37</span></div>
+      </div>
+      <div id="acoes" style="margin-top:26px"></div>
+      <p style="margin-top:18px;font-size:14px;color:#55695D;text-align:center">Garantia de 7 dias, igual ao Candian Pro. No cartão, entra com um clique, sem digitar os dados de novo. No Pix, a Kiwify gera um novo código.</p>
+      <p style="margin-top:14px;font-size:13px;color:#6A7D72;text-align:center">O manual orienta e não substitui a análise de um profissional habilitado em cada caso. As regras mudam de um município e de um cartório para outro.</p>
+    </div>
+  </div>
+</section>
+
+<footer style="padding:28px 20px;text-align:center;font-size:13px;color:#6A7D72">Candian Pro · Candian Imóveis, Ubá, MG</footer>
+
+<script>
+(function(){
+  var acoes=document.getElementById('acoes');
+  function fim(cfg){
+    if(cfg.precoManual)document.querySelectorAll('[data-preco]').forEach(function(e){e.textContent=cfg.precoManual});
+    if(cfg.upsellManual){
+      // botões do upsell de 1 clique da Kiwify: o script deles procura estes IDs na página
+      acoes.innerHTML='<button class="sim" id="kiwify-upsell-trigger-'+cfg.upsellManual.replace(/[^A-Za-z0-9_-]/g,'')+'">Sim, quero o manual por R$ '+(cfg.precoManual||'37')+'</button>'+
+        '<button class="nao" id="kiwify-upsell-cancel-trigger">Não, obrigado. Quero só o Candian Pro</button>';
+      var s=document.createElement('script');s.src='https://kiwify-snippets.netlify.app/upsell/upsell.min.js';document.body.appendChild(s);
+      acoes.querySelector('.sim').addEventListener('click',function(){try{fbq('trackCustom','UpsellManualAceito',{value:Number(cfg.precoManual)||37,currency:'BRL'})}catch(e){}});
+    }else if(cfg.checkoutManual){
+      acoes.innerHTML='<a class="sim" href="'+cfg.checkoutManual+'">Quero o manual por R$ '+(cfg.precoManual||'37')+'</a><a class="nao" href="https://app.candianpro.com.br/">Não, obrigado. Ir para o Candian Pro</a>';
+    }else{
+      acoes.innerHTML='<a class="nao" href="https://app.candianpro.com.br/">Ir para o Candian Pro</a>';
+    }
+  }
+  fetch('/api/publico/ofertas',{cache:'no-store'}).then(function(r){return r.json()}).then(fim).catch(function(){fim({})});
+})();
+</script>
+</body>
+</html>

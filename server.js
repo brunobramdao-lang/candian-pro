@@ -31,11 +31,17 @@ const CFG = {
     completo: process.env.CHECKOUT_COMPLETO || '',
     combo: process.env.CHECKOUT_COMBO || '',
     cardapio: process.env.CHECKOUT_CARDAPIO || '',
+    pacote: process.env.CHECKOUT_PACOTE || '',
+    manual: process.env.CHECKOUT_MANUAL || '',
   },
+  // upsell de 1 clique da Kiwify: só o código final do botão gerado (kiwify-upsell-trigger-XXXX)
+  upsellManual: (process.env.UPSELL_MANUAL_ID || '').replace(/^kiwify-upsell-trigger-/, '').trim(),
   precos: {
     completo: process.env.PRECO_COMPLETO || '47',
     combo: process.env.PRECO_COMBO || '57',
     cardapio: process.env.PRECO_CARDAPIO || '19',
+    manual: process.env.PRECO_MANUAL || '37',
+    pacote: process.env.PRECO_PACOTE || '129',
   },
 };
 if (!process.env.JWT_SECRET) console.warn('[Candian Pro] JWT_SECRET não definido: os logins caem a cada reinício.');
@@ -78,7 +84,7 @@ const wrap = (fn) => (req, res) => fn(req, res).catch((e) => { console.error(e);
 
 function publico(u) {
   return {
-    id: u.id, email: u.email, nome: u.nome, plano: u.plano, cardapio: !!u.cardapio,
+    id: u.id, email: u.email, nome: u.nome, plano: u.plano, cardapio: !!u.cardapio, manual: !!u.manual,
     admin: ehAdmin(u), painel: ehAdmin(u) || !!u.painel, perfil: u.perfil || {},
   };
 }
@@ -113,6 +119,18 @@ app.post('/api/login', wrap(async (req, res) => {
 app.post('/api/logout', (req, res) => { res.clearCookie('orcan'); res.json({ ok: true }); });
 
 app.get('/api/config', (req, res) => res.json({ appNome: CFG.appNome, precos: CFG.precos, cadastroComCodigo: !!CFG.codigoAcesso, emailAtivo: !!(CFG.email.chave && CFG.email.de), suporte: CFG.suporte }));
+
+// configuração pública para a página de vendas e a de upsell (sem dados sensíveis)
+app.get('/api/publico/ofertas', (req, res) => {
+  res.set('Cache-Control', 'no-store');
+  res.json({ checkoutPacote: CFG.checkout.pacote, precoPacote: CFG.precos.pacote, upsellManual: CFG.upsellManual, checkoutManual: CFG.checkout.manual, precoManual: CFG.precos.manual, precos: CFG.precos });
+});
+// Manual de Serviços: PDF entregue só para quem comprou
+app.get('/api/manual', auth, (req, res) => {
+  if (!req.u.manual && !ehAdmin(req.u)) return res.status(402).json({ erro: 'Manual de Serviços não liberado', upgrade: true });
+  res.set('Cache-Control', 'private, no-store');
+  res.download(path.join(__dirname, 'privado', 'manual-servicos.pdf'), 'Manual de Serviços da Regularização - Candian.pdf');
+});
 
 app.get('/api/me', auth, (req, res) => {
   res.json({ ...publico(req.u), limiteBasico: CFG.limiteBasico, checkout: CFG.checkout, precos: CFG.precos, appNome: CFG.appNome, suporte: CFG.suporte });
@@ -406,6 +424,8 @@ const PRODUTOS = {
   completo: { plano: 'completo', nome: 'Sistema Completo' },
   combo: { plano: 'completo', cardapio: true, nome: 'Completo + Cardápio' },
   cardapio: { cardapio: true, nome: 'Cardápio de Serviços' },
+  manual: { manual: true, nome: 'Manual de Serviços da Regularização' },
+  pacote: { plano: 'completo', cardapio: true, manual: true, nome: 'Pacote Completo (Sistema Completo + Cardápio + Manual)' },
 };
 const novoAcesso = () => crypto.randomBytes(18).toString('base64url');
 const urlBase = (req) => CFG.appUrl || `${req.protocol}://${req.get('host')}`;
@@ -428,6 +448,7 @@ async function criarOuLiberar(email, nome, produto, senhaInicial, extra = {}) {
   }
   if (p.plano && !(p.plano === 'basico' && u.plano === 'completo')) await db.q('UPDATE usuarios SET plano=$1 WHERE id=$2', [p.plano, u.id]);
   if (p.cardapio) await db.q('UPDATE usuarios SET cardapio=true WHERE id=$1', [u.id]);
+  if (p.manual) await db.q('UPDATE usuarios SET manual=true WHERE id=$1', [u.id]);
   // uma compra nova reativa uma conta suspensa
   if (u.status === 'bloqueado') await db.q("UPDATE usuarios SET status='ativo' WHERE id=$1", [u.id]);
   [u] = await db.q('SELECT * FROM usuarios WHERE id=$1', [u.id]);
@@ -442,6 +463,8 @@ async function revogar(email, produto) {
   if (produto === 'completo') { await db.q("UPDATE usuarios SET plano='basico' WHERE id=$1", [u.id]); return 'voltou ao básico'; }
   if (produto === 'combo') { await db.q("UPDATE usuarios SET plano='basico', cardapio=false WHERE id=$1", [u.id]); return 'voltou ao básico, sem cardápio'; }
   if (produto === 'cardapio') { await db.q('UPDATE usuarios SET cardapio=false WHERE id=$1', [u.id]); return 'cardápio removido'; }
+  if (produto === 'manual') { await db.q('UPDATE usuarios SET manual=false WHERE id=$1', [u.id]); return 'manual removido'; }
+  if (produto === 'pacote') { await db.q("UPDATE usuarios SET plano='basico', cardapio=false, manual=false WHERE id=$1", [u.id]); return 'pacote removido'; }
   return 'nada a fazer';
 }
 
@@ -554,20 +577,30 @@ function assinaturaOk(raw, assinatura) {
   return a.length === b.length && crypto.timingSafeEqual(a, b);
 }
 const pega = (o, ...caminhos) => { for (const c of caminhos) { const v = c.split('.').reduce((x, k) => (x && x[k] !== undefined ? x[k] : undefined), o); if (v !== undefined && v !== null && v !== '') return v; } return ''; };
+function produtoPeloNome(nomeBruto) {
+  const nome = String(nomeBruto || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  if (!nome) return '';
+  if (/pacote|ouro/.test(nome)) return 'pacote';
+  if (/manual/.test(nome)) return 'manual';
+  if (/combo|tudo|completo \+ cardapio|completo e cardapio/.test(nome)) return 'combo';
+  if (/cardapio/.test(nome)) return 'cardapio';
+  if (/completo|upgrade|premium/.test(nome)) return 'completo';
+  return 'base';
+}
 function produtosDaVenda(d) {
   const mapa = CFG.kiwify.produtos;
   const txt = JSON.stringify(d);
   if (Object.keys(mapa).length) {
     // vale o produto principal e os order bumps que vierem no mesmo aviso
-    return [...new Set(Object.entries(mapa).filter(([id]) => txt.includes(id)).map(([, p]) => p).filter((p) => PRODUTOS[p]))];
+    const achados = [...new Set(Object.entries(mapa).filter(([id]) => txt.includes(id)).map(([, p]) => p).filter((p) => PRODUTOS[p]))];
+    if (achados.length) return achados;
+    // produto novo que ainda não está no mapa (ex.: manual, pacote): reconhece pelo nome, menos como "básico"
+    const p = produtoPeloNome(pega(d, 'Product.product_name', 'product.name', 'product_name'));
+    return p && p !== 'base' ? [p] : [];
   }
   // sem KIWIFY_PRODUTOS: reconhece pelo nome do produto
-  const nome = String(pega(d, 'Product.product_name', 'product.name', 'product_name')).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
-  if (!nome) return [];
-  if (/combo|tudo|completo \+ cardapio|completo e cardapio/.test(nome)) return ['combo'];
-  if (/cardapio/.test(nome)) return ['cardapio'];
-  if (/completo|upgrade|premium/.test(nome)) return ['completo'];
-  return ['base'];
+  const p = produtoPeloNome(pega(d, 'Product.product_name', 'product.name', 'product_name'));
+  return p ? [p] : [];
 }
 async function webhookKiwify(req, res) {
   const raw = Buffer.isBuffer(req.body) ? req.body : Buffer.from(String(req.body || ''));
@@ -606,7 +639,7 @@ async function webhookKiwify(req, res) {
 
 // ---------- admin ----------
 app.get('/api/admin/usuarios', auth, soAdmin, wrap(async (req, res) => {
-  const us = await db.q('SELECT id, email, nome, plano, cardapio, criado_em, perfil, status, senha_definida, telefone, painel FROM usuarios ORDER BY id DESC');
+  const us = await db.q('SELECT id, email, nome, plano, cardapio, manual, criado_em, perfil, status, senha_definida, telefone, painel FROM usuarios ORDER BY id DESC');
   res.json(us.map(({ perfil, ...u }) => ({ ...u, empresa: (perfil && perfil.empresa) || '', onboarding: (perfil && perfil.onboarding) || null })));
 }));
 app.get('/api/admin/compras', auth, soAdmin, wrap(async (req, res) => {
@@ -629,11 +662,12 @@ app.get('/api/admin/base.csv', auth, soAdmin, wrap(async (req, res) => {
 }));
 
 app.put('/api/admin/usuarios/:id', auth, soAdmin, wrap(async (req, res) => {
-  const { plano, cardapio, status, painel: pn } = req.body || {};
+  const { plano, cardapio, status, painel: pn, manual } = req.body || {};
   if (plano && !['basico', 'completo'].includes(plano)) return res.status(400).json({ erro: 'Plano inválido' });
   if (status && !['ativo', 'bloqueado'].includes(status)) return res.status(400).json({ erro: 'Situação inválida' });
   if (plano) await db.q('UPDATE usuarios SET plano=$1 WHERE id=$2', [plano, +req.params.id]);
   if (cardapio !== undefined) await db.q('UPDATE usuarios SET cardapio=$1 WHERE id=$2', [!!cardapio, +req.params.id]);
+  if (manual !== undefined) await db.q('UPDATE usuarios SET manual=$1 WHERE id=$2', [!!manual, +req.params.id]);
   if (status) await db.q('UPDATE usuarios SET status=$1 WHERE id=$2', [status, +req.params.id]);
   if (pn !== undefined) await db.q('UPDATE usuarios SET painel=$1 WHERE id=$2', [!!pn, +req.params.id]);
   res.json({ ok: true });

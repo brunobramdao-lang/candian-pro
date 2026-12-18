@@ -136,6 +136,7 @@ function shell(ativo) {
     ${lk('servicos', 'list', 'Serviços e preços')}
     ${lk('custos', 'pen', 'Custos e taxas', !full())}
     ${lk('cardapio', 'book', 'Cardápio de serviços', !S.me.cardapio)}
+    ${S.me.manual ? `<a href="/api/manual" download>${ic('book')}<span>Manual de Serviços (PDF)</span></a>` : ''}
     ${lk('empresa', 'home', 'Minha empresa')}
     ${lk('tutoriais', 'play', 'Tutoriais')}
     ${tudo ? '' : `<a href="#/upgrade" class="up ${ativo === 'upgrade' ? 'on' : ''}">${ic('star')}<span>Desbloquear tudo</span></a>`}
@@ -1230,7 +1231,7 @@ async function telaAdmin(el) {
       </div></div></div>
     <div class="card"><h2>Liberar acesso na mão</h2><p class="small muted" style="margin:-8px 0 12px">Para quem comprou com outro e-mail ou por fora da Kiwify. O sistema cria a conta (se precisar) e gera um link para o cliente criar a senha.</p><div class="grid4">
       <input id="ne" placeholder="E-mail do cliente"><input id="nn" placeholder="Nome">
-      <select id="np"><option value="base">Básico</option><option value="completo">Completo</option><option value="combo">Completo + Cardápio</option><option value="cardapio">Só Cardápio</option></select>
+      <select id="np"><option value="base">Básico</option><option value="completo">Completo</option><option value="combo">Completo + Cardápio</option><option value="cardapio">Só Cardápio</option><option value="manual">Só Manual</option><option value="pacote">Pacote completo</option></select>
       <button class="btn" id="criar">Liberar</button></div><div class="small" id="nres" style="margin-top:10px"></div></div>
     <div class="card"><div class="between"><h2 style="margin:0">Contas</h2><input id="fu" placeholder="Buscar e-mail, nome ou empresa" style="max-width:300px"></div>
       <table class="t stack" style="margin-top:12px"><tr><th>Conta</th><th>Perfil</th><th>Plano</th><th>Cardápio</th><th>Painel</th><th>Situação</th><th></th></tr>

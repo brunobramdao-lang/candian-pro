@@ -30,6 +30,7 @@ async function init() {
     nome TEXT,
     plano TEXT NOT NULL DEFAULT 'basico',
     cardapio BOOLEAN NOT NULL DEFAULT false,
+    manual BOOLEAN DEFAULT false,
     perfil JSONB,
     catalogo JSONB,
     criado_em TIMESTAMP DEFAULT NOW(),
@@ -70,6 +71,7 @@ async function init() {
     'ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS acesso_token TEXT',
     'ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS acesso_expira TIMESTAMP',
     'ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS telefone TEXT',
+    'ALTER TABLE usuarios ADD COLUMN IF NOT EXISTS manual BOOLEAN DEFAULT false',
   ]) {
     try { await q(sql); } catch (e) { /* banco em memória já nasce com as colunas */ }
   }
