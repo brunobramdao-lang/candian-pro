@@ -41,7 +41,7 @@ img{display:block;max-width:100%;height:auto}
 .preco{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(54px,12vw,76px);line-height:1;background:linear-gradient(115deg,#155234 0%,#3FA36A 40%,#9FD35A 55%,#1E6B45 85%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sim{display:block;width:100%;border:0;cursor:pointer;font-family:Manrope,sans-serif;font-weight:800;font-size:19px;color:#FFFFFF;padding:20px 24px;border-radius:999px;background:linear-gradient(120deg,#5CC287 0%,#2E8A57 30%,#17603C 58%,#2E8A57 80%,#4DB57A 100%);background-size:220% 100%;box-shadow:0 18px 36px -14px rgba(14,74,46,.65);transition:background-position .3s ease,transform .18s ease;text-align:center;text-decoration:none}
 .sim:hover{background-position:100% 50%;transform:translateY(-2px)}
-.nao{display:block;margin:16px auto 0;text-align:center;color:#55695D;font-size:15px;text-decoration:underline;cursor:pointer;background:none;border:0;font-family:inherit}
+.nao{display:block;width:100%;margin:16px auto 0;text-align:center;color:#55695D;font-size:15px;text-decoration:underline;cursor:pointer;background:none;border:0;font-family:inherit}
 .sim:focus-visible,.nao:focus-visible{outline:3px solid #1E6B45;outline-offset:3px}
 .lista{list-style:none;padding:0;margin:20px 0 0}
 .lista li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid #EAF3EE;font-size:16px}
@@ -195,10 +195,12 @@ img{display:block;max-width:100%;height:auto}
   function fim(cfg){
     if(cfg.precoManual)document.querySelectorAll('[data-preco]').forEach(function(e){e.textContent=cfg.precoManual});
     if(cfg.upsellManual){
-      // botões do upsell de 1 clique da Kiwify: o script deles procura estes IDs na página
-      acoes.innerHTML='<button class="sim" id="kiwify-upsell-trigger-'+cfg.upsellManual.replace(/[^A-Za-z0-9_-]/g,'')+'">Sim, quero o manual por R$ '+(cfg.precoManual||'37')+'</button>'+
-        '<button class="nao" id="kiwify-upsell-cancel-trigger">Não, obrigado. Quero só o Candian Pro</button>';
-      var s=document.createElement('script');s.src='https://kiwify-snippets.netlify.app/upsell/upsell.min.js';document.body.appendChild(s);
+      // botão do upsell de 1 clique da Kiwify (formato v2 do Gerador de upsell)
+      var id=cfg.upsellManual.replace(/[^A-Za-z0-9_-]/g,'');
+      acoes.innerHTML='<div id="kiwify-upsell-'+id+'" data-upsell-url="" data-downsell-url="">'+
+        '<button class="sim" id="kiwify-upsell-trigger-'+id+'">Sim, quero o manual por R$ '+(cfg.precoManual||'37')+'</button>'+
+        '<div class="nao" role="button" tabindex="0" id="kiwify-upsell-cancel-trigger-'+id+'">Não, obrigado. Quero só o Candian Pro</div></div>';
+      var s=document.createElement('script');s.src='https://snippets.kiwify.com/upsell-v2/upsell.min.js';document.body.appendChild(s);
       acoes.querySelector('.sim').addEventListener('click',function(){try{fbq('trackCustom','UpsellManualAceito',{value:Number(cfg.precoManual)||37,currency:'BRL'})}catch(e){}});
     }else if(cfg.checkoutManual){
       acoes.innerHTML='<a class="sim" href="'+cfg.checkoutManual+'">Quero o manual por R$ '+(cfg.precoManual||'37')+'</a><a class="nao" href="https://app.candianpro.com.br/">Não, obrigado. Ir para o Candian Pro</a>';

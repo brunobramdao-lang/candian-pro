@@ -35,7 +35,7 @@ const CFG = {
     manual: process.env.CHECKOUT_MANUAL || '',
   },
   // upsell de 1 clique da Kiwify: só o código final do botão gerado (kiwify-upsell-trigger-XXXX)
-  upsellManual: (process.env.UPSELL_MANUAL_ID || '').replace(/^kiwify-upsell-trigger-/, '').trim(),
+  upsellManual: (process.env.UPSELL_MANUAL_ID || '').replace(/^kiwify-upsell-(trigger-)?/, '').trim(),
   precos: {
     completo: process.env.PRECO_COMPLETO || '47',
     combo: process.env.PRECO_COMBO || '57',
