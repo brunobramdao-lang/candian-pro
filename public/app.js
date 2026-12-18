@@ -69,7 +69,7 @@ function aplicaMarca() {
 const rotas = {
   '': telaOrcamentos, orcamentos: telaOrcamentos, novo: telaEditor, orcamento: telaEditor,
   servicos: telaServicos, custos: telaCustos, cardapio: telaCardapio, empresa: telaEmpresa,
-  tutoriais: telaTutoriais, upgrade: telaUpgrade, admin: telaAdmin, lista: telaLista,
+  tutoriais: telaTutoriais, upgrade: telaUpgrade, admin: telaAdmin, lista: telaLista, desistentes: telaDesistentes,
   clientes: telaClientes, resultados: telaResultados, boasvindas: telaBoasVindas,
 };
 const tokenPublico = () => { const m = location.pathname.match(/^\/p\/([\w-]+)/) || location.hash.match(/^#\/p\/([\w-]+)/); return m && m[1]; };
@@ -141,6 +141,7 @@ function shell(ativo) {
     ${lk('tutoriais', 'play', 'Tutoriais')}
     ${tudo ? '' : `<a href="#/upgrade" class="up ${ativo === 'upgrade' ? 'on' : ''}">${ic('star')}<span>Desbloquear tudo</span></a>`}
     ${S.me.admin ? lk('admin', 'gear', 'Admin') : ''}
+    ${S.me.admin ? lk('desistentes', 'phone', 'Checkout: quem não finalizou') : ''}
     ${S.me.admin ? lk('lista', 'users', 'Lista de espera do curso') : ''}
     ${S.me.painel ? `<a href="/painel/">${ic('chart')}<span>Painel financeiro</span></a>` : ''}
     <a href="javascript:void 0" id="instalar" ${S.instalar ? '' : 'hidden'}>${ic('phone')}<span>Instalar no celular</span></a>
@@ -1204,6 +1205,52 @@ async function telaLista(el) {
       $('#late', el).onchange = (e) => { ate = e.target.value; carregar(); };
       $('#lhoje', el).onclick = () => { de = ate = hoje; carregar(); };
       $('#ltudo', el).onclick = () => { de = ate = ''; carregar(); };
+    };
+    draw();
+  }
+  await carregar();
+}
+
+// ---------------- pré-checkout: quem deixou os dados e não finalizou ----------------
+async function telaDesistentes(el) {
+  if (!S.me.admin) return (el.innerHTML = '<p>Acesso negado.</p>');
+  const hoje = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+  let de = hoje, ate = hoje, filtro = 'nao';
+  const fone = (w) => { const d = String(w || '').replace(/^55/, ''); return d.length === 11 ? `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}` : d.length === 10 ? `(${d.slice(0, 2)}) ${d.slice(2, 6)}-${d.slice(6)}` : w; };
+  const ha = (t) => { const m = Math.round((Date.now() - new Date(t)) / 60000); return m < 60 ? `há ${m} min` : m < 1440 ? `há ${Math.round(m / 60)} h` : new Date(t).toLocaleString('pt-BR'); };
+  const msg = (l) => `Oi, ${String(l.nome).split(' ')[0]}! Aqui é da equipe do Candian Pro, a tabela de preços da Candian. Vi que você começou a garantir seu acesso e não chegou a finalizar. Ficou alguma dúvida ou deu algum problema no pagamento? Posso te ajudar por aqui.`;
+  async function carregar() {
+    el.innerHTML = '<p class="muted">Carregando…</p>';
+    const q = new URLSearchParams(); if (de) q.set('de', de); if (ate) q.set('ate', ate);
+    const { leads } = await api('/api/admin/checkout-leads?' + q);
+    const draw = () => {
+      const nao = leads.filter((l) => !l.comprou), sim = leads.filter((l) => l.comprou);
+      const lista = filtro === 'nao' ? nao : filtro === 'sim' ? sim : leads;
+      el.innerHTML = `<div><h1>Checkout: quem não finalizou</h1><p class="sub">Quem deixou nome, WhatsApp e e-mail antes de ir para a Kiwify. Chame no WhatsApp quem não comprou, de preferência nos primeiros 30 minutos.</p></div>
+      <div class="card"><div class="grid4">
+        <div><label>De</label><input type="date" id="dde" value="${de}" max="${hoje}"></div>
+        <div><label>Até</label><input type="date" id="date" value="${ate}" max="${hoje}"></div>
+        <div style="align-self:end"><button class="btn sec" id="dhoje">Hoje</button> <button class="btn sec" id="dtudo">Tudo</button></div></div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
+          <button class="btn ${filtro === 'nao' ? '' : 'sec'}" data-f="nao">Não compraram (${nao.length})</button>
+          <button class="btn ${filtro === 'sim' ? '' : 'sec'}" data-f="sim">Compraram (${sim.length})</button>
+          <button class="btn ${filtro === 'todos' ? '' : 'sec'}" data-f="todos">Todos (${leads.length})</button></div>
+        <p class="small muted" style="margin:10px 0 0">${leads.length ? `${Math.round((sim.length / leads.length) * 100)}% de quem deixou os dados comprou no período.` : ''} "Comprou" é marcado quando chega o aviso de venda aprovada da Kiwify com o mesmo e-mail.</p></div>
+      <div class="card">${lista.length ? `<table class="t stack"><tr><th>Nome</th><th>WhatsApp</th><th>Produto</th><th>Origem</th><th>Quando</th><th></th></tr>
+        ${lista.map((l) => `<tr><td data-l="Nome"><b>${esc(l.nome)}</b><div class="small muted">${esc(l.email || '')}</div>${l.comprou ? '<span class="small" style="color:#1E6B45;font-weight:700">Comprou</span>' : ''}</td>
+          <td data-l="WhatsApp"><a class="btn sm" href="https://wa.me/${esc(l.whatsapp)}?text=${encodeURIComponent(msg(l))}" target="_blank" rel="noopener" data-z="${l.id}">${esc(fone(l.whatsapp))}</a></td>
+          <td class="small" data-l="Produto">${l.produto === 'pacote' ? 'Pacote R$ 129' : 'Candian Pro R$ 47'}</td>
+          <td class="small" data-l="Origem">${esc([l.utm_campaign, l.utm_content].filter(Boolean).join(' · ') || l.utm_source || 'direto')}</td>
+          <td class="small" data-l="Quando">${ha(l.atualizado_em)}${l.vezes > 1 ? ` <span class="muted">(${l.vezes}x)</span>` : ''}</td>
+          <td data-l="Contato"><label class="small" style="display:flex;gap:6px;align-items:center;white-space:nowrap"><input type="checkbox" style="width:auto" data-c="${l.id}" ${l.contatado_em ? 'checked' : ''}> Chamado</label></td></tr>`).join('')}</table>`
+        : `<p class="small muted">${filtro === 'nao' ? 'Ninguém pendente no período.' : 'Nada no período.'}</p>`}</div>`;
+      $$('[data-f]', el).forEach((b) => (b.onclick = () => { filtro = b.dataset.f; draw(); }));
+      $$('[data-c]', el).forEach((x) => (x.onchange = async () => { await api('/api/admin/checkout-leads/' + x.dataset.c, { method: 'PUT', body: { contatado: x.checked } }); const l = leads.find((y) => y.id === +x.dataset.c); l.contatado_em = x.checked ? new Date().toISOString() : null; }));
+      $$('[data-z]', el).forEach((a) => a.addEventListener('click', async () => { const l = leads.find((y) => y.id === +a.dataset.z); if (l && !l.contatado_em) { l.contatado_em = new Date().toISOString(); await api('/api/admin/checkout-leads/' + l.id, { method: 'PUT', body: { contatado: true } }).catch(() => {}); draw(); } }));
+      $('#dde', el).onchange = (e) => { de = e.target.value; carregar(); };
+      $('#date', el).onchange = (e) => { ate = e.target.value; carregar(); };
+      $('#dhoje', el).onclick = () => { de = ate = hoje; carregar(); };
+      $('#dtudo', el).onclick = () => { de = ate = ''; carregar(); };
     };
     draw();
   }

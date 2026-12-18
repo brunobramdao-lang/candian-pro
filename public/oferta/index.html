@@ -735,5 +735,100 @@ document.querySelectorAll('a[data-checkout]').forEach(function(a){var u=new URL(
 var vc=false;window.addEventListener('scroll',function(){if(!vc&&scrollY>600){vc=true;try{fbq('track','ViewContent',{content_name:'Candian Pro',value:47,currency:'BRL'})}catch(e){}}},{passive:true});
 })();
 </script>
+
+<!-- Pré-checkout: nome, WhatsApp e e-mail antes da Kiwify (os dados vão preenchidos para o pagamento) -->
+<style>
+.pc-fundo{position:fixed;inset:0;z-index:9999;background:rgba(6,26,16,.62);display:flex;align-items:center;justify-content:center;padding:16px;opacity:0;transition:opacity .2s ease}
+.pc-fundo.on{opacity:1}
+.pc-fundo[hidden]{display:none !important}
+.pc-caixa{width:100%;max-width:440px;background:#FFFFFF;border-radius:24px;padding:26px 22px 22px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);font-family:Manrope,system-ui,sans-serif;color:#0E2A18;transform:translateY(16px);transition:transform .25s cubic-bezier(.2,.7,.2,1);max-height:calc(100vh - 32px);overflow:auto}
+.pc-fundo.on .pc-caixa{transform:none}
+@media (max-width:560px){.pc-fundo{align-items:flex-end;padding:0}.pc-caixa{border-radius:24px 24px 0 0;max-height:92vh;padding-bottom:calc(22px + env(safe-area-inset-bottom))}}
+.pc-caixa h3{margin:0;font-family:Montserrat,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.02em;line-height:1.15}
+.pc-passos{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:700;color:#55695D;margin-bottom:12px}
+.pc-passos b{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#1E6B45;color:#fff;font-size:12px}
+.pc-passos i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#E3EFE7;color:#55695D;font-size:12px}
+.pc-campo{margin-top:14px}
+.pc-campo label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.pc-campo input{width:100%;box-sizing:border-box;font:500 17px Manrope,sans-serif;padding:14px 14px;border:1.5px solid #C3DACB;border-radius:14px;color:#0E2A18;background:#fff;outline:none}
+.pc-campo input:focus{border-color:#1E6B45;box-shadow:0 0 0 3px rgba(30,107,69,.15)}
+.pc-campo input.erro{border-color:#B3261E}
+.pc-dica{font-size:13px;margin-top:6px;color:#55695D}
+.pc-dica button{border:0;background:none;color:#1E6B45;font:800 13px Manrope,sans-serif;text-decoration:underline;cursor:pointer;padding:0}
+.pc-msg{font-size:14px;color:#B3261E;margin-top:12px;min-height:0}
+.pc-ir{display:block;width:100%;margin-top:18px;border:0;cursor:pointer;font:800 18px Manrope,sans-serif;color:#fff;padding:18px 20px;border-radius:999px;background:linear-gradient(120deg,#5CC287 0%,#2E8A57 30%,#17603C 58%,#2E8A57 80%,#4DB57A 100%);background-size:220% 100%;box-shadow:0 18px 36px -14px rgba(14,74,46,.65)}
+.pc-ir:disabled{opacity:.7;cursor:wait}
+.pc-fechar{position:absolute;top:14px;right:14px;width:40px;height:40px;border:0;border-radius:50%;background:#F0F5F2;color:#33493D;font-size:22px;line-height:1;cursor:pointer}
+.pc-rodape{display:flex;gap:8px;align-items:center;justify-content:center;font-size:13px;color:#55695D;margin-top:12px;text-align:center}
+@media (prefers-reduced-motion:reduce){.pc-fundo,.pc-caixa{transition:none}}
+</style>
+<div class="pc-fundo" id="pc" hidden role="dialog" aria-modal="true" aria-labelledby="pc-tit">
+  <form class="pc-caixa" id="pc-form" novalidate style="position:relative">
+    <button type="button" class="pc-fechar" id="pc-x" aria-label="Fechar">×</button>
+    <div class="pc-passos"><b>1</b> Seus dados <span style="color:#C3DACB">—</span> <i>2</i> Pagamento</div>
+    <h3 id="pc-tit">Para onde enviamos o seu acesso?</h3>
+    <p style="margin:8px 0 0;font-size:15px;color:#33493D" id="pc-sub">O link de acesso ao Candian Pro chega neste e-mail assim que o pagamento é aprovado.</p>
+    <div class="pc-campo"><label for="pc-nome">Nome</label><input id="pc-nome" name="nome" autocomplete="name" required placeholder="Seu nome completo"></div>
+    <div class="pc-campo"><label for="pc-zap">WhatsApp com DDD</label><input id="pc-zap" name="whatsapp" type="tel" inputmode="numeric" autocomplete="tel-national" required placeholder="(32) 99999-9999"></div>
+    <div class="pc-campo"><label for="pc-email">E-mail</label><input id="pc-email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" required placeholder="voce@gmail.com"><div class="pc-dica" id="pc-dica" hidden></div></div>
+    <div class="pc-msg" id="pc-msg" role="alert"></div>
+    <button class="pc-ir" id="pc-ir" type="submit">Ir para o pagamento</button>
+    <div class="pc-rodape"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#1E6B45" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Pagamento seguro pela Kiwify, com Pix ou cartão. Garantia de 7 dias.</div>
+  </form>
+</div>
+<script>
+(function(){
+  var fundo=document.getElementById('pc'),form=document.getElementById('pc-form'),nome=document.getElementById('pc-nome'),zap=document.getElementById('pc-zap'),email=document.getElementById('pc-email'),dica=document.getElementById('pc-dica'),msg=document.getElementById('pc-msg'),ir=document.getElementById('pc-ir');
+  var alvo=null,produto='base',ultimoFoco=null;
+  var qs=new URLSearchParams(location.search);
+  function guarda(k,v){try{localStorage.setItem('pc_'+k,v)}catch(e){}}
+  function le(k){try{return localStorage.getItem('pc_'+k)||''}catch(e){return ''}}
+  function digitos(v){return String(v||'').replace(/\D/g,'')}
+  function fmtZap(v){var d=digitos(v);if(d.indexOf('55')===0&&d.length>11)d=d.slice(2);d=d.slice(0,11);if(d.length<=2)return d?'('+d:'';if(d.length<=6)return '('+d.slice(0,2)+') '+d.slice(2);if(d.length<=10)return '('+d.slice(0,2)+') '+d.slice(2,6)+'-'+d.slice(6);return '('+d.slice(0,2)+') '+d.slice(2,7)+'-'+d.slice(7)}
+  var DOM={'gmail.con':'gmail.com','gmail.co':'gmail.com','gmail.cm':'gmail.com','gmial.com':'gmail.com','gmal.com':'gmail.com','gamil.com':'gmail.com','gmai.com':'gmail.com','gmail.com.br':'gmail.com','gnail.com':'gmail.com','hotmail.con':'hotmail.com','hotmal.com':'hotmail.com','hotmai.com':'hotmail.com','hotmail.co':'hotmail.com','homail.com':'hotmail.com','hotmial.com':'hotmail.com','outlook.con':'outlook.com','outlok.com':'outlook.com','outloo.com':'outlook.com','yahoo.con':'yahoo.com','yaho.com.br':'yahoo.com.br','yahoo.com.b':'yahoo.com.br','icloud.con':'icloud.com','iclod.com':'icloud.com','live.con':'live.com','bol.com':'bol.com.br','uol.com':'uol.com.br'};
+  function sugestao(v){var m=String(v).trim().toLowerCase().match(/^([^@\s]+)@([^@\s]+)$/);if(!m)return '';var d=DOM[m[2]];if(!d&&/\.con$/.test(m[2]))d=m[2].replace(/\.con$/,'.com');return d?m[1]+'@'+d:''}
+  function mostraDica(){var s=sugestao(email.value);if(s){dica.hidden=false;dica.innerHTML='Você quis dizer <button type="button">'+s.replace(/[<>&"]/g,'')+'</button>?';dica.querySelector('button').onclick=function(){email.value=s;dica.hidden=true;email.focus()}}else dica.hidden=true}
+  zap.addEventListener('input',function(){var p=zap.value.length===zap.selectionStart;zap.value=fmtZap(zap.value);if(p)zap.setSelectionRange(zap.value.length,zap.value.length)});
+  email.addEventListener('blur',mostraDica);email.addEventListener('input',function(){if(!dica.hidden)mostraDica()});
+  function abrir(url,prod){
+    alvo=url;produto=prod;ultimoFoco=document.activeElement;
+    document.getElementById('pc-sub').textContent=prod==='pacote'?'O acesso ao pacote completo chega neste e-mail assim que o pagamento é aprovado.':'O link de acesso ao Candian Pro chega neste e-mail assim que o pagamento é aprovado.';
+    nome.value=nome.value||le('nome');zap.value=zap.value||fmtZap(le('zap'));email.value=email.value||le('email');
+    msg.textContent='';ir.disabled=false;ir.textContent='Ir para o pagamento';
+    fundo.hidden=false;document.documentElement.style.overflow='hidden';requestAnimationFrame(function(){fundo.classList.add('on')});
+    setTimeout(function(){(nome.value?(zap.value?email:zap):nome).focus()},60);
+    try{fbq('trackCustom','AbriuPreCheckout',{produto:prod})}catch(e){}
+  }
+  function fechar(){fundo.classList.remove('on');document.documentElement.style.overflow='';setTimeout(function(){fundo.hidden=true},200);if(ultimoFoco&&ultimoFoco.focus)ultimoFoco.focus()}
+  document.getElementById('pc-x').onclick=fechar;
+  fundo.addEventListener('click',function(e){if(e.target===fundo)fechar()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!fundo.hidden)fechar()});
+  // intercepta os botões que levam para a Kiwify
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[data-checkout],a[data-checkout-pacote]');
+    if(!a||!/^https:\/\/pay\.kiwify\.com\.br\//.test(a.href)||e.ctrlKey||e.metaKey||e.shiftKey)return;
+    e.preventDefault();abrir(a.href,a.hasAttribute('data-checkout-pacote')?'pacote':'base');
+  });
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=nome.value.trim(),z=digitos(zap.value),m=email.value.trim().toLowerCase();
+    if(z.indexOf('55')===0&&z.length>11)z=z.slice(2);
+    [nome,zap,email].forEach(function(i){i.classList.remove('erro')});
+    var erro='';
+    if(n.length<2){erro='Digite seu nome.';nome.classList.add('erro');nome.focus()}
+    else if(z.length<10||z.length>11){erro='Digite o WhatsApp com DDD, só números.';zap.classList.add('erro');zap.focus()}
+    else if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){erro='Confira o e-mail: é nele que chega o seu acesso.';email.classList.add('erro');email.focus()}
+    if(erro){msg.textContent=erro;return}
+    msg.textContent='';ir.disabled=true;ir.textContent='Abrindo o pagamento…';
+    guarda('nome',n);guarda('zap',z);guarda('email',m);
+    var u={};['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){if(qs.get(k))u[k]=qs.get(k)});
+    try{fbq('track','Lead',{content_name:produto==='pacote'?'Pacote completo':'Candian Pro'})}catch(x){}
+    var url=new URL(alvo);url.searchParams.set('name',n);url.searchParams.set('email',m);url.searchParams.set('phone',z);
+    var feito=false;function vai(){if(feito)return;feito=true;location.href=url.toString()}
+    try{fetch('/api/checkout/lead',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({nome:n,whatsapp:z,email:m,produto:produto,utm:u,fbclid:qs.get('fbclid')||''})}).then(vai,vai)}catch(x){vai()}
+    setTimeout(vai,1500);
+  });
+})();
+</script>
 </body>
 </html>
